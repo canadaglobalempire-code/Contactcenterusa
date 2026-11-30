@@ -40,5 +40,8 @@
     "firefox >= 100",
     "safari >= 15.4",
     "not dead"
-  ]
+  ],
+  "overrides": {
+    "flatted": "^3.5.0"
+  }
 }
