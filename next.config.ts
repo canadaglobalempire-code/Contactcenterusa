@@ -186,6 +186,12 @@ const nextConfig: NextConfig = {
         destination: "/services/fraud-prevention-cyber-security",
         permanent: true,
       },
+      // Old WordPress category archives → the live blog listing.
+      {
+        source: "/category/:path*",
+        destination: "/blog",
+        permanent: true,
+      },
       {
         source: "/:path*",
         has: [{ type: "host", value: "www.contactcenterusa.com" }],
