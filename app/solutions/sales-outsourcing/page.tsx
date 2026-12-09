@@ -1,11 +1,12 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Outsourced SDR & Sales Development Agency | US-Based";
+const title = "Sales Outsourcing Services | US-Based Outsourced Sales Team";
 const description =
-  "Outsourced SDR and sales development with a US-based team: ICP and list building, outbound cadences and qualified meetings handed to your closers. Get a quote.";
+  "Sales outsourcing services with a US-based outsourced sales team for prospecting, inside sales, appointment setting and closing. Month-to-month programs.";
 
 export const metadata: Metadata = {
   title,
@@ -115,6 +116,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best sales outsourcing providers in the USA — a 100% US-based outsourced sales team of SDRs, closers, and full-cycle reps operating under your brand, on your CRM, inside your playbooks.",
       "For revenue leaders looking for a sales development agency that can scale pipeline without ballooning cost of acquisition, we deliver trained domestic SDRs and closers, performance-aligned pricing models, and repeatable playbooks that have tripled pipeline for clients across SaaS, financial services, and B2B technology.",
+      <>This program works alongside our <Link href="/services/sdr-outsourcing" className="font-semibold text-red hover:underline">SDR outsourcing</Link>, <Link href="/solutions/lead-generation-appointment-setting" className="font-semibold text-red hover:underline">B2B appointment setting</Link> and <Link href="/services/telemarketing-services" className="font-semibold text-red hover:underline">telemarketing services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/inside-sales-outsourcing-guide" className="font-semibold text-red hover:underline">inside sales outsourcing</Link> and <Link href="/blog/outsourced-sdr-cost" className="font-semibold text-red hover:underline">outsourced SDR cost</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "3x", label: "Average pipeline growth in year one of partnership" },
@@ -321,8 +323,8 @@ export default function SalesOutsourcingPage() {
   return (
     <ServicePageTemplate
       badge="Sales Outsourcing"
-      title="Outsourced SDR & Sales Development Team - US-Based"
-      titleHighlight="Sales Development Team"
+      title="Sales Outsourcing Services with a US-Based Sales Team"
+      titleHighlight="Sales Outsourcing Services"
       subtitle="From SDR teams and appointment setting to full-cycle sales management, we build and run the sales engine that drives your growth."
       description="Our sales outsourcing services give you a dedicated, trained sales force without the cost and complexity of building one in-house. Whether you need SDRs to fill the top of your funnel, appointment setters to book meetings with decision-makers, or full-cycle reps to close deals, we deliver measurable pipeline growth with performance-aligned pricing."
       features={features}

@@ -1,9 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Insurance Call Center Outsourcing | Contact Center USA";
+const title = "Insurance Call Center Outsourcing | US-Based Licensed Agents";
 const description =
   "US-based insurance call center outsourcing support for customer care, inbound calls, outbound outreach, and back office workflows. Request an outsourcing quote.";
 
@@ -111,8 +112,9 @@ const seoContent: SEOPattern[] = [
     heading: "Insurance Call Center Outsourcing for Carriers, MGAs and Agencies",
     accent: "Insurance Call Center Outsourcing",
     body: [
-      "Contact Center USA is one of the best insurance BPO services providers in the USA — a 100% US-based, licensed insurance customer service BPO USA operation trusted by P&C carriers, life and health insurers, Medicare Advantage plans, and commercial specialty lines.",
+      "Contact Center USA is one of the best insurance BPO services providers in the USA — a 100% US-based, licensed insurance customer service BPO operation trusted by P&C carriers, life and health insurers, Medicare Advantage plans, and commercial specialty lines.",
       "For carriers evaluating insurance call center outsourcing, the decision comes down to licensed headcount, surge capacity during open enrollment and catastrophe events, and a compliance program that survives state DOI and CMS scrutiny. We deliver on all three.",
+      <>This program works alongside our <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>, <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link> and <Link href="/industries/financial-services-call-center" className="font-semibold text-red hover:underline">financial services call center support</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/insurance-bpo-services-guide" className="font-semibold text-red hover:underline">insurance BPO services</Link> and <Link href="/blog/benefits-us-based-call-center" className="font-semibold text-red hover:underline">the benefits of a US-based call center</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "50 States", label: "Licensed P&C, life, and health agents across every jurisdiction we serve" },
@@ -237,7 +239,7 @@ const seoContent: SEOPattern[] = [
     imagePosition: "right",
     body: [
       "Offshore insurance operations struggle with US licensing requirements, state-by-state regulatory divergence, and CMS marketing guideline enforcement. Generic domestic call centers treat insurance like any other vertical — missing the licensed-producer staffing depth and carrier platform fluency the work actually requires.",
-      "Contact Center USA is different: a 100% US-based insurance customer service BPO USA operation with active producer licenses in every state we serve, carrier platform experience across the major admin systems, and CMS compliance practices audited annually.",
+      "Contact Center USA is different: a 100% US-based insurance customer service BPO operation with active producer licenses in every state we serve, carrier platform experience across the major admin systems, and CMS compliance practices audited annually.",
     ],
     bullets: [
       "100% US-based licensed agents — P&C, life, and health across 50 states",
@@ -285,8 +287,8 @@ export default function InsurancePage() {
   return (
     <ServicePageTemplate
       badge="Insurance Call Center Services"
-      title="Call Center Solutions for the Insurance Industry"
-      titleHighlight="Insurance Industry"
+      title="Insurance Call Center Outsourcing with US-Based Agents"
+      titleHighlight="Insurance Call Center Outsourcing"
       subtitle="Licensed agents, claims expertise, and enrollment surge capacity — everything your insurance organization needs to deliver outstanding policyholder experiences."
       description="Insurance customers need clear answers, fast claims processing, and a human touch during stressful moments. Our licensed agents combine deep insurance knowledge with genuine empathy to handle claims intake, policy servicing, enrollment support, and retention outreach. We understand the regulatory landscape and build compliance into every interaction."
       features={features}

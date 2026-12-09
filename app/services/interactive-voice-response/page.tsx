@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -112,7 +113,8 @@ const seoContent: SEOPattern[] = [
     accent: "IVR Design and Management",
     body: [
       "Contact Center USA is one of the best IVR services providers in the USA — a 100% US-based IVR BPO delivering custom interactive voice response outsourcing for banks, healthcare systems, utilities, telecom carriers, and Fortune 1000 enterprises across every US time zone.",
-      "If you are evaluating IVR outsourcing companies or looking for the best IVR BPO USA option for a new deployment or a rebuild of a legacy phone tree, our engineering team designs containment-first IVR flows, tunes speech recognition grammars, and instruments analytics that prove ROI inside 90 days.",
+      "If you are evaluating IVR outsourcing companies or looking for the best IVR BPO option for a new deployment or a rebuild of a legacy phone tree, our engineering team designs containment-first IVR flows, tunes speech recognition grammars, and instruments analytics that prove ROI inside 90 days.",
+      <>Related services: <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link>, <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link> and <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/ai-call-center-vs-human-agents" className="font-semibold text-red hover:underline">AI call centers vs. human agents</Link> and <Link href="/blog/call-center-kpis" className="font-semibold text-red hover:underline">call center KPIs</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "40%+", label: "Reduction in live agent call volume after IVR redesign" },
@@ -252,7 +254,7 @@ const seoContent: SEOPattern[] = [
     eyebrow: "Get Started",
     heading: "Ready to upgrade to IVR services that actually deflect calls?",
     accent: "actually deflect calls",
-    body: "If your current IVR is bleeding calls to agents, failing on speech recognition, or costing you a fortune in change fees, talk to our IVR BPO USA team. We will audit your current flow, identify the top three containment opportunities, and scope a rebuild — free of charge.",
+    body: "If your current IVR is bleeding calls to agents, failing on speech recognition, or costing you a fortune in change fees, talk to our IVR BPO team. We will audit your current flow, identify the top three containment opportunities, and scope a rebuild — free of charge.",
     ctaLabel: "Request a Free Consultation",
     ctaHref: "/contact",
   },

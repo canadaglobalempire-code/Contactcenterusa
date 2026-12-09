@@ -77,7 +77,7 @@ export function CXAnalyticsContent() {
                 <LineChart className="h-4 w-4" /> CX Analytics
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                Customer Experience <span className="text-red">Analytics</span> That Drive Smarter Decisions
+                Customer Experience <span className="text-red">Analytics</span> Services
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
                 Go beyond surface-level metrics. Our call center analytics platform reveals hidden patterns in your customer data, empowering you to improve CSAT by 45% and make data-driven decisions at every level.

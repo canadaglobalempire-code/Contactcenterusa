@@ -60,6 +60,8 @@ const faqs = [
   { question: "What ticketing and remote support tools do you work with?", answer: "Our agents are experienced with major ticketing platforms (Zendesk, ServiceNow, Freshdesk, Jira Service Management, ConnectWise), remote access tools (TeamViewer, LogMeIn, Splashtop, BeyondTrust), monitoring systems (Datadog, PagerDuty, Nagios), and CRM platforms. We adapt to your existing toolset rather than requiring you to change." },
   { question: "How do you handle after-hours and weekend technical emergencies?", answer: "Our 24/7 support model means there are no after-hours — every hour is covered. For critical issues, we have dedicated escalation paths with guaranteed response times defined in your SLA. P1 (critical) issues receive immediate agent assignment, and your internal team is notified simultaneously via your preferred alert channels." },
   { question: "What is the typical first-call resolution rate for outsourced technical support?", answer: "Our technical support teams consistently achieve 80-85% first-call resolution rates across client programs. This is achieved through comprehensive agent training, well-maintained knowledge bases, access to diagnostic tools, and structured escalation procedures. FCR rates typically improve 3-5 percentage points in the first 90 days as our knowledge base matures." },
+  { question: "Do you provide US-based Tier 2 and Tier 3 technical support?", answer: "Yes. Our technical support outsourcing covers Tier 1 help desk work and Tier 2 and Tier 3 troubleshooting with US-based agents. Escalation rules to your engineering team are written into the program before go-live." },
+  { question: "Can your support agents work inside our ticketing system?", answer: "Yes. Agents work in your own tools, such as Zendesk, Freshdesk, ServiceNow, Jira Service Management or Salesforce Service Cloud, so ticket history, macros and reporting stay in one place." },
 ];
 
 export default function TechnicalSupportContent({ seoContent }: { seoContent?: SEOPattern[] } = {}) {
@@ -78,10 +80,10 @@ export default function TechnicalSupportContent({ seoContent }: { seoContent?: S
                 <Wrench className="h-4 w-4" /> Technical Support Outsourcing
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                Expert <span className="text-red">Technical Support</span> Outsourcing — US-Based Technicians
+                <span className="text-red">Technical Support</span> Outsourcing with US-Based Tier 1–3 Agents
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
-                Tier 1-3 technical support from trained US-based technicians who resolve issues fast, reduce escalations, and keep your customers productive — 24/7/365.
+                Technical support outsourcing for Tier 1-3 help desk work, staffed by trained US-based technicians who resolve issues fast and reduce escalations, 24/7/365.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-6">
                 <div className="flex items-center gap-2 text-sm text-white/60"><CheckCircle className="h-4 w-4 text-red" /> 82% First-Call Resolution</div>

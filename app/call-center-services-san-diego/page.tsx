@@ -44,7 +44,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "Local In-City Call Center vs. Contact Center USA Nationwide BPO",
+    heading: "Local San Diego Call Center vs. Contact Center USA Nationwide BPO",
     intro:
       "San Diego companies weighing call center options often compare a local SD operation against a nationwide BPO. Here is how the two compare for San Diego BPO buyers.",
     leftTitle: "Local San Diego In-City Call Center",

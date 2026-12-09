@@ -78,7 +78,7 @@ export default function BackOfficeContent({ seoContent }: { seoContent?: SEOPatt
                 <Database className="h-4 w-4" /> Back Office Outsourcing
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                US-Based Back Office <span className="text-red">Outsourcing</span> That Drives Efficiency
+                US-Based Back Office <span className="text-red">Outsourcing</span> Services
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
                 Offload data entry, document processing, and administrative operations to our trained US-based teams — cutting costs by 40% while improving accuracy to 99.5% or higher.

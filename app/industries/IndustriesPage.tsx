@@ -676,8 +676,8 @@ export default function IndustriesPage() {
               Industries We Serve
             </span>
             <h1 className="mx-auto mt-6 max-w-3xl text-4xl font-bold leading-[1.1] text-white sm:text-5xl lg:text-6xl">
-              Deep Expertise Across{" "}
-              <br /><span className="text-red">Your Industry</span>
+              Call Center Services{" "}
+              <br /><span className="text-red">by Industry</span>
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-white/60">
               From healthcare to fintech, our specialized teams understand the

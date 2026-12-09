@@ -4,9 +4,9 @@ import { SEOContentSection, type SEOPattern } from "@/components/shared/SEOConte
 import { PageFAQ } from "@/components/shared/PageFAQ";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Call Center Solutions | Contact Center USA";
+const title = "Contact Center Services & Solutions | US-Based Teams";
 const description =
-  "Call Center Solutions from Contact Center USA. Learn services, coverage, industries, and quote options for US-based outsourcing.";
+  "US contact center services and solutions: customer service, inbound and outbound calls, technical support, bilingual agents and back office. Request a quote.";
 
 export const metadata: Metadata = {
   title,

@@ -44,7 +44,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "Local In-City Call Center vs. Contact Center USA Nationwide BPO",
+    heading: "Local Dallas Call Center vs. Contact Center USA Nationwide BPO",
     intro:
       "Dallas companies weighing call center options often compare a local DFW operation against a nationwide BPO. Here is how the two compare for Dallas BPO services buyers.",
     leftTitle: "Local Dallas In-City Call Center",

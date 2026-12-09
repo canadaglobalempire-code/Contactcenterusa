@@ -106,8 +106,8 @@ export default function ServicesContent() {
               Our Services
             </span>
             <h1 className="mx-auto mt-6 max-w-4xl text-4xl font-bold leading-[1.1] text-white sm:text-5xl lg:text-6xl">
-              Complete Call Center Solutions for{" "}
-              <span className="text-red">Every Business Need</span>
+              Outsourced Call Center Services{" "}
+              <span className="text-red">from US-Based Agents</span>
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-white/60">
               From AI-powered automation to omnichannel customer engagement, we

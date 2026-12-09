@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best social customer care providers in the USA — a 100% US-based social CX outsourcing partner delivering real-time response, reputation management, review reply, and crisis containment across every platform your customers use.",
       "For CX and marketing leaders searching for a social media customer service BPO that can actually keep up with viral cycles, we staff domestic social care specialists, integrate with Sprinklr, Sprout, Khoros, and Hootsuite, and work within your approved playbooks under tight SLAs.",
+      <>This program works alongside our <Link href="/solutions/social-media-customer-support" className="font-semibold text-red hover:underline">social media customer support</Link>, <Link href="/services/live-chat-outsourcing" className="font-semibold text-red hover:underline">live chat outsourcing</Link> and <Link href="/services/customer-care-outsourcing" className="font-semibold text-red hover:underline">customer care outsourcing</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/customer-service-best-practices" className="font-semibold text-red hover:underline">customer service best practices</Link> and <Link href="/blog/de-escalation-techniques-customer-service" className="font-semibold text-red hover:underline">de-escalation techniques in customer service</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "< 30 min", label: "Median first response across Facebook, X, Instagram, and TikTok" },
@@ -295,8 +297,8 @@ export default function SocialCustomerCarePage() {
   return (
     <ServicePageTemplate
       badge="Social Customer Care"
-      title="Social Customer Care That Turns Conversations Into Loyalty"
-      titleHighlight="Conversations Into Loyalty"
+      title="Social Customer Care Outsourcing with US-Based Agents"
+      titleHighlight="Social Customer Care"
       subtitle="Meet customers where they are with fast, on-brand social media support that protects your reputation and builds lasting relationships."
       description="Our social customer care services provide dedicated, trained agents who monitor and respond across every social platform your customers use. From real-time response management and reputation monitoring to social listening and crisis communication, we help you turn social media from a risk into a competitive advantage."
       features={features}

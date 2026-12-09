@@ -1,9 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Retail Call Center | Contact Center USA";
+const title = "Retail Call Center Services | US-Based Retail Support";
 const description =
   "US-based retail call center support for customer care, inbound calls, outbound outreach, and back office workflows. Request an outsourcing quote.";
 
@@ -111,8 +112,9 @@ const seoContent: SEOPattern[] = [
     heading: "Retail Call Center Services from Peak Season Through Returns",
     accent: "Retail Call Center Services",
     body: [
-      "Contact Center USA is one of the best retail call center services providers in the USA — a 100% US-based retail BPO USA partner delivering order support, returns processing, retention outreach, and peak-season surge capacity for national retail and ecommerce brands.",
+      "Contact Center USA is one of the best retail call center services providers in the USA — a 100% US-based retail BPO partner delivering order support, returns processing, retention outreach, and peak-season surge capacity for national retail and ecommerce brands.",
       "For retail CX and operations leaders searching for retail customer service outsourcing that can absorb a holiday spike without breaking CSAT, we staff domestic agents, integrate directly with Shopify, Magento, Salesforce Commerce Cloud, and custom OMS platforms, and deliver 97% satisfaction across millions of interactions every year.",
+      <>This program works alongside our <Link href="/industries/ecommerce-customer-service-outsourcing" className="font-semibold text-red hover:underline">ecommerce customer service outsourcing</Link>, <Link href="/services/live-chat-outsourcing" className="font-semibold text-red hover:underline">live chat outsourcing</Link> and <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/ecommerce-call-center-outsourcing-guide" className="font-semibold text-red hover:underline">ecommerce call center outsourcing</Link> and <Link href="/blog/cost-to-outsource-customer-service" className="font-semibold text-red hover:underline">the cost to outsource customer service</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "97%", label: "Measured CSAT across millions of retail interactions annually" },
@@ -201,7 +203,7 @@ const seoContent: SEOPattern[] = [
     eyebrow: "Segments",
     heading: "Retail Segments We Support",
     intro:
-      "Retail CX is not one thing. Our retail BPO USA pods are staffed and trained for the specific dynamics of each retail segment.",
+      "Retail CX is not one thing. Our retail BPO pods are staffed and trained for the specific dynamics of each retail segment.",
     items: [
       {
         icon: "shopping-bag",
@@ -232,12 +234,12 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "split-image",
     eyebrow: "Why Us",
-    heading: "Why Choose Contact Center USA for Retail BPO USA",
+    heading: "Why Choose Contact Center USA for Retail BPO",
     image: "/images/cc-management.jpg",
     imagePosition: "right",
     body: [
       "Most retail customer service outsourcing vendors run offshore teams that don't understand US shipping carriers, return policies, or the emotional texture of a holiday-season escalation. The CSAT drops, the return fraud rises, and the reviews on Trustpilot tell the rest of the story.",
-      "Contact Center USA is different: a 100% US-based retail BPO USA partner with domestic specialists trained on your stack, your policies, and your brand voice. We absorb BFCM and holiday spikes without breaking SLA, lift AOV through trained upsell motions, and keep returns fraud in check with disciplined verification.",
+      "Contact Center USA is different: a 100% US-based retail BPO partner with domestic specialists trained on your stack, your policies, and your brand voice. We absorb BFCM and holiday spikes without breaking SLA, lift AOV through trained upsell motions, and keep returns fraud in check with disciplined verification.",
     ],
     bullets: [
       "100% US-based retail specialists — fluent in US carriers, policies, and brands",
@@ -295,8 +297,8 @@ export default function RetailPage() {
   return (
     <ServicePageTemplate
       badge="Retail Call Center Services"
-      title="Professional Call Center Solutions for the Retail Industry"
-      titleHighlight="Retail Industry"
+      title="Retail Call Center Services with US-Based Agents"
+      titleHighlight="Retail Call Center Services"
       subtitle="From order tracking and returns to customer retention and peak season support, we help retailers deliver exceptional shopping experiences that drive loyalty and revenue."
       description="Our retail call center combines deep industry expertise with advanced technology to support brands of all sizes. Whether you need order management, returns processing, upselling programs, or holiday surge staffing, our trained agents represent your brand with the care and knowledge your customers expect."
       features={features}

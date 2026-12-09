@@ -44,7 +44,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "Local In-City Call Center vs. Contact Center USA Nationwide BPO",
+    heading: "Local Austin Call Center vs. Contact Center USA Nationwide BPO",
     intro:
       "Austin companies often start with a local Silicon Hills call center, then hit scale and tooling limits. Here is how a nationwide BPO compares for Austin BPO buyers.",
     leftTitle: "Local Austin In-City Call Center",

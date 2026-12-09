@@ -1,9 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Real Estate Call Center | Contact Center USA";
+const title = "Real Estate Call Center Services | Lead Response & Showings";
 const description =
   "US-based real estate call center support for customer care, inbound calls, outbound outreach, and back office workflows. Request an outsourcing quote.";
 
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best real estate call center providers in the USA — a 100% US-based real estate BPO services operation trusted by residential brokerages, commercial firms, property management companies, and real estate investment groups.",
       "For real estate operators evaluating property management customer support and lead response partners, the math is simple: 30-second response time triples qualified appointment rates, and 24/7 coverage ensures no after-hours lead is lost to a competitor. We deliver both.",
+      <>Related services: <Link href="/industries/virtual-receptionist-services" className="font-semibold text-red hover:underline">US-based virtual receptionist services</Link>, <Link href="/solutions/lead-generation-appointment-setting" className="font-semibold text-red hover:underline">B2B appointment setting</Link> and <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/real-estate-answering-service" className="font-semibold text-red hover:underline">real estate answering services</Link> and <Link href="/blog/property-management-answering-service" className="font-semibold text-red hover:underline">property management answering services</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "<30s", label: "Average lead response time on inbound phone and web-form inquiries" },
@@ -280,8 +282,8 @@ export default function RealEstatePage() {
   return (
     <ServicePageTemplate
       badge="Real Estate Call Center Services"
-      title="Call Center Solutions for Real Estate Professionals"
-      titleHighlight="Real Estate Professionals"
+      title="Real Estate Call Center Services for Agents and Brokerages"
+      titleHighlight="Real Estate Call Center Services"
       subtitle="Never miss a lead again. Our real estate call center qualifies prospects, schedules showings, and keeps your pipeline full — 24 hours a day, 7 days a week."
       description="In real estate, speed wins deals. Our agents respond to every inquiry within seconds, qualify leads against your criteria, and book showings directly on your calendar. Whether you are a solo agent, a brokerage, or a property management firm, we become the reliable front line that keeps your business growing while you focus on closing."
       features={features}

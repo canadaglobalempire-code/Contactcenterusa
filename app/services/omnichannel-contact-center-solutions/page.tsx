@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { OmnichannelContent } from "./Content";
@@ -33,6 +34,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best omnichannel contact center providers in the USA — a 100% US-based omnichannel CX BPO delivering omnichannel customer support in the USA for enterprise brands that are tired of siloed channel performance and repeat-contact customer frustration.",
       "When you compare omnichannel contact center vendors, the difference that matters is whether context actually follows the customer from chat to phone to email. Our platform unifies 7+ channels into a single agent desktop with full conversation history, customer profile, and open-case context — so customers never repeat themselves and agents never work blind.",
+      <>This program works alongside our <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>, <Link href="/services/live-chat-outsourcing" className="font-semibold text-red hover:underline">live chat outsourcing</Link> and <Link href="/solutions/social-media-customer-support" className="font-semibold text-red hover:underline">social media customer support</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/customer-service-best-practices" className="font-semibold text-red hover:underline">customer service best practices</Link> and <Link href="/blog/call-center-kpis" className="font-semibold text-red hover:underline">call center KPIs</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "92%", label: "First-contact resolution on unified omnichannel customer support" },

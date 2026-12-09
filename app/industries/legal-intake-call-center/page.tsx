@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -119,6 +120,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA runs a 100% US-based legal intake call center for personal injury, mass tort, workers' compensation, and consumer law firms — answering live 24/7, screening against your criteria, and getting the retainer signed.",
       "Legal marketing is among the most expensive customer acquisition in the country. Losing a qualified claimant because nobody answered at 11pm on a Saturday is the most expensive mistake a firm can make, and it is entirely preventable.",
+      <>This program works alongside our <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link>, <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link> and <Link href="/industries/virtual-receptionist-services" className="font-semibold text-red hover:underline">US-based virtual receptionist services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/lawyer-answering-service" className="font-semibold text-red hover:underline">lawyer answering services</Link> and <Link href="/blog/after-hours-call-center-best-practices" className="font-semibold text-red hover:underline">after-hours call center best practices</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "24/7", label: "Live intake including nights, weekends, and holidays" },

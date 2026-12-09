@@ -44,7 +44,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "Local In-City Call Center vs. Contact Center USA Nationwide BPO",
+    heading: "Local Jacksonville Call Center vs. Contact Center USA Nationwide BPO",
     intro:
       "Jacksonville companies weighing call center options often compare a local Jax shop with a nationwide BPO. Here is how the two compare for Jacksonville BPO buyers.",
     leftTitle: "Local Jacksonville In-City Call Center",

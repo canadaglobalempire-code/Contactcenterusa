@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best live chat outsourcing providers in the USA — a 100% US-based live chat support BPO delivering 24/7 live chat services for SaaS, ecommerce, healthcare, and financial services brands that refuse to lose leads after business hours.",
       "Unlike generic chat answering services, our live chat agents are recruited, trained, and managed in the USA — fluent in your brand voice, your product catalog, and your sales playbook. Every conversation is an opportunity to deflect a ticket, close a sale, or capture a qualified lead.",
+      <>This program works alongside our <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>, <Link href="/services/omnichannel-contact-center-solutions" className="font-semibold text-red hover:underline">omnichannel contact center solutions</Link> and <Link href="/industries/ecommerce-customer-service-outsourcing" className="font-semibold text-red hover:underline">ecommerce customer service outsourcing</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/cost-to-outsource-customer-service" className="font-semibold text-red hover:underline">the cost to outsource customer service</Link> and <Link href="/blog/customer-service-best-practices" className="font-semibold text-red hover:underline">customer service best practices</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "45%", label: "Average lift in chat-assisted conversion rate" },

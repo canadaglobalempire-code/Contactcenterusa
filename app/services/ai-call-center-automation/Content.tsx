@@ -77,7 +77,7 @@ export function AIAutomationContent() {
                 <Bot className="h-4 w-4" /> A.I. Automation
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                AI-Powered Call Center <span className="text-red">Automation</span> That Delivers Results
+                AI Call Center <span className="text-red">Automation</span> with Human Backup
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
                 Harness the power of artificial intelligence to deliver faster resolutions, reduce costs by up to 60%, and provide round-the-clock customer support — all backed by US-based expertise.

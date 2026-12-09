@@ -1,9 +1,9 @@
 import IndustriesPage from "./IndustriesPage";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Industries Served | Contact Center USA";
+const title = "Call Center Services by Industry | US-Based Agents";
 const description =
-  "Industries Served from Contact Center USA. Learn services, coverage, industries, and quote options for US-based outsourcing.";
+  "US-based call center services for healthcare, insurance, finance, retail, ecommerce, home services, legal and 50+ industries. Compare programs, get a quote.";
 
 export const metadata = {
   title,

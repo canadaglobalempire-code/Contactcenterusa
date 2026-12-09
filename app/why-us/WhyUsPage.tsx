@@ -104,8 +104,8 @@ export default function WhyUsPage() {
               Why Contact Center USA
             </span>
             <h1 className="mx-auto mt-6 max-w-3xl text-4xl font-bold leading-[1.1] text-white sm:text-5xl lg:text-6xl">
-              What Makes Us{" "}
-              <span className="text-red">Different</span>
+              Why Choose a{" "}
+              <span className="text-red">US-Based Call Center</span>
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-white/60">
               We combine US-based talent, enterprise-grade infrastructure, and

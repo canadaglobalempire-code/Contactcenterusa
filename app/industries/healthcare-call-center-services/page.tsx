@@ -1,9 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Healthcare Call Center Services | HIPAA-Compliant Agents";
+const title = "Healthcare Call Center Services | HIPAA-Compliant US Agents";
 const description =
   "HIPAA-compliant healthcare call center services with US-based agents. Patient scheduling, insurance verification and after-hours triage. Get a quote.";
 
@@ -102,6 +103,16 @@ const faqs = [
     answer:
       "Most healthcare clients are fully onboarded within 2-4 weeks. This includes HIPAA compliance setup, EHR integration, custom script development, agent training on your specific protocols, and thorough quality assurance testing before go-live.",
   },
+  {
+    question: "Is your healthcare call center HIPAA compliant and US-based?",
+    answer:
+      "Yes. Agents complete HIPAA training before handling patient information, access is limited to the minimum necessary, and calls are handled by US-based staff. We sign a Business Associate Agreement before any protected health information is shared.",
+  },
+  {
+    question: "What patient calls can a healthcare call center handle?",
+    answer:
+      "Common work includes appointment scheduling and reminders, new patient intake, insurance verification, prescription refill requests, billing questions and after-hours answering with on-call escalation. Clinical decisions stay with your licensed staff.",
+  },
 ];
 
 const seoContent: SEOPattern[] = [
@@ -113,6 +124,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best healthcare BPO services providers in the USA — a 100% US-based, HIPAA compliant call center serving hospitals, multi-specialty clinics, pharma manufacturers, and DME suppliers with patient-grade communication workflows.",
       "For health systems searching for a reliable healthcare call center USA partner, we combine clinically-informed triage protocols, EHR-integrated scheduling, and an independently audited privacy program that has never produced a material HIPAA finding in over a decade of operation.",
+      <>Buyers who need this often also compare <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link>, <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link> and <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/hipaa-compliant-call-center-services" className="font-semibold text-red hover:underline">HIPAA-compliant call center services</Link> and <Link href="/blog/medical-call-center-services" className="font-semibold text-red hover:underline">medical call center services</Link> explain cost and fit.</>,
     ],
     stats: [
       { stat: "HIPAA", label: "Independently audited privacy program with zero material findings" },
@@ -290,9 +302,9 @@ export default function HealthcarePage() {
   return (
     <ServicePageTemplate
       badge="Healthcare Call Center Services"
-      title="Expert Call Center Solutions for Healthcare Providers"
-      titleHighlight="Healthcare Providers"
-      subtitle="HIPAA-compliant patient communication services that improve outcomes, reduce wait times, and let your clinical team focus on care delivery."
+      title="HIPAA-Compliant Healthcare Call Center Services"
+      titleHighlight="Healthcare Call Center Services"
+      subtitle="Our healthcare call center services give providers HIPAA-compliant, US-based agents for scheduling, intake and patient questions, so wait times drop and clinical staff can focus on care."
       description="Our healthcare call center combines deep industry expertise with rigorous HIPAA compliance to deliver patient experiences that reflect the quality of your practice. From appointment scheduling and insurance verification to after-hours triage, we handle the communication workload so your staff can focus on what matters most — patient care."
       features={features}
       benefits={benefits}

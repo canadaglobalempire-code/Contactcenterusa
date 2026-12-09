@@ -1,9 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Pharmaceuticals Call Center | Contact Center USA";
+const title = "Pharmaceutical Call Center Services | Patient & HCP Support";
 const description =
   "US-based pharmaceuticals call center support for customer care, inbound calls, outbound outreach, and back office workflows. Request an outsourcing quote.";
 
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best pharmaceutical call center providers in the USA — a 100% US-based pharma BPO services partner delivering FDA-compliant adverse event reporting, HIPAA-compliant patient assistance programs, specialty pharmacy hub services, and HCP support lines for branded and specialty products.",
       "For medical affairs, patient services, and commercial leaders searching for pharmaceutical customer service outsourcing that can actually carry regulatory weight, we staff pharmacovigilance-trained agents, pharmacist-supervised MI teams, and SOC 2 Type II-certified infrastructure with zero missed FDA submissions across our book.",
+      <>Buyers who need this often also compare <Link href="/industries/healthcare-call-center-services" className="font-semibold text-red hover:underline">healthcare call center services</Link>, <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link> and <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/hipaa-compliant-call-center-services" className="font-semibold text-red hover:underline">HIPAA-compliant call center services</Link> and <Link href="/blog/how-to-choose-call-center-partner" className="font-semibold text-red hover:underline">how to choose a call center partner</Link> explain cost and fit.</>,
     ],
     stats: [
       { stat: "100%", label: "On-time FDA adverse event submissions across client book" },
@@ -300,8 +302,8 @@ export default function PharmaceuticalsPage() {
   return (
     <ServicePageTemplate
       badge="Pharmaceutical Call Center Services"
-      title="Compliant Call Center Solutions for Pharmaceutical Companies"
-      titleHighlight="Pharmaceutical Companies"
+      title="Pharmaceutical Call Center Services for Patient Programs"
+      titleHighlight="Pharmaceutical Call Center Services"
       subtitle="FDA-compliant patient support, adverse event reporting, and HCP services that help pharmaceutical companies deliver better patient outcomes while meeting every regulatory requirement."
       description="Our pharmaceutical call center services are built on a foundation of regulatory compliance and clinical accuracy. From patient assistance program management and adverse event reporting to medical information services and clinical trial support, we partner with pharmaceutical manufacturers to deliver programs that improve patient access, ensure safety reporting compliance, and support commercial success."
       features={features}

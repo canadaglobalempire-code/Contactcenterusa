@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -111,8 +112,9 @@ const seoContent: SEOPattern[] = [
     heading: "Remote Customer Support Outsourcing with US Work-From-Home Agents",
     accent: "Remote Customer Support Outsourcing",
     body: [
-      "Contact Center USA is one of the best virtual remote support providers in the USA — a 100% US-based virtual support BPO USA operation running secure, distributed work-from-home agent programs, virtual assistant services, and remote technical support for brands that want national talent without national real estate.",
+      "Contact Center USA is one of the best virtual remote support providers in the USA — a 100% US-based virtual support BPO operation running secure, distributed work-from-home agent programs, virtual assistant services, and remote technical support for brands that want national talent without national real estate.",
       "For companies evaluating remote customer support outsourcing, we combine nationwide agent recruiting, SOC 2 Type II locked-down infrastructure, and real-time workforce management — so you get the reach and resilience of a distributed workforce with the discipline of a traditional brick-and-mortar operation.",
+      <>Related services: <Link href="/solutions/work-from-home-solutions" className="font-semibold text-red hover:underline">work-from-home call center solutions</Link>, <Link href="/solutions/technical-support-outsourcing" className="font-semibold text-red hover:underline">technical support outsourcing</Link> and <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/onshore-vs-offshore-vs-nearshore" className="font-semibold text-red hover:underline">onshore vs. offshore vs. nearshore call centers</Link> and <Link href="/blog/benefits-us-based-call-center" className="font-semibold text-red hover:underline">the benefits of a US-based call center</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "30%", label: "Average reduction in operating cost vs. facility-based contact centers" },
@@ -201,7 +203,7 @@ const seoContent: SEOPattern[] = [
     eyebrow: "Industries",
     heading: "Industries We Serve with Virtual Remote Support",
     intro:
-      "Each vertical carries its own compliance and data-handling requirements. Our virtual support BPO USA infrastructure is pre-certified for the industries we serve most.",
+      "Each vertical carries its own compliance and data-handling requirements. Our virtual support BPO infrastructure is pre-certified for the industries we serve most.",
     items: [
       {
         icon: "heart-pulse",
@@ -237,7 +239,7 @@ const seoContent: SEOPattern[] = [
     imagePosition: "right",
     body: [
       "Most remote customer support outsourcing providers either offshore the work entirely or run loose BYOD work-from-home models that fail enterprise security review. Neither is acceptable for regulated industries or for brands that care about the customer experience.",
-      "Contact Center USA is a US-based virtual support BPO USA operation — SOC 2 Type II, HIPAA, and PCI DSS certified, with company-issued hardware, locked-down VDI, and the same real-time WFM we run in brick-and-mortar sites. You get distributed reach without distributed risk.",
+      "Contact Center USA is a US-based virtual support BPO operation — SOC 2 Type II, HIPAA, and PCI DSS certified, with company-issued hardware, locked-down VDI, and the same real-time WFM we run in brick-and-mortar sites. You get distributed reach without distributed risk.",
     ],
     bullets: [
       "100% US-based remote agents, recruited across all 50 states",
@@ -297,8 +299,8 @@ export default function VirtualRemoteSupportPage() {
       badge="Virtual & Remote Support"
       title="Virtual Remote Support & Remote Customer Support Outsourcing"
       titleHighlight="Remote Customer Support Outsourcing"
-      subtitle="One of the leading virtual support BPO USA operations — our nationwide virtual remote support and remote customer support outsourcing programs deliver enterprise security, SOC 2 infrastructure, and real-time workforce management."
-      description="The future of customer support is distributed. Our virtual remote support and remote customer support outsourcing programs give you access to the best agents across the country without the overhead of physical facilities. Every remote agent operates within our virtual support BPO USA infrastructure with the same quality standards, real-time coaching, and performance accountability as an onsite team. Whether you need full work-from-home programs, virtual assistants, or hybrid flexibility, we deliver the talent and technology to make remote work flawlessly."
+      subtitle="One of the leading virtual support BPO operations — our nationwide virtual remote support and remote customer support outsourcing programs deliver enterprise security, SOC 2 infrastructure, and real-time workforce management."
+      description="The future of customer support is distributed. Our virtual remote support and remote customer support outsourcing programs give you access to the best agents across the country without the overhead of physical facilities. Every remote agent operates within our virtual support BPO infrastructure with the same quality standards, real-time coaching, and performance accountability as an onsite team. Whether you need full work-from-home programs, virtual assistants, or hybrid flexibility, we deliver the talent and technology to make remote work flawlessly."
       features={features}
       benefits={benefits}
       image="/images/cc-agent-laptop.jpg"

@@ -1,9 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Airlines Call Center | Contact Center USA";
+const title = "Airline Call Center Outsourcing | US-Based Reservations";
 const description =
   "US-based airlines call center support for customer care, inbound calls, outbound outreach, and back office workflows. Request an outsourcing quote.";
 
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best airlines call center providers in the USA — a 100% US-based airline BPO services operation with deep GDS expertise, IATA-aligned training, and 24/7/365 surge capacity purpose-built for passenger airlines.",
       "For airlines, regional carriers, and travel partners searching for a reliable airline customer service outsourcing partner, we deliver faster rebooking, higher NPS, and resilient coverage through the peaks, storms, and IROPS that define modern aviation.",
+      <>Buyers who need this often also compare <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link>, <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link> and <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/after-hours-call-center-best-practices" className="font-semibold text-red hover:underline">after-hours call center best practices</Link> and <Link href="/blog/call-center-sla-best-practices" className="font-semibold text-red hover:underline">call center SLA best practices</Link> explain cost and fit.</>,
     ],
     stats: [
       { stat: "300%", label: "Surge capacity activation during IROPS within 4–6 hours" },
@@ -295,8 +297,8 @@ export default function AirlinesPage() {
   return (
     <ServicePageTemplate
       badge="Airlines Call Center Services"
-      title="Professional Call Center Solutions for the Airlines Industry"
-      titleHighlight="Airlines Industry"
+      title="Airline Call Center Outsourcing for US Carriers"
+      titleHighlight="Airline Call Center Outsourcing"
       subtitle="From reservations and rebooking to crisis management and loyalty programs, we help airlines deliver exceptional passenger experiences at every touchpoint."
       description="Our airlines call center combines deep aviation industry knowledge with advanced technology to support carriers of all sizes. Whether you need reservation management, irregular operations support, baggage tracking, or dedicated frequent flyer services, our trained agents represent your brand with the expertise your passengers expect."
       features={features}

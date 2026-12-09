@@ -69,8 +69,9 @@ const seoContent: SEOPattern[] = [
     heading: "Financial Call Center Outsourcing for Banks, Credit Unions and Lenders",
     accent: "Financial Call Center Outsourcing",
     body: [
-      "Contact Center USA is one of the best financial call center services providers in the USA — a 100% US-based financial services bpo usa operator delivering PCI-DSS compliant payment processing, FDCPA-compliant collections, and professional billing support from secure domestic facilities.",
+      "Contact Center USA is one of the best financial call center services providers in the USA — a 100% US-based financial services BPO operator delivering PCI-DSS compliant payment processing, FDCPA-compliant collections, and professional billing support from secure domestic facilities.",
       "For banks, credit unions, lenders, insurers, and healthcare systems searching for banking call center outsourcing with zero tolerance for compliance risk, we combine trained on-shore agents with a quality program that has never produced a material regulatory finding — protecting both your revenue and your brand.",
+      <>This program works alongside our <Link href="/industries/financial-services-call-center" className="font-semibold text-red hover:underline">financial services call center support</Link>, <Link href="/services/debt-collection-outsourcing" className="font-semibold text-red hover:underline">debt collection outsourcing</Link> and <Link href="/industries/insurance-call-center-outsourcing" className="font-semibold text-red hover:underline">insurance call center outsourcing</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/benefits-us-based-call-center" className="font-semibold text-red hover:underline">the benefits of a US-based call center</Link> and <Link href="/blog/how-to-choose-call-center-partner" className="font-semibold text-red hover:underline">how to choose a call center partner</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "35%+", label: "Recovery lift on past-due receivables vs. in-house teams" },
@@ -81,9 +82,9 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "In-House vs. Contact Center USA BPO",
+    heading: "In-House Financial Call Center vs. Outsourced",
     intro:
-      "Every finance or revenue leader faces the same decision: staff a compliant internal financial call center or partner with a specialized financial services bpo usa provider. Here's how the two compare on the factors that actually drive recovery, cost, and regulatory defense.",
+      "Every finance or revenue leader faces the same decision: staff a compliant internal financial call center or partner with a specialized financial services BPO provider. Here's how the two compare on the factors that actually drive recovery, cost, and regulatory defense.",
     leftTitle: "Internal In-House Team",
     rightTitle: "Contact Center USA BPO",
     rows: [
@@ -130,7 +131,7 @@ const seoContent: SEOPattern[] = [
     eyebrow: "How It Works",
     heading: "Our PCI-DSS & FDCPA-Compliant Financial Workflow",
     intro:
-      "Every financial services bpo usa engagement flows through the same rigorous five-stage workflow — engineered to maximize recovery and customer satisfaction while keeping regulators at arm's length.",
+      "Every financial services BPO engagement flows through the same rigorous five-stage workflow — engineered to maximize recovery and customer satisfaction while keeping regulators at arm's length.",
     steps: [
       {
         title: "Compliance Assessment",
@@ -195,7 +196,7 @@ const seoContent: SEOPattern[] = [
     imagePosition: "right",
     body: [
       "Offshore vendors struggle with US consumer finance portfolios — accent bias reduces right-party contact rates, and cultural distance erodes trust at exactly the moment you need it. Low-cost domestic providers cut corners on FDCPA, TCPA, and PCI-DSS training, exposing clients to lawsuits and data breaches. Enterprise-scale BPOs bury you in pricing complexity with soft SLAs.",
-      "Contact Center USA is different: a 100% US-based financial services bpo usa partner operating from PCI-DSS Level 1 audited facilities, staffed by FDCPA-certified agents and backed by a compliance program with zero material regulatory findings — all at 40% lower fully loaded cost than internal equivalents.",
+      "Contact Center USA is different: a 100% US-based financial services BPO partner operating from PCI-DSS Level 1 audited facilities, staffed by FDCPA-certified agents and backed by a compliance program with zero material regulatory findings — all at 40% lower fully loaded cost than internal equivalents.",
     ],
     bullets: [
       "100% US-based agents for financial call center services — no offshore handoffs",
@@ -210,7 +211,7 @@ const seoContent: SEOPattern[] = [
     eyebrow: "Get Started",
     heading: "Ready to evaluate a better financial call center services partner?",
     accent: "better financial call center",
-    body: "If your payment operations are stretched, your receivables are aging, or your current financial services bpo usa vendor is missing recovery targets, request a free consultation. We'll benchmark your PCI posture, recovery rate, and cost-per-transaction — then show you exactly what banking call center outsourcing with Contact Center USA would look like.",
+    body: "If your payment operations are stretched, your receivables are aging, or your current financial services BPO vendor is missing recovery targets, request a free consultation. We'll benchmark your PCI posture, recovery rate, and cost-per-transaction — then show you exactly what banking call center outsourcing with Contact Center USA would look like.",
     ctaLabel: "Request a Free Consultation",
     ctaHref: "/contact",
   },
@@ -232,7 +233,7 @@ export default function FinancialSolutionsContent() {
                 <DollarSign className="h-4 w-4" /> Financial Solutions
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                Secure Financial Call Center <span className="text-red">Services</span> You Can Trust
+                Financial Call Center <span className="text-red">Outsourcing</span> for Banks and Lenders
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
                 PCI-compliant payment processing, professional collections outsourcing, and expert billing support — all handled by trained US-based agents who protect your revenue and your reputation.

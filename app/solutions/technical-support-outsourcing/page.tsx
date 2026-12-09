@@ -1,12 +1,13 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServiceSchema } from "@/components/shared/ServiceSchema";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import Content from "./Content";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Technical Support Outsourcing | US-Based Tier 1-3 Desk";
+const title = "Technical Support Outsourcing | US-Based Tier 1\u20133 Help Desk";
 const description =
-  "Outsourced technical support with US-based Tier 1, 2 and 3 engineers. 24/7 help desk, ticket triage and escalation management. Request a free quote.";
+  "Technical support outsourcing with US-based Tier 1, 2 and 3 agents for software, SaaS, hardware and IT help desk support. 24/7 coverage. Request a quote.";
 
 export const metadata: Metadata = {
   title,
@@ -32,8 +33,9 @@ const seoContent: SEOPattern[] = [
     heading: "Technical Support Outsourcing for Tier 1, 2 and 3",
     accent: "Technical Support Outsourcing",
     body: [
-      "Contact Center USA is one of the best technical support outsourcing providers in the USA — a 100% US-based tech support BPO USA partner delivering Tier 1, Tier 2, and Tier 3 support across software, SaaS, hardware, and internal IT help desk programs.",
+      "Contact Center USA is one of the best technical support outsourcing providers in the USA — a 100% US-based tech support BPO partner delivering Tier 1, Tier 2, and Tier 3 support across software, SaaS, hardware, and internal IT help desk programs.",
       "For product, IT, and CX leaders searching for tier 2 3 support outsourcing that can actually deflect escalations and close complex tickets, we staff domestic engineers and technicians, integrate with Zendesk, Jira Service Management, ServiceNow, and Salesforce, and deliver 82% first-call resolution at 50% lower blended cost per ticket.",
+      <>Related services: <Link href="/solutions/information-technology-services" className="font-semibold text-red hover:underline">IT help desk outsourcing</Link>, <Link href="/industries/saas-technology-support" className="font-semibold text-red hover:underline">SaaS customer support outsourcing</Link> and <Link href="/services/live-chat-outsourcing" className="font-semibold text-red hover:underline">live chat outsourcing</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/call-center-kpis" className="font-semibold text-red hover:underline">call center KPIs</Link> and <Link href="/blog/how-to-choose-call-center-partner" className="font-semibold text-red hover:underline">how to choose a call center partner</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "82%", label: "Measured first-call resolution across Tier 1 and Tier 2 programs" },
@@ -120,7 +122,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "featured-industries",
     eyebrow: "Industries",
-    heading: "Industries We Support With Tech Support BPO USA",
+    heading: "Industries We Support With Tech Support BPO",
     intro:
       "Tech support motions differ sharply by product and industry. Our pods are staffed and trained for the specific stack each client operates.",
     items: [
@@ -158,7 +160,7 @@ const seoContent: SEOPattern[] = [
     imagePosition: "right",
     body: [
       "Most technical support outsourcing vendors are script-following Tier 1 shops that escalate anything harder than a password reset straight back to your engineering team. The backlog grows, the CSAT drops, and your senior engineers never escape queue work.",
-      "Contact Center USA is different: a 100% US-based tech support BPO USA partner with real Tier 2 and Tier 3 engineers, reproducible environment labs, and runbooks that actually close complex tickets. We deflect, triage, and resolve — so your product team can ship instead of firefight.",
+      "Contact Center USA is different: a 100% US-based tech support BPO partner with real Tier 2 and Tier 3 engineers, reproducible environment labs, and runbooks that actually close complex tickets. We deflect, triage, and resolve — so your product team can ship instead of firefight.",
     ],
     bullets: [
       "100% US-based engineers and technicians — Tier 1, Tier 2, and Tier 3",

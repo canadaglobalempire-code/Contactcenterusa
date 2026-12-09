@@ -5,9 +5,9 @@ import { SITE_BASE_URL } from "@/lib/ai-context";
 import { generateCollectionPageSchema } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "US Call Center & BPO Service Areas | Contact Center USA";
+const title = "US Call Center Locations & Coverage by State";
 const description =
-  "US-based call center and BPO service coverage across all 50 states, with local guidance for major markets, industries, time zones, and compliance needs.";
+  "US-based call center coverage in all 50 states, with state guides for Texas, California, Florida, New York and more: time zones, laws and local industries.";
 
 export const metadata: Metadata = {
   title,

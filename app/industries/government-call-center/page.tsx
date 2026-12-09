@@ -1,9 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Government Call Center | Contact Center USA";
+const title = "Government Contact Center Outsourcing | Agency Support";
 const description =
   "US-based government call center support for customer care, inbound calls, outbound outreach, and back office workflows. Request an outsourcing quote.";
 
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best government call center providers in the USA — a 100% US-based, FedRAMP-ready government contact center BPO with Section 508 accessibility, secure PII handling, and citizen-services experience across federal, state, and local agencies.",
       "For agencies evaluating public sector outsourcing, we deliver faster wait times, higher constituent satisfaction, and audit-clean operations across benefits, 311, compliance hotlines, and emergency notification.",
+      <>This program works alongside our <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link>, <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link> and <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/benefits-us-based-call-center" className="font-semibold text-red hover:underline">the benefits of a US-based call center</Link> and <Link href="/blog/call-center-rfp-template" className="font-semibold text-red hover:underline">writing a call center RFP</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "99.9%", label: "Data security compliance across federal and state programs we operate" },
@@ -295,8 +297,8 @@ export default function GovernmentPage() {
   return (
     <ServicePageTemplate
       badge="Government Call Center Services"
-      title="Secure Call Center Solutions for Government Agencies"
-      titleHighlight="Government Agencies"
+      title="Government Contact Center Outsourcing for Agencies"
+      titleHighlight="Government Contact Center"
       subtitle="FedRAMP-ready citizen support services that meet the highest security standards while delivering the responsive, accessible service your constituents deserve."
       description="Our government call center services are built on a foundation of security, compliance, and accessibility. We partner with federal, state, and local agencies to deliver citizen-facing programs that meet rigorous regulatory requirements while providing the responsive, empathetic service that builds public trust. From benefits enrollment to emergency notification, we handle the full spectrum of government communication needs."
       features={features}

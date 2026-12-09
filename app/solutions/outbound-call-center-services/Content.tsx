@@ -60,6 +60,8 @@ const faqs = [
   { question: "How quickly can you launch an outbound calling campaign?", answer: "Most campaigns launch within 2-3 weeks from kickoff. This includes script development, agent training, list preparation, compliance review, system setup, and pilot testing. Urgent campaigns with simpler scope can be fast-tracked to launch in as few as 7-10 business days." },
   { question: "What is the typical ROI of outbound telemarketing?", answer: "Our clients typically see 200-400% ROI on outbound campaigns. Win-back campaigns often recover 15-25% of lapsed customers. Upsell programs increase average customer value by 10-20%. And appointment-setting campaigns generate qualified meetings at 40-60% lower cost than in-house prospecting teams." },
   { question: "How do you handle Do Not Call lists and opt-outs?", answer: "We scrub all calling lists against the National DNC Registry, state-specific DNC lists, and your internal suppression lists before every campaign. Opt-out requests are processed in real time and added to suppression lists immediately. Our compliance system is audited daily and we maintain full documentation for regulatory inquiries." },
+  { question: "Are your outbound callers located in the United States?", answer: "Yes. All outbound calling is done by US-based agents. That matters for B2B buyers and consumers who respond better to native English speakers, and it keeps your campaign under US consent and calling-hour rules." },
+  { question: "What do you need to start an outbound calling campaign?", answer: "We need your target list or lead source, the goal of each call (appointment, sale, renewal, survey or reminder), your consent records, your CRM or dialer access, and the hours you want calls made. We then build the script, test it in a pilot, and scale once results are agreed." },
 ];
 
 export default function OutboundServicesContent({ seoContent }: { seoContent?: SEOPattern[] } = {}) {
@@ -78,10 +80,10 @@ export default function OutboundServicesContent({ seoContent }: { seoContent?: S
                 <PhoneOutgoing className="h-4 w-4" /> Outbound Call Center Services
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                Revenue-Driving <span className="text-red">Outbound Campaigns</span> That Convert
+                Outbound Call Center Services <span className="text-red">with US-Based Agents</span>
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
-                From telemarketing and surveys to win-back campaigns and upselling, our US-based agents deliver TCPA-compliant outbound programs that generate measurable revenue and ROI.
+                Our outbound call center services use US-based agents for telemarketing, lead follow-up, surveys, win-back and upsell campaigns, run under TCPA rules and reported against revenue.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-6">
                 <div className="flex items-center gap-2 text-sm text-white/60"><CheckCircle className="h-4 w-4 text-red" /> 22% Avg Conversion Rate</div>

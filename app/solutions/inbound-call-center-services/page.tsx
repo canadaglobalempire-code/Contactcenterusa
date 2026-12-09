@@ -3,9 +3,9 @@ import { ServiceSchema } from "@/components/shared/ServiceSchema";
 import Content from "./Content";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Inbound Call Center Services | 24/7 US Answering";
+const title = "Inbound Call Center Services | 24/7 US-Based Agents";
 const description =
-  "Inbound call center services with 24/7 US-based agents. Overflow, after-hours and full-time coverage across phone, chat and email. Get a quote.";
+  "Inbound call center services with 24/7 US-based agents for customer service, order taking, help desk, scheduling and overflow calls. Get an inbound quote.";
 
 export const metadata: Metadata = {
   title,

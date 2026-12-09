@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -111,6 +112,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA answers for dental practices and DSOs with US-based agents — new patient calls, hygiene recall, insurance verification, schedule fill, and after-hours emergency triage.",
       "A dental front desk is asked to check patients out, answer the phone, verify benefits, and manage the schedule simultaneously. When those collide, the call is what gives — and the call that gives is often the highest-value one the practice will get that week.",
+      <>Related services: <Link href="/industries/healthcare-call-center-services" className="font-semibold text-red hover:underline">healthcare call center services</Link>, <Link href="/industries/virtual-receptionist-services" className="font-semibold text-red hover:underline">US-based virtual receptionist services</Link> and <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/hipaa-compliant-call-center-services" className="font-semibold text-red hover:underline">HIPAA-compliant call center services</Link> and <Link href="/blog/medical-call-center-services" className="font-semibold text-red hover:underline">medical call center services</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "3 rings", label: "Target answer speed on every routed call" },

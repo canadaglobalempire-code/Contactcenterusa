@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -137,6 +138,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best it services outsourcing providers in the USA — a 100% US-based IT help desk BPO and managed IT services USA operator delivering Level 1–3 support, cloud administration, and enterprise-grade cybersecurity from secure domestic facilities.",
       "For businesses searching for managed it services usa partners that combine certified engineers, 24/7 NOC coverage, and predictable fixed-fee pricing, we replace fragmented vendors, aging internal help desks, and unpredictable ticket volumes with a single outsourced it support function built around your SLAs.",
+      <>This program works alongside our <Link href="/solutions/technical-support-outsourcing" className="font-semibold text-red hover:underline">technical support outsourcing</Link>, <Link href="/industries/saas-technology-support" className="font-semibold text-red hover:underline">SaaS customer support outsourcing</Link> and <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/call-center-kpis" className="font-semibold text-red hover:underline">call center KPIs</Link> and <Link href="/blog/call-center-sla-best-practices" className="font-semibold text-red hover:underline">call center SLA best practices</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "95%", label: "First-contact resolution across tiered IT help desk BPO tickets" },

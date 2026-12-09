@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -112,7 +113,8 @@ const seoContent: SEOPattern[] = [
     accent: "Work-From-Home Call Center Solutions",
     body: [
       "Contact Center USA is one of the best work from home call center providers in the USA — a 100% US-based remote agent BPO with fully audited VDI, PCI-DSS, HIPAA, and SOC 2-aligned remote infrastructure supporting hundreds of distributed agents on any given day.",
-      "For operations leaders searching for a WFH BPO USA partner that delivers on-site performance from distributed agents, we build secure remote stacks, monitor screen and adherence in real time, and manage the agent experience end-to-end — so the cost savings of WFH don't come at the expense of quality or compliance.",
+      "For operations leaders searching for a WFH BPO partner that delivers on-site performance from distributed agents, we build secure remote stacks, monitor screen and adherence in real time, and manage the agent experience end-to-end — so the cost savings of WFH don't come at the expense of quality or compliance.",
+      <>Related services: <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>, <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link> and <Link href="/solutions/call-monitoring-services" className="font-semibold text-red hover:underline">call monitoring and QA services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/onshore-vs-offshore-vs-nearshore" className="font-semibold text-red hover:underline">onshore vs. offshore vs. nearshore call centers</Link> and <Link href="/blog/benefits-us-based-call-center" className="font-semibold text-red hover:underline">the benefits of a US-based call center</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "50%", label: "Average reduction in facility and real-estate cost from WFH conversion" },
@@ -123,7 +125,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "On-Site Call Center vs. Work From Home BPO USA",
+    heading: "On-Site Call Center vs. Work From Home BPO",
     intro:
       "Most leaders assume on-site means control and WFH means risk. Here's how the two models actually compare when WFH is run by a disciplined remote agent BPO instead of improvised in a crisis.",
     leftTitle: "Internal In-House Team",
@@ -199,7 +201,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "featured-industries",
     eyebrow: "Industries",
-    heading: "Industries That Run Remote With Our WFH BPO USA",
+    heading: "Industries That Run Remote With Our WFH BPO",
     intro:
       "Remote agent BPO works across regulated and high-volume industries when security, monitoring, and agent experience are designed in from day one.",
     items: [
@@ -236,7 +238,7 @@ const seoContent: SEOPattern[] = [
     image: "/images/cc-management.jpg",
     imagePosition: "right",
     body: [
-      "Most WFH BPO USA vendors are legacy brick-and-mortar operators who shifted to remote during the pandemic and never built the monitoring, security, or agent experience infrastructure to do it properly. The result: data leakage, adherence drift, and rising attrition after the initial cost savings wear off.",
+      "Most WFH BPO vendors are legacy brick-and-mortar operators who shifted to remote during the pandemic and never built the monitoring, security, or agent experience infrastructure to do it properly. The result: data leakage, adherence drift, and rising attrition after the initial cost savings wear off.",
       "Contact Center USA was built for distributed operations. We run 100% US-based remote agents on audited VDI, measure adherence and QA continuously, and deliver on-site performance from WFH — with the compliance posture regulators and auditors actually accept.",
     ],
     bullets: [
@@ -295,8 +297,8 @@ export default function WorkFromHomeSolutionsPage() {
   return (
     <ServicePageTemplate
       badge="Work-From-Home Solutions"
-      title="Work-From-Home Contact Center Solutions for the Modern Workforce"
-      titleHighlight="Modern Workforce"
+      title="Work-From-Home Contact Center Solutions with US Agents"
+      titleHighlight="Work-From-Home"
       subtitle="Enable secure, high-performing remote agents with complete infrastructure, monitoring, and management tools built for distributed contact centers."
       description="Our work-from-home solutions provide everything you need to run a distributed contact center that performs as well or better than traditional on-site operations. From secure remote infrastructure and virtual desktops to performance monitoring and virtual training, we deliver the technology, processes, and expertise to make remote work a strategic advantage for your business."
       features={features}

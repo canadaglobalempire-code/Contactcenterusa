@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best call monitoring services providers in the USA — a 100% US-based call quality monitoring BPO with certified QA analysts, custom scorecards, and enterprise-grade recording infrastructure across every channel.",
       "For enterprises searching for the best call center QA services in the USA, we deliver consistent quality uplift, defensible compliance evidence, and agent-development programs that actually move QA scores and CSAT in the same direction.",
+      <>Related services: <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>, <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link> and <Link href="/services/omnichannel-contact-center-solutions" className="font-semibold text-red hover:underline">omnichannel contact center solutions</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/call-center-kpis" className="font-semibold text-red hover:underline">call center KPIs</Link> and <Link href="/blog/call-center-sla-best-practices" className="font-semibold text-red hover:underline">call center SLA best practices</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "40%", label: "Average lift in QA scores within 90 days of program launch" },
@@ -295,7 +297,7 @@ export default function CallMonitoringServicesPage() {
   return (
     <ServicePageTemplate
       badge="Call Monitoring Services"
-      title="Professional Call Monitoring & Quality Assurance Solutions"
+      title="Call Monitoring & Call Center Quality Assurance Services"
       titleHighlight="Quality Assurance"
       subtitle="Elevate agent performance, ensure compliance, and deliver consistently exceptional customer experiences with our comprehensive call monitoring platform."
       description="Our call monitoring services combine real-time listening, AI-powered analytics, and custom QA scorecards to give you complete visibility into every customer interaction. From live whisper coaching to automated compliance auditing, we provide the tools and expertise to continuously improve your contact center quality."

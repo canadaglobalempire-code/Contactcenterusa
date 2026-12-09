@@ -78,7 +78,7 @@ export function DigitalCXContent({ seoContent }: { seoContent?: SEOPattern[] }) 
                 <Globe className="h-4 w-4" /> Digital & CX Services
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                Digital Customer <span className="text-red">Experience</span> Your Customers Expect
+                Digital Customer <span className="text-red">Experience</span> Services
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
                 Meet your customers wherever they are — social media, live chat, email, or mobile — with unified omnichannel CX services powered by US-based digital specialists delivering 95% satisfaction rates.

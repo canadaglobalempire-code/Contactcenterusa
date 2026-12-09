@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -107,6 +108,7 @@ const seoSections: SEOPattern[] = [
     body: [
       "When front-desk medical staff juggle check-ins, insurance verification, and constantly ringing phones, patient wait times increase, billing errors rise, and patient satisfaction plunges.",
       "Contact Center USA provides dedicated, HIPAA-trained US healthcare agents who handle all appointment scheduling, insurance pre-checks, directions, and after-hours triage—integrating directly with your EHR.",
+      <>Buyers who need this often also compare <Link href="/industries/healthcare-call-center-services" className="font-semibold text-red hover:underline">healthcare call center services</Link>, <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link> and <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/hipaa-compliant-call-center-services" className="font-semibold text-red hover:underline">HIPAA-compliant call center services</Link> and <Link href="/blog/medical-call-center-services" className="font-semibold text-red hover:underline">medical call center services</Link> explain cost and fit.</>,
     ],
     stats: [
       { stat: "HIPAA", label: "Fully compliant domestic healthcare agents" },

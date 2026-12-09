@@ -3,9 +3,9 @@ import { pageMeta } from "@/lib/seo-config";
 import { ContactHero } from "./ContactHero";
 import { ContactFormSection } from "./ContactFormSection";
 
-const title = "Call Center Quote Request | Contact Center USA";
+const title = "Get a Call Center Outsourcing Quote | Contact Center USA";
 const description =
-  "Request a call center outsourcing quote from Contact Center USA. Share your volume, channels, hours, and timeline to get the right support model.";
+  "Request a call center outsourcing quote from a US-based team. Share your call volume, channels, hours and start date, and we reply within one business day.";
 
 export const metadata: Metadata = {
   title,

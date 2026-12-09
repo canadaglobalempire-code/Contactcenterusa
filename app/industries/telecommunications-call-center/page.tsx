@@ -1,9 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Telecommunications Call Center | Contact Center USA";
+const title = "Telecom Call Center Outsourcing | Subscriber Support";
 const description =
   "US-based telecommunications call center support for customer care, inbound calls, outbound outreach, and back office workflows. Request an outsourcing quote.";
 
@@ -111,8 +112,9 @@ const seoContent: SEOPattern[] = [
     heading: "Telecom Call Center Outsourcing for Carriers and Internet Providers",
     accent: "Telecom Call Center Outsourcing",
     body: [
-      "Contact Center USA is one of the best telecom call center providers in the USA — a 100% US-based telecommunications BPO USA operation trusted by wireless carriers, wireline providers, broadband and fiber operators, MVNOs, cable operators, and MSOs.",
+      "Contact Center USA is one of the best telecom call center providers in the USA — a 100% US-based telecommunications BPO operation trusted by wireless carriers, wireline providers, broadband and fiber operators, MVNOs, cable operators, and MSOs.",
       "For telecom leaders evaluating telecom customer service outsourcing, the metrics that matter are first-call resolution, technician dispatch avoidance, and subscriber save rate on porting-out interactions. We deliver meaningful movement on all three.",
+      <>Related services: <Link href="/solutions/technical-support-outsourcing" className="font-semibold text-red hover:underline">technical support outsourcing</Link>, <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link> and <Link href="/solutions/outbound-call-center-services" className="font-semibold text-red hover:underline">outbound call center services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/call-center-kpis" className="font-semibold text-red hover:underline">call center KPIs</Link> and <Link href="/blog/in-house-vs-outsourced-call-center" className="font-semibold text-red hover:underline">in-house vs. outsourced call centers</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "85%", label: "First-call resolution across Tier 1 and Tier 2 technical support queues" },
@@ -125,7 +127,7 @@ const seoContent: SEOPattern[] = [
     eyebrow: "Head to Head",
     heading: "In-House Telecom Operations vs. Contact Center USA BPO",
     intro:
-      "Every telecom operator weighs the same decision: maintain internal tier 1-2 capacity or outsource to a specialized telecommunications BPO USA operator. Here's how the two compare on the factors that drive cost-to-serve and subscriber lifetime value.",
+      "Every telecom operator weighs the same decision: maintain internal tier 1-2 capacity or outsource to a specialized telecommunications BPO operator. Here's how the two compare on the factors that drive cost-to-serve and subscriber lifetime value.",
     leftTitle: "Internal In-House Team",
     rightTitle: "Contact Center USA BPO",
     rows: [
@@ -295,8 +297,8 @@ export default function TelecommunicationsPage() {
   return (
     <ServicePageTemplate
       badge="Telecommunications Call Center Services"
-      title="Expert Call Center Solutions for Telecommunications Providers"
-      titleHighlight="Telecommunications Providers"
+      title="Telecom Call Center Outsourcing for Carriers and ISPs"
+      titleHighlight="Telecom Call Center Outsourcing"
       subtitle="From tier 1 troubleshooting to advanced network support, we help telecom providers deliver the technical expertise and customer care that reduces churn and drives subscriber growth."
       description="Our telecommunications call center combines deep technical knowledge with proven customer experience strategies to support wireless, wireline, broadband, and MVNO providers. We handle millions of telecom interactions annually — resolving technical issues, processing service changes, retaining at-risk subscribers, and driving revenue through upgrade campaigns. Our agents become a seamless extension of your brand."
       features={features}

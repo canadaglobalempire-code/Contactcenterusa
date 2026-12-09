@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best dialer administration providers in the USA — an ACD administration BPO with certified engineers across Five9, NICE CXone, Genesys, Avaya, Cisco, Amazon Connect, and Twilio Flex, managing predictive dialer management, ACD routing, and IVR tuning as a single service.",
       "For contact centers searching for predictive dialer management and ACD administration BPO services in the USA, we take configuration, pacing, routing, and compliance off your plate — so every agent hour is spent on productive customer conversations, not platform babysitting.",
+      <>Related services: <Link href="/solutions/outbound-call-center-services" className="font-semibold text-red hover:underline">outbound call center services</Link>, <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link> and <Link href="/solutions/call-monitoring-services" className="font-semibold text-red hover:underline">call monitoring and QA services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/call-center-kpis" className="font-semibold text-red hover:underline">call center KPIs</Link> and <Link href="/blog/call-center-sla-best-practices" className="font-semibold text-red hover:underline">call center SLA best practices</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "+45%", label: "Average increase in productive agent talk time post-optimization" },
@@ -295,8 +297,8 @@ export default function DialerAcdAdministrationPage() {
   return (
     <ServicePageTemplate
       badge="Dialer & ACD Administration"
-      title="Expert Dialer & ACD Administration for High-Performance Contact Centers"
-      titleHighlight="High-Performance Contact Centers"
+      title="Dialer & ACD Administration Services for Contact Centers"
+      titleHighlight="Dialer & ACD Administration"
       subtitle="Maximize agent productivity, optimize call routing, and maintain compliance with professionally managed dialer and ACD systems."
       description="Our dialer and ACD administration services take the complexity out of contact center telephony. From predictive dialer optimization and skills-based routing to IVR design and real-time monitoring, we manage the technology so your team can focus on delivering results. Whether you run inbound, outbound, or blended operations, our certified engineers ensure your systems perform at peak efficiency."
       features={features}

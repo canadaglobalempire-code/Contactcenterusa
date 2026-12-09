@@ -3,9 +3,9 @@ import { SEOContentSection, type SEOPattern } from "@/components/shared/SEOConte
 import { PageFAQ } from "@/components/shared/PageFAQ";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Why Choose Contact Center USA | US-Based CX Outsourcing";
+const title = "Why Choose a US-Based Call Center | Contact Center USA";
 const description =
-  "See why businesses choose Contact Center USA for US-based agents, flexible programs, clear reporting, and reliable outsourced customer support.";
+  "Why companies choose Contact Center USA: American agents, month-to-month terms, HIPAA and PCI-aware programs, clear reporting and 24/7 US-based coverage.";
 
 export const metadata = {
   title,

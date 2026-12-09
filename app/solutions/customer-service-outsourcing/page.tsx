@@ -1,12 +1,13 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServiceSchema } from "@/components/shared/ServiceSchema";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import Content from "./Content";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Customer Service Outsourcing | 100% US-Based Agents";
+const title = "Customer Service Outsourcing | US-Based Support Agents";
 const description =
-  "Outsource customer service to trained US-based agents. Omnichannel coverage, flexible scaling, and no offshore routing. Request a free quote today.";
+  "US-based customer service outsourcing for phone, email, chat and social: outsourced customer support by American agents, 24/7 coverage, no long contracts.";
 
 export const metadata: Metadata = {
   title,
@@ -32,8 +33,9 @@ const seoContent: SEOPattern[] = [
     heading: "US-Based Customer Service Outsourcing for Phone, Chat and Email",
     accent: "Customer Service Outsourcing",
     body: [
-      "Contact Center USA is one of the best customer service outsourcing providers in the USA — a 100% US-based customer service BPO USA with 500+ trained agents, omnichannel technology, and a 93% average CSAT score across live programs.",
+      "Contact Center USA is one of the best customer service outsourcing providers in the USA — a 100% US-based customer service BPO with 500+ trained agents, omnichannel technology, and a 93% average CSAT score across live programs.",
       "For leaders searching for outsourced customer service in the USA that actually feels like their brand, we deliver certified agents, closed-loop QA, and elastic capacity — at 40–60% below the fully loaded cost of an in-house team.",
+      <>Related services: <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link>, <Link href="/services/live-chat-outsourcing" className="font-semibold text-red hover:underline">live chat outsourcing</Link> and <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/cost-to-outsource-customer-service" className="font-semibold text-red hover:underline">the cost to outsource customer service</Link> and <Link href="/blog/benefits-us-based-call-center" className="font-semibold text-red hover:underline">the benefits of a US-based call center</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "93%", label: "Average CSAT score across managed customer-service programs" },
@@ -120,7 +122,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "featured-industries",
     eyebrow: "Industries",
-    heading: "Industries That Rely on Our Customer Service BPO USA",
+    heading: "Industries That Rely on Our Customer Service BPO",
     intro:
       "Every industry carries its own compliance overlays, customer expectations, and support economics. Our agent pools are specialized by vertical with the certifications your auditors expect.",
     items: [
@@ -158,7 +160,7 @@ const seoContent: SEOPattern[] = [
     imagePosition: "right",
     body: [
       "Most customer service outsourcing companies compete on hourly rate by stacking offshore agents on time-zone-mismatched shifts. Customers notice. CSAT slips. Escalation rates climb. The cost savings evaporate into rework, churn, and brand damage.",
-      "Contact Center USA is different: a 100% US-based customer service BPO USA with trained domestic agents, closed-loop QA, and compliance programs audited to HIPAA, PCI DSS, SOC 2 Type II, and TCPA — delivering outsourced customer service that your customers cannot distinguish from your own team.",
+      "Contact Center USA is different: a 100% US-based customer service BPO with trained domestic agents, closed-loop QA, and compliance programs audited to HIPAA, PCI DSS, SOC 2 Type II, and TCPA — delivering outsourced customer service that your customers cannot distinguish from your own team.",
     ],
     bullets: [
       "100% US-based agents — no offshore or nearshore handoffs",

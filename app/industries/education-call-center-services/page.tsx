@@ -1,9 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Education Call Center | Contact Center USA";
+const title = "Education Call Center Services | Enrollment Support";
 const description =
   "US-based education call center support for customer care, inbound calls, outbound outreach, and back office workflows. Request an outsourcing quote.";
 
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best education call center providers in the USA — a 100% US-based university BPO services operation with FERPA-certified agents, SIS integrations, and enrollment playbooks built for the US higher-ed funnel.",
       "For universities, community colleges, EdTech platforms, and K-12 district offices evaluating student support outsourcing, we deliver faster response times, higher yield, and accessible, empathetic service across every stage of the student lifecycle.",
+      <>This program works alongside our <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link>, <Link href="/services/live-chat-outsourcing" className="font-semibold text-red hover:underline">live chat outsourcing</Link> and <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/how-to-choose-call-center-partner" className="font-semibold text-red hover:underline">how to choose a call center partner</Link> and <Link href="/blog/benefits-us-based-call-center" className="font-semibold text-red hover:underline">the benefits of a US-based call center</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "+30%", label: "Enrollment lift after a full admissions-cycle partnership" },
@@ -300,8 +302,8 @@ export default function EducationPage() {
   return (
     <ServicePageTemplate
       badge="Education Call Center Services"
-      title="Call Center Solutions for Educational Institutions"
-      titleHighlight="Educational Institutions"
+      title="Education Call Center Services for Schools and Universities"
+      titleHighlight="Education Call Center Services"
       subtitle="From enrollment and admissions to alumni engagement and financial aid, support every stage of the student journey with dedicated, FERPA-compliant agents."
       description="Educational institutions juggle enrollment targets, student satisfaction, alumni relations, and tight budgets — all at once. Our agents bring higher education expertise to every interaction, whether it is guiding a prospective student through admissions, helping a current student navigate financial aid, or connecting with alumni for fundraising. We help you do more with less while delivering experiences that reflect your institution's values."
       features={features}

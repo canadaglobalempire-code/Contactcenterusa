@@ -1,9 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Cable Media Call Center | Contact Center USA";
+const title = "Cable & Media Call Center | Subscriber Support Outsourcing";
 const description =
   "US-based cable media call center support for customer care, inbound calls, outbound outreach, and back office workflows. Request an outsourcing quote.";
 
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best cable media BPO providers in the USA — a 100% US-based media call center services operation with cable, broadband, and OTT experience, tier-2 tech fluency, and save-team economics that move real churn numbers.",
       "For cable MSOs, regional broadband operators, streaming platforms, and media publishers evaluating cable TV customer support partners, we deliver first-call resolution, measurable churn reduction, and upgrade revenue that more than pays for the program.",
+      <>Related services: <Link href="/solutions/technical-support-outsourcing" className="font-semibold text-red hover:underline">technical support outsourcing</Link>, <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link> and <Link href="/solutions/outbound-call-center-services" className="font-semibold text-red hover:underline">outbound call center services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/call-center-kpis" className="font-semibold text-red hover:underline">call center KPIs</Link> and <Link href="/blog/in-house-vs-outsourced-call-center" className="font-semibold text-red hover:underline">in-house vs. outsourced call centers</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "92%", label: "First-call resolution across cable billing and tier-1 tech support queues" },
@@ -295,8 +297,8 @@ export default function CableMediaPage() {
   return (
     <ServicePageTemplate
       badge="Cable & Media Call Center Services"
-      title="Expert Call Center Solutions for Cable & Media Companies"
-      titleHighlight="Cable & Media Companies"
+      title="Cable & Media Call Center and Subscriber Support"
+      titleHighlight="Cable & Media Call Center"
       subtitle="Reduce subscriber churn, improve technical resolution rates, and drive revenue with specialized call center services built for the cable and media industry."
       description="Our cable and media call center team understands the unique challenges of subscriber-based businesses — from managing outage surges and reducing truck rolls to retaining at-risk subscribers and driving upgrade revenue. We combine industry expertise with advanced technology to deliver experiences that keep your subscribers connected and satisfied."
       features={features}

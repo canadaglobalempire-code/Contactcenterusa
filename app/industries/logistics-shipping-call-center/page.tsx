@@ -4,7 +4,7 @@ import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Logistics Shipping Call Center | Contact Center USA";
+const title = "Logistics Call Center Services | Shipping & Dispatch Support";
 const description =
   "US-based logistics shipping call center support for customer care, inbound calls, outbound outreach, and back office workflows. Request an outsourcing quote.";
 
@@ -114,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best logistics call center providers in the USA — a 100% US-based shipping BPO services operation with live TMS integrations, multi-carrier tracking, and 24/7 dispatch coverage built for carriers, 3PLs, and shippers.",
       "For asset-based carriers, last-mile operators, and supply-chain teams evaluating logistics customer support partners, we deliver fewer missed deliveries, faster claims cycle times, and measurable driver-retention lift from after-hours support.",
+      <>Related services: <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link>, <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link> and <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/call-center-sla-best-practices" className="font-semibold text-red hover:underline">call center SLA best practices</Link> and <Link href="/blog/benefits-us-based-call-center" className="font-semibold text-red hover:underline">the benefits of a US-based call center</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "99%", label: "Dispatch accuracy rate across freight and last-mile programs" },
@@ -291,8 +292,8 @@ export default function LogisticsPage() {
   return (
     <ServicePageTemplate
       badge="Logistics Call Center Services"
-      title="Call Center Solutions for Logistics & Supply Chain"
-      titleHighlight="Logistics & Supply Chain"
+      title="Logistics and Shipping Call Center Services"
+      titleHighlight="Shipping Call Center Services"
       subtitle="24/7 dispatch coordination, shipment tracking, and delivery support that keeps your supply chain moving and your customers informed at every step."
       description="Logistics operations demand precision, speed, and round-the-clock reliability. Our agents integrate directly with your TMS and carrier platforms to provide real-time tracking, coordinate dispatch, resolve delivery issues, and support your drivers — all from a team that understands the urgency and complexity of supply chain operations."
       features={features}

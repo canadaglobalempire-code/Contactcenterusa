@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -111,6 +112,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA runs US-based tenant and resident lines for property managers, apartment communities, and HOAs — triaging after-hours maintenance, creating work orders in your software, and answering the leasing calls that turn into signed leases.",
       "Property management runs on interruptions. A single manager fields maintenance calls, leasing inquiries, rent questions, and vendor coordination simultaneously, and the calls that get answered are simply the ones that rang at a convenient moment.",
+      <>Buyers who need this often also compare <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link>, <Link href="/industries/virtual-receptionist-services" className="font-semibold text-red hover:underline">US-based virtual receptionist services</Link> and <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/property-management-answering-service" className="font-semibold text-red hover:underline">property management answering services</Link> and <Link href="/blog/after-hours-call-center-best-practices" className="font-semibold text-red hover:underline">after-hours call center best practices</Link> explain cost and fit.</>,
     ],
     stats: [
       { stat: "24/7", label: "Live emergency maintenance triage and vendor dispatch" },

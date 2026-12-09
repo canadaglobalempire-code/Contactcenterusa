@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -134,7 +135,8 @@ const seoContent: SEOPattern[] = [
     accent: "Office Support Outsourcing",
     body: [
       "Contact Center USA is one of the best office support services providers in the USA — a 100% US-based administrative outsourcing BPO delivering virtual receptionists, data entry operators, document processors, and scheduling coordinators with 99.8% measured accuracy.",
-      "For operations leaders searching for office admin BPO USA partners that actually reduce administrative burn rate, we deliver trained domestic office support professionals, SOC 2-aligned document handling, and elastic capacity that scales without fixed headcount on your P&L.",
+      "For operations leaders searching for office admin BPO partners that actually reduce administrative burn rate, we deliver trained domestic office support professionals, SOC 2-aligned document handling, and elastic capacity that scales without fixed headcount on your P&L.",
+      <>Related services: <Link href="/solutions/back-office-outsourcing" className="font-semibold text-red hover:underline">back office outsourcing</Link>, <Link href="/industries/virtual-receptionist-services" className="font-semibold text-red hover:underline">US-based virtual receptionist services</Link> and <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/in-house-vs-outsourced-call-center" className="font-semibold text-red hover:underline">in-house vs. outsourced call centers</Link> and <Link href="/blog/how-to-choose-call-center-partner" className="font-semibold text-red hover:underline">how to choose a call center partner</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "40%", label: "Average reduction in fully loaded administrative overhead cost" },
@@ -240,7 +242,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "featured-industries",
     eyebrow: "Industries",
-    heading: "Industries That Rely on Our Office Admin BPO USA",
+    heading: "Industries That Rely on Our Office Admin BPO",
     intro:
       "Every industry carries its own compliance overlays, document types, and administrative complexity. Our office support teams specialize by vertical with the certifications your auditors expect.",
     items: [
@@ -278,7 +280,7 @@ const seoContent: SEOPattern[] = [
     imagePosition: "right",
     body: [
       "Most administrative outsourcing BPO vendors chase the lowest hourly rate by stacking offshore staff on time-zone-mismatched shifts, with inconsistent training and compliance evidence that falls apart under audit. The rework, missed appointments, and data errors wipe out every dollar of apparent savings.",
-      "Contact Center USA is different: a 100% US-based office admin BPO USA partner with trained domestic receptionists and admin staff, SOC 2 and HIPAA-aligned facilities, and process discipline that delivers 99.8% accuracy from day one — at 30–40% less than the in-house alternative.",
+      "Contact Center USA is different: a 100% US-based office admin BPO partner with trained domestic receptionists and admin staff, SOC 2 and HIPAA-aligned facilities, and process discipline that delivers 99.8% accuracy from day one — at 30–40% less than the in-house alternative.",
     ],
     bullets: [
       "100% US-based office support staff — no offshore or nearshore handoffs",

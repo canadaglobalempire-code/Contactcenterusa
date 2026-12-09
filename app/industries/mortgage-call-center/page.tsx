@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -111,6 +112,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA runs US-based mortgage call center support for lenders, brokers, and servicers — speed-to-lead response, borrower pre-qualification, document chase, and servicing coverage.",
       "Mortgage leads are among the most expensive in the country and among the fastest to go cold. A borrower who submits a rate inquiry has almost always submitted several, and response time decides the outcome long before pricing does.",
+      <>Related services: <Link href="/industries/financial-services-call-center" className="font-semibold text-red hover:underline">financial services call center support</Link>, <Link href="/solutions/outbound-call-center-services" className="font-semibold text-red hover:underline">outbound call center services</Link> and <Link href="/solutions/lead-generation-appointment-setting" className="font-semibold text-red hover:underline">B2B appointment setting</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/inside-sales-outsourcing-guide" className="font-semibold text-red hover:underline">inside sales outsourcing</Link> and <Link href="/blog/benefits-us-based-call-center" className="font-semibold text-red hover:underline">the benefits of a US-based call center</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "60 sec", label: "Target first-contact time on new lead submissions" },

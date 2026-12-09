@@ -1,9 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Travel Hospitality Call Center | Contact Center USA";
+const title = "Travel & Hospitality Call Center | Reservations Outsourcing";
 const description =
   "US-based travel hospitality call center support for customer care, inbound calls, outbound outreach, and back office workflows. Request an outsourcing quote.";
 
@@ -111,8 +112,9 @@ const seoContent: SEOPattern[] = [
     heading: "Travel and Hospitality Call Center Services for Reservations and Guest Support",
     accent: "Travel and Hospitality Call Center Services",
     body: [
-      "Contact Center USA is one of the best travel hospitality call center providers in the USA — a 100% US-based hospitality BPO USA operation with GDS expertise, PMS integration, and white-glove agents trained for luxury, upper-upscale, and independent hotel brands.",
+      "Contact Center USA is one of the best travel hospitality call center providers in the USA — a 100% US-based hospitality BPO operation with GDS expertise, PMS integration, and white-glove agents trained for luxury, upper-upscale, and independent hotel brands.",
       "For hotels, resorts, OTAs, cruise lines, and travel brands evaluating hotel customer service outsourcing, we deliver higher direct-booking conversion, stronger loyalty engagement, and resilient disruption response across every travel season.",
+      <>Related services: <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link>, <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link> and <Link href="/services/live-chat-outsourcing" className="font-semibold text-red hover:underline">live chat outsourcing</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/after-hours-call-center-best-practices" className="font-semibold text-red hover:underline">after-hours call center best practices</Link> and <Link href="/blog/cost-to-outsource-customer-service" className="font-semibold text-red hover:underline">the cost to outsource customer service</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "97%", label: "Guest satisfaction score across luxury and upscale reservation queues" },
@@ -201,7 +203,7 @@ const seoContent: SEOPattern[] = [
     eyebrow: "Sub-Segments",
     heading: "Travel & Hospitality Sub-Segments We Serve",
     intro:
-      "Hotels, resorts, OTAs, cruise lines, and vacation rentals all carry different economics and service expectations. Our hospitality BPO USA playbook flexes to the brand tier and booking channel of each.",
+      "Hotels, resorts, OTAs, cruise lines, and vacation rentals all carry different economics and service expectations. Our hospitality BPO playbook flexes to the brand tier and booking channel of each.",
     items: [
       {
         icon: "building",
@@ -240,7 +242,7 @@ const seoContent: SEOPattern[] = [
       "Contact Center USA is different: a 100% US-based travel hospitality call center with dedicated hospitality supervisors, GDS/PMS-certified agents, and a white-glove coaching model that protects premium brand positioning.",
     ],
     bullets: [
-      "100% US-based hospitality BPO USA workforce — brand voice stays consistent",
+      "100% US-based hospitality BPO workforce — brand voice stays consistent",
       "GDS/PMS certified on Sabre, Amadeus, Travelport, Opera, Cloudbeds, and loyalty platforms",
       "Dedicated luxury concierge desk with named agents and priority SLAs for elite guests",
       "Crisis and disruption protocols calibrated to weather, health, and operational events",
@@ -295,8 +297,8 @@ export default function TravelPage() {
   return (
     <ServicePageTemplate
       badge="Travel & Hospitality Call Center"
-      title="Call Center Solutions for Travel & Hospitality"
-      titleHighlight="Travel & Hospitality"
+      title="Travel & Hospitality Call Center and Reservations Support"
+      titleHighlight="Travel & Hospitality Call Center"
       subtitle="From reservations and concierge to crisis response and loyalty programs, deliver five-star guest experiences at every touchpoint with our travel-specialized agents."
       description="Travel is personal, and your support should be too. Our agents are trained in hospitality standards, fluent in GDS platforms, and equipped to handle everything from a simple booking change to a full-scale travel disruption. We represent your brand with the warmth and professionalism that turns first-time guests into lifelong loyal travelers."
       features={features}

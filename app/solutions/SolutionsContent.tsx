@@ -116,8 +116,8 @@ export default function SolutionsContent() {
               Our Solutions
             </span>
             <h1 className="mx-auto mt-6 max-w-4xl text-4xl font-bold leading-[1.1] text-white sm:text-5xl lg:text-6xl">
-              Tailored Outsourcing Solutions for{" "}
-              <span className="text-red">Every Challenge</span>
+              US Contact Center Services{" "}
+              <span className="text-red">and Solutions</span>
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-white/60">
               From customer service to technical support, our US-based teams

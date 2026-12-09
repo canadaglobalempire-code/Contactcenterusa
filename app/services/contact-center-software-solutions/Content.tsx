@@ -77,7 +77,7 @@ export function ContactCenterSoftwareContent() {
                 <Cloud className="h-4 w-4" /> Contact Center Software
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                Enterprise Cloud <span className="text-red">Contact Center Software</span> Built for Performance
+                <span className="text-red">Contact Center Software</span> Setup and CCaaS Solutions
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
                 Power your operations with a cloud call center platform that integrates 50+ tools, optimizes your workforce with AI, and delivers 99.99% uptime — all managed by US-based engineers.

@@ -1,11 +1,12 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Spanish Call Center Services | Bilingual & Multilingual BPO";
+const title = "Bilingual Call Center Services | English & Spanish Agents";
 const description =
-  "US-based bilingual Spanish call center services and multilingual BPO support. Native-speaking agents for inbound, outbound, chat, and back office. Get a quote.";
+  "Bilingual call center services with native English and Spanish speaking US agents for phone, chat and email. Serve Hispanic customers without interpreters.";
 
 export const metadata: Metadata = {
   title,
@@ -100,6 +101,16 @@ const faqs = [
     answer:
       "The clearest effect is usually on abandoned calls and repeat contacts. When a Spanish-speaking customer reaches someone who can resolve the issue directly, the call ends resolved instead of ending in a hang-up, a callback, or an escalation. For businesses in Texas, Florida, California, Arizona, and Nevada in particular, that recovered volume is often the single largest untapped service improvement available.",
   },
+  {
+    question: "What are bilingual call center services?",
+    answer:
+      "Bilingual call center services are customer service, sales or support programs staffed by agents who speak both English and Spanish fluently. Callers choose their language once and stay with the same agent, instead of being transferred to an interpreter line.",
+  },
+  {
+    question: "Are your bilingual agents based in the United States?",
+    answer:
+      "Yes. Our English and Spanish agents work in the United States. They understand US products, billing and regulations, and they serve Hispanic customers across all 50 states.",
+  },
 ];
 
 const seoContent: SEOPattern[] = [
@@ -111,6 +122,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA staffs native Spanish-speaking, US-based agents for inbound support, outbound campaigns, chat, and back office work — handling the entire interaction in Spanish rather than routing to an interpreter.",
       "Bilingual capability is treated as a checkbox by most providers: an IVR option that leads to a longer hold and an interpreter on a per-minute meter. Customers notice, and the abandon rate on that queue tells the story.",
+      <>This program works alongside our <Link href="/solutions/multilingual-call-center-services" className="font-semibold text-red hover:underline">multilingual call center services</Link>, <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link> and <Link href="/locations/texas" className="font-semibold text-red hover:underline">call center services in Texas</Link>. See <Link href="/locations/florida" className="font-semibold text-red hover:underline">call center services in Florida</Link>, and read about <Link href="/blog/bilingual-answering-service" className="font-semibold text-red hover:underline">bilingual answering services</Link> and <Link href="/blog/benefits-us-based-call-center" className="font-semibold text-red hover:underline">the benefits of a US-based call center</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "43M+", label: "US residents who speak Spanish at home" },
@@ -293,9 +305,9 @@ export default function SpanishCallCenterPage() {
   return (
     <ServicePageTemplate
       badge="Spanish Call Center Services"
-      title="Bilingual & Multilingual Support for the US Market"
-      titleHighlight="US Market"
-      subtitle="Native Spanish-speaking, US-based agents who handle the entire interaction in your customer's language — on the phone, in chat, and in writing — instead of routing to a per-minute interpreter."
+      title="Bilingual Call Center Services with English & Spanish Agents"
+      titleHighlight="English & Spanish Agents"
+      subtitle="Bilingual call center services from native Spanish-speaking, US-based agents who handle the entire interaction in your customer's language — on the phone, in chat, and in writing — instead of routing to a per-minute interpreter."
       description="Bilingual support only works when the agent actually speaks the language. We staff native Spanish-speaking US agents who own the conversation from greeting to resolution, route both languages through a single number without a mid-call transfer, and write chat and email natively rather than machine-translating your English replies."
       features={features}
       benefits={benefits}

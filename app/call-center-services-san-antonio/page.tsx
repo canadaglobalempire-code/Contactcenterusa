@@ -44,7 +44,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "Local In-City Call Center vs. Contact Center USA Nationwide BPO",
+    heading: "Local San Antonio Call Center vs. Contact Center USA Nationwide BPO",
     intro:
       "San Antonio companies often start with a local Alamo City shop, then hit scale, compliance, or bilingual-capacity limits. Here is how a nationwide BPO compares for San Antonio BPO buyers.",
     leftTitle: "Local San Antonio In-City Call Center",

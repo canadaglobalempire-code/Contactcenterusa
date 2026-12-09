@@ -1,9 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Automotive Call Center | Contact Center USA";
+const title = "Automotive Call Center Services | OEM & Dealer Support";
 const description =
   "US-based automotive call center support for customer care, inbound calls, outbound outreach, and back office workflows. Request an outsourcing quote.";
 
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best automotive call center providers in the USA — a 100% US-based auto industry BPO with DMS-integrated agents, certified OEM training, and 24/7 roadside dispatch purpose-built for dealers and manufacturers.",
       "For dealer groups, OEMs, captive finance companies, and aftermarket businesses evaluating automotive customer support outsourcing, we deliver measurable lifts in appointment set rates, CSI scores, and recall completion — without disrupting your existing dealership workflows.",
+      <>This program works alongside our <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link>, <Link href="/solutions/outbound-call-center-services" className="font-semibold text-red hover:underline">outbound call center services</Link> and <Link href="/solutions/lead-generation-appointment-setting" className="font-semibold text-red hover:underline">B2B appointment setting</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/inbound-vs-outbound-call-center" className="font-semibold text-red hover:underline">inbound vs. outbound call centers</Link> and <Link href="/blog/how-to-choose-call-center-partner" className="font-semibold text-red hover:underline">how to choose a call center partner</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "+35%", label: "Average lift in service bay bookings within 90 days of BDC cutover" },
@@ -295,8 +297,8 @@ export default function AutomotivePage() {
   return (
     <ServicePageTemplate
       badge="Automotive Call Center Services"
-      title="Professional Call Center Solutions for the Automotive Industry"
-      titleHighlight="Automotive Industry"
+      title="Automotive Call Center Services for OEMs and Dealers"
+      titleHighlight="Automotive Call Center Services"
       subtitle="From dealer BDC support to OEM customer care, we help automotive businesses deliver exceptional experiences at every stage of the ownership journey."
       description="Our automotive call center combines deep industry knowledge with advanced technology to support dealerships, manufacturers, and aftermarket companies. Whether you need roadside assistance dispatch, recall management, warranty claims processing, or full BDC services, our trained agents represent your brand with the expertise your customers expect."
       features={features}

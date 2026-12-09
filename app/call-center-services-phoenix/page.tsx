@@ -44,7 +44,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "Local In-City Call Center vs. Contact Center USA Nationwide BPO",
+    heading: "Local Phoenix Call Center vs. Contact Center USA Nationwide BPO",
     intro:
       "Phoenix companies often start with a local Valley call center, then hit a scale ceiling. Here is how a nationwide BPO compares for Phoenix BPO services buyers.",
     leftTitle: "Local Phoenix In-City Call Center",

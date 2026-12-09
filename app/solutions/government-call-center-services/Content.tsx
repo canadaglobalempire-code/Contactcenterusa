@@ -71,6 +71,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best government call center providers in the USA — a 100% US-based government bpo services partner delivering citizen hotlines, benefits enrollment, emergency response, and constituent outreach from FISMA- and FedRAMP-aligned domestic facilities.",
       "For federal agencies, state programs, and municipal governments searching for public sector call center outsourcing with US-person staffing, security-clearance-capable agents, and Section 508 accessibility, we deliver mission-critical service levels without the overhead of building internal call center capacity.",
+      <>Related services: <Link href="/industries/government-call-center" className="font-semibold text-red hover:underline">government contact center outsourcing</Link>, <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link> and <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/benefits-us-based-call-center" className="font-semibold text-red hover:underline">the benefits of a US-based call center</Link> and <Link href="/blog/call-center-rfp-template" className="font-semibold text-red hover:underline">writing a call center RFP</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "100%", label: "US-based agents — security-clearance capable and background-screened" },
@@ -81,7 +82,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "In-House vs. Contact Center USA BPO",
+    heading: "In-House Government Call Center vs. Outsourced",
     intro:
       "Every program director faces the same decision: staff an internal citizen contact center or partner with a specialized government bpo services provider. Here's how the two compare on cost, compliance, and surge capacity.",
     leftTitle: "Internal In-House Team",
@@ -232,7 +233,7 @@ export default function GovernmentServicesContent() {
                 <Landmark className="h-4 w-4" /> Government Services
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                Trusted Government Call Center <span className="text-red">Services</span> for Citizen Support
+                Government Call Center <span className="text-red">Services</span> for Citizen Support
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
                 100% US-based, security-cleared agents delivering compliant citizen support outsourcing for federal, state, and local government agencies — scalable, auditable, and always ready.

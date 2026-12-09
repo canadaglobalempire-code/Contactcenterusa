@@ -71,6 +71,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best lead generation services providers in the USA — a 100% US-based appointment setting bpo delivering strategic cold calling, BANT qualification, and booked meetings that your sales team actually wants to take.",
       "For B2B companies searching for b2b lead gen outsourcing usa partners that understand their market, we replace unpredictable inbound volume and unqualified lead noise with a consistent flow of decision-maker conversations — at roughly 35% lower cost per lead than internal SDR teams.",
+      <>Buyers who need this often also compare <Link href="/services/sdr-outsourcing" className="font-semibold text-red hover:underline">SDR outsourcing</Link>, <Link href="/solutions/outbound-call-center-services" className="font-semibold text-red hover:underline">outbound call center services</Link> and <Link href="/solutions/sales-outsourcing" className="font-semibold text-red hover:underline">sales outsourcing services</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/outsourced-sdr-cost" className="font-semibold text-red hover:underline">outsourced SDR cost</Link> and <Link href="/blog/inside-sales-outsourcing-guide" className="font-semibold text-red hover:underline">inside sales outsourcing</Link> explain cost and fit.</>,
     ],
     stats: [
       { stat: "3x", label: "Pipeline growth typical in the first 90 days of engagement" },
@@ -81,7 +82,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "In-House vs. Contact Center USA BPO",
+    heading: "In-House SDRs vs. Outsourced Appointment Setting",
     intro:
       "Every revenue leader faces the same decision: build an internal SDR/BDR team or partner with an appointment setting bpo. Here's how the two compare on the factors that actually drive qualified pipeline.",
     leftTitle: "Internal SDR Team",
@@ -232,7 +233,7 @@ export default function LeadGenerationContent() {
                 <Target className="h-4 w-4" /> Lead Generation Call Center
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                Fuel Your Sales Pipeline with <span className="text-red">Qualified Leads</span> — US-Based
+                B2B Appointment Setting and <span className="text-red">Lead Generation</span> Services
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
                 Our US-based lead generation specialists fill your funnel with qualified prospects through strategic cold calling, BANT qualification, and B2B appointment setting — so your closers close.

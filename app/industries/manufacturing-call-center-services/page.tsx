@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -104,6 +105,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA provides manufacturing call center services for industrial equipment makers, tier suppliers, building products manufacturers, and consumer goods brands — a 100% US-based team handling dealer support, warranty intake, order status, and after-hours plant coverage.",
       "For manufacturers evaluating a call center partner, we combine custom playbooks built around your products and dealer network, ERP and CRM integrations, and 24/7/365 live coverage — without long-term contracts.",
+      <>This program works alongside our <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link>, <Link href="/solutions/technical-support-outsourcing" className="font-semibold text-red hover:underline">technical support outsourcing</Link> and <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/in-house-vs-outsourced-call-center" className="font-semibold text-red hover:underline">in-house vs. outsourced call centers</Link> and <Link href="/blog/how-to-choose-call-center-partner" className="font-semibold text-red hover:underline">how to choose a call center partner</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "500+", label: "US-based agents across our domestic operations" },
@@ -276,8 +278,8 @@ export default function ManufacturingPage() {
   return (
     <ServicePageTemplate
       badge="Manufacturing Call Center Services"
-      title="Expert Call Center Solutions for Manufacturing Companies"
-      titleHighlight="Manufacturing Companies"
+      title="Manufacturing Call Center Services for Dealers and Distributors"
+      titleHighlight="Manufacturing Call Center Services"
       subtitle="US-based dealer support, warranty intake, order status, and after-hours plant coverage that keeps your network moving while your team stays focused on production."
       description="Manufacturing communication runs on precision — dealers need order answers, customers need product support, and plants need after-hours coverage that reaches the right on-call people. Our manufacturing call center services combine US-based agents trained on your products, ERP and CRM integrations, and documented escalation protocols so every call is handled the way your team would handle it."
       features={features}

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -137,6 +138,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is a 100% US-based customer care outsourcing provider. Our outsourced customer care services are built to lower churn, lift NPS, and protect lifetime value across every channel.",
       "For CX, support, and success leaders, we run customer care teams for omnichannel support, retention, loyalty, VIP, and complaint resolution, so your customer care feels like your own team rather than an outsourced one.",
+      <>Buyers who need this often also compare <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>, <Link href="/services/live-chat-outsourcing" className="font-semibold text-red hover:underline">live chat outsourcing</Link> and <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/cost-to-outsource-customer-service" className="font-semibold text-red hover:underline">the cost to outsource customer service</Link> and <Link href="/blog/dedicated-vs-shared-call-center-agents" className="font-semibold text-red hover:underline">dedicated vs. shared call center agents</Link> explain cost and fit.</>,
     ],
     stats: [
       { stat: "-27%", label: "Lower customer churn within 12 months of launching outsourced customer care" },
@@ -149,7 +151,7 @@ const seoContent: SEOPattern[] = [
     eyebrow: "Head to Head",
     heading: "In-House Customer Care Teams vs. Outsourced Customer Care BPO",
     intro:
-      "Customer care economics are brutal: attrition, holidays, and overnight coverage crush in-house teams. Here's how staying internal compares to partnering with a dedicated customer care BPO USA operation.",
+      "Customer care economics are brutal: attrition, holidays, and overnight coverage crush in-house teams. Here's how staying internal compares to partnering with a dedicated customer care BPO operation.",
     leftTitle: "Internal In-House Team",
     rightTitle: "Contact Center USA BPO",
     rows: [
@@ -286,7 +288,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "split-image",
     eyebrow: "Why Us",
-    heading: "Why Brands Pick Us Among Customer Care BPO USA Providers",
+    heading: "Why Brands Pick Us Among Customer Care BPO Providers",
     image: "/images/cc-management.jpg",
     imagePosition: "right",
     body: [

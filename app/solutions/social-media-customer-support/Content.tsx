@@ -78,7 +78,7 @@ export default function SocialMediaContent({ seoContent }: { seoContent?: SEOPat
                 <Share2 className="h-4 w-4" /> Social Media Support
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                Social Media Customer Support <span className="text-red">& Management</span> That Protects Your Brand
+                Social Media Customer Support <span className="text-red">& Moderation</span> Services
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
                 24/7 social media monitoring, response management, and crisis containment by dedicated US-based teams — protecting your brand reputation while boosting engagement by 40%.

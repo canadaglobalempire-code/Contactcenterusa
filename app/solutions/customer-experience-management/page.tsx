@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best customer experience management providers in the USA — a 100% US-based CX management outsourcing partner with certified CX strategists, survey engineers, and VoC analysts who measure outcomes in retention and revenue, not just NPS.",
       "For leaders searching for a CXM BPO in the USA that can actually move customer lifetime value, we deliver journey mapping, VoC programs, closed-loop workflows, and executive reporting that ties every CX investment to the customer-loyalty line on your income statement.",
+      <>This program works alongside our <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>, <Link href="/services/omnichannel-contact-center-solutions" className="font-semibold text-red hover:underline">omnichannel contact center solutions</Link> and <Link href="/solutions/call-monitoring-services" className="font-semibold text-red hover:underline">call monitoring and QA services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/call-center-kpis" className="font-semibold text-red hover:underline">call center KPIs</Link> and <Link href="/blog/customer-service-best-practices" className="font-semibold text-red hover:underline">customer service best practices</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "+30 pts", label: "Average NPS lift inside 6 months of program launch" },
@@ -295,8 +297,8 @@ export default function CustomerExperienceManagementPage() {
   return (
     <ServicePageTemplate
       badge="Customer Experience Management"
-      title="Strategic Customer Experience Management That Drives Growth"
-      titleHighlight="Drives Growth"
+      title="Customer Experience Management Services for US Brands"
+      titleHighlight="Customer Experience Management"
       subtitle="Transform every customer touchpoint into a competitive advantage with data-driven CX strategy, journey mapping, and continuous improvement programs."
       description="Our customer experience management services help organizations design, measure, and optimize every interaction across the customer lifecycle. From NPS programs and journey mapping to voice-of-customer analytics and CX consulting, we provide the strategy and execution to turn customer experience into your strongest differentiator."
       features={features}

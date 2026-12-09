@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -139,6 +140,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is a US-based content moderation company and trust and safety BPO, with trained moderators, resilience programs, and AI triage layered into every content stream we touch.",
       "For platforms searching for content moderation outsourcing that scales without regressing on accuracy, we deliver human-in-the-loop moderation across text, image, video, and livestream — at millisecond response times and with audit-ready evidence on every decision.",
+      <>Buyers who need this often also compare <Link href="/solutions/social-media-customer-support" className="font-semibold text-red hover:underline">social media customer support</Link>, <Link href="/services/live-chat-outsourcing" className="font-semibold text-red hover:underline">live chat outsourcing</Link> and <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/how-to-choose-call-center-partner" className="font-semibold text-red hover:underline">how to choose a call center partner</Link> and <Link href="/blog/onshore-vs-offshore-vs-nearshore" className="font-semibold text-red hover:underline">onshore vs. offshore vs. nearshore call centers</Link> explain cost and fit.</>,
     ],
     stats: [
       { stat: "50M+", label: "Pieces of user-generated content moderated every year" },
@@ -360,8 +362,8 @@ export default function ContentModerationServicesPage() {
   return (
     <ServicePageTemplate
       badge="Content Moderation Services"
-      title="Content Moderation Services for Safe Online Communities"
-      titleHighlight="Safe Online Communities"
+      title="Content Moderation Services from a US-Based Team"
+      titleHighlight="US-Based Team"
       subtitle="Protect your brand, users, and platform with human-powered moderation backed by AI filtering and 24/7 global coverage."
       description="Our content moderation services combine trained human moderators with AI-assisted filtering to keep your digital platforms safe, compliant, and welcoming. From social media and user-generated content to ad compliance and crisis detection, we provide the scale and expertise to moderate millions of interactions while preserving your community culture."
       features={features}

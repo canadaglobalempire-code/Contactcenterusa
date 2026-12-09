@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import Content from "./Content";
@@ -32,7 +33,8 @@ const seoContent: SEOPattern[] = [
     accent: "Social Media Customer Support",
     body: [
       "Contact Center USA is one of the best social media customer support providers in the USA — a 100% US-based social media CS outsourcing partner delivering 24/7 monitoring, under-five-minute first response, and tiered crisis escalation across Facebook, X, Instagram, TikTok, LinkedIn, and Reddit.",
-      "For CX and marketing leaders searching for a social support BPO USA partner that can actually match internet speed, we staff domestic social specialists, integrate with Sprinklr, Sprout, Khoros, and Hootsuite, and work within your approved brand voice and escalation playbooks.",
+      "For CX and marketing leaders searching for a social support BPO partner that can actually match internet speed, we staff domestic social specialists, integrate with Sprinklr, Sprout, Khoros, and Hootsuite, and work within your approved brand voice and escalation playbooks.",
+      <>Buyers who need this often also compare <Link href="/services/live-chat-outsourcing" className="font-semibold text-red hover:underline">live chat outsourcing</Link>, <Link href="/services/omnichannel-contact-center-solutions" className="font-semibold text-red hover:underline">omnichannel contact center solutions</Link> and <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/customer-service-best-practices" className="font-semibold text-red hover:underline">customer service best practices</Link> and <Link href="/blog/de-escalation-techniques-customer-service" className="font-semibold text-red hover:underline">de-escalation techniques in customer service</Link> explain cost and fit.</>,
     ],
     stats: [
       { stat: "< 5 min", label: "Average first response across major social platforms" },
@@ -119,7 +121,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "featured-industries",
     eyebrow: "Industries",
-    heading: "Industries That Rely on Our Social Support BPO USA",
+    heading: "Industries That Rely on Our Social Support BPO",
     intro:
       "Social risk profiles vary sharply by vertical. Our social support BPO pods are trained for the specific dynamics of each industry.",
     items: [
@@ -152,12 +154,12 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "split-image",
     eyebrow: "Why Us",
-    heading: "Why Choose Contact Center USA for Social Support BPO USA",
+    heading: "Why Choose Contact Center USA for Social Support BPO",
     image: "/images/cc-management.jpg",
     imagePosition: "right",
     body: [
       "Most social media CS outsourcing vendors either use offshore teams that miss cultural nuance or small boutique shops that can't scale through a real crisis. Response lag and off-brand replies erode the brand equity your marketing team paid to build.",
-      "Contact Center USA is different: a 100% US-based social support BPO USA partner with domestic specialists, 24/7 surge capacity, and deep integrations into Sprinklr, Sprout Social, Khoros, and Hootsuite. We work inside your playbooks, under your brand, with the speed the feed demands.",
+      "Contact Center USA is different: a 100% US-based social support BPO partner with domestic specialists, 24/7 surge capacity, and deep integrations into Sprinklr, Sprout Social, Khoros, and Hootsuite. We work inside your playbooks, under your brand, with the speed the feed demands.",
     ],
     bullets: [
       "100% US-based social specialists — native English and culturally fluent",

@@ -31,7 +31,7 @@ const seoContent: SEOPattern[] = [
     heading: "Customer Acquisition Outsourcing for Growth Teams",
     accent: "Customer Acquisition Outsourcing",
     body: [
-      "Contact Center USA is one of the best customer acquisition outsourcing providers in the USA — a 100% US-based lead generation BPO and customer acquisition BPO USA operation running outbound, inbound, and multi-channel acquisition for B2B and B2C brands.",
+      "Contact Center USA is one of the best customer acquisition outsourcing providers in the USA — a 100% US-based lead generation BPO and customer acquisition BPO operation running outbound, inbound, and multi-channel acquisition for B2B and B2C brands.",
       "For CMOs and CROs searching for the best customer acquisition BPO in USA, we deliver qualified leads, booked appointments, and full-funnel acquisition coverage without the ramp time, tooling cost, or headcount risk of building internally.",
     ],
     stats: [
@@ -119,7 +119,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "featured-industries",
     eyebrow: "Industries",
-    heading: "Industries We Scale with Customer Acquisition BPO USA Programs",
+    heading: "Industries We Scale with Customer Acquisition BPO Programs",
     intro:
       "Our customer acquisition outsourcing teams are staffed and scripted around the buying cycles, compliance overlays, and stakeholder dynamics of each industry we serve.",
     items: [

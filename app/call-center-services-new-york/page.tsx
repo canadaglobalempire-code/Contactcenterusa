@@ -44,7 +44,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "Local In-City Call Center vs. Contact Center USA Nationwide BPO",
+    heading: "Local New York Call Center vs. Contact Center USA Nationwide BPO",
     intro:
       "New York companies often start with a local Manhattan call center, then hit a wall on cost, scale, and coverage. Here is how a nationwide BPO compares to an in-city operation for call center services New York buyers.",
     leftTitle: "Local NYC In-City Call Center",

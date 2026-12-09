@@ -60,6 +60,8 @@ const faqs = [
   { question: "How do you handle call volume spikes and overflow?", answer: "Our flexible staffing model means we can absorb unexpected volume spikes — from seasonal rushes to product launches to marketing campaigns — without any drop in service quality. We also offer dedicated overflow programs where calls route to us only when your in-house team is at capacity, so you never miss a call." },
   { question: "How much do inbound call center services cost?", answer: "Pricing depends on call volume, hours of coverage, and complexity. We offer per-minute, per-call, and dedicated agent models to fit different budgets and call patterns. Most clients save 30-50% compared to hiring in-house receptionists or support staff when you factor in salaries, benefits, technology, management, and facilities costs." },
   { question: "What is the difference between inbound and outbound call center services?", answer: "Inbound services handle incoming calls from your customers — support inquiries, orders, appointments, and after-hours coverage. Outbound services involve proactively calling prospects or customers for telemarketing, lead generation, surveys, and follow-ups. Many businesses use both: our inbound team handles the incoming volume while our outbound team drives new revenue through proactive outreach." },
+  { question: "Are your inbound call center agents US-based?", answer: "Yes. Our inbound call center services are staffed only by agents located in the United States. Calls are answered from US contact centers and secured US remote workstations, which keeps data under US law and gives callers a familiar voice." },
+  { question: "What information do you need to quote inbound call center services?", answer: "Share your monthly call volume, busiest hours and days, the main reasons customers call, the systems agents must use, and the hours you need covered. With that we can recommend dedicated, shared or overflow coverage and send a quote." },
 ];
 
 const seoContent: SEOPattern[] = [
@@ -69,19 +71,20 @@ const seoContent: SEOPattern[] = [
     heading: "24/7 Inbound Call Center Services with US-Based Agents",
     accent: "Inbound Call Center Services",
     body: [
-      "Contact Center USA is one of the best inbound call center services providers in the USA — a 100% US-based inbound bpo usa operator delivering live call answering, order taking, help desk, appointment scheduling, and customer care from secure domestic facilities.",
+      "Contact Center USA is one of the best inbound call center services providers in the USA — a 100% US-based inbound BPO operator delivering live call answering, order taking, help desk, appointment scheduling, and customer care from secure domestic facilities.",
       "For businesses searching for 24/7 inbound support outsourcing that protects revenue and brand, we replace missed calls, long hold times, and offshore-accent complaints with trained on-shore agents answering within 15 seconds — 99.9% of the time, every single day of the year.",
+      <>Buyers who need this often also compare <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>, <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link> and <Link href="/industries/virtual-receptionist-services" className="font-semibold text-red hover:underline">US-based virtual receptionist services</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/inbound-vs-outbound-call-center" className="font-semibold text-red hover:underline">inbound vs. outbound call centers</Link> and <Link href="/blog/call-center-sla-best-practices" className="font-semibold text-red hover:underline">call center SLA best practices</Link> explain cost and fit.</>,
     ],
     stats: [
       { stat: "<15s", label: "Average speed to answer across every inbound queue" },
       { stat: "99.9%", label: "Call answer rate — no voicemail, no IVR mazes, no dropped calls" },
-      { stat: "24/7/365", label: "Always-on inbound bpo usa coverage — nights, weekends, holidays" },
+      { stat: "24/7/365", label: "Always-on inbound BPO coverage — nights, weekends, holidays" },
     ],
   },
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "In-House vs. Contact Center USA BPO",
+    heading: "In-House Inbound Team vs. Outsourced Inbound Call Center",
     intro:
       "Every operations leader faces the same decision: keep answering inbound calls with an internal team or partner with a specialist for inbound call center services. Here's how the two compare on the factors that drive CSAT, revenue capture, and cost.",
     leftTitle: "Internal In-House Team",
@@ -102,7 +105,7 @@ const seoContent: SEOPattern[] = [
       {
         label: "Cost per Call",
         left: "$8–$12 fully loaded per inbound call — fixed regardless of volume.",
-        right: "30–45% lower cost per call with variable, volume-based inbound bpo usa pricing.",
+        right: "30–45% lower cost per call with variable, volume-based inbound BPO pricing.",
         leftYes: false,
       },
       {
@@ -157,7 +160,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "featured-industries",
     eyebrow: "Industries",
-    heading: "Industries We Serve with Inbound BPO USA",
+    heading: "Industries We Serve with Inbound BPO",
     intro:
       "Each vertical carries its own inbound dynamics, compliance overlays, and customer expectations. Our workflows are tuned to the specific requirements of the sectors we serve.",
     items: [
@@ -195,7 +198,7 @@ const seoContent: SEOPattern[] = [
     imagePosition: "right",
     body: [
       "Offshore inbound BPOs deliver cost savings but pay for it in CSAT — accent bias, cultural distance, and inconsistent product knowledge cause abandoned calls and lost revenue. Answering services cover the basics but cannot handle complex inquiries, sales, or technical support. Enterprise vendors bury you in volume commitments with hidden fees.",
-      "Contact Center USA is different: a 100% US-based inbound bpo usa partner operating from secure domestic facilities, staffed by trained on-shore agents, with volume-based pricing and no long-term contracts — so every call is answered by someone who sounds like your customer, on a platform that proves ROI every single month.",
+      "Contact Center USA is different: a 100% US-based inbound BPO partner operating from secure domestic facilities, staffed by trained on-shore agents, with volume-based pricing and no long-term contracts — so every call is answered by someone who sounds like your customer, on a platform that proves ROI every single month.",
     ],
     bullets: [
       "100% US-based agents for all inbound call center services — no offshore handoffs",
@@ -210,7 +213,7 @@ const seoContent: SEOPattern[] = [
     eyebrow: "Get Started",
     heading: "Ready to evaluate a better inbound call center services partner?",
     accent: "better inbound call center",
-    body: "If your inbound queues are overflowing, your after-hours calls are going to voicemail, or your current inbound bpo usa vendor is missing SLAs, request a free consultation. We'll benchmark your current call volume, ASA, abandon rate, and cost-per-call — then show you exactly what 24/7 inbound support outsourcing with Contact Center USA would look like.",
+    body: "If your inbound queues are overflowing, your after-hours calls are going to voicemail, or your current inbound BPO vendor is missing SLAs, request a free consultation. We'll benchmark your current call volume, ASA, abandon rate, and cost-per-call — then show you exactly what 24/7 inbound support outsourcing with Contact Center USA would look like.",
     ctaLabel: "Request a Free Consultation",
     ctaHref: "/contact",
   },
@@ -232,10 +235,10 @@ export default function InboundServicesContent() {
                 <PhoneIncoming className="h-4 w-4" /> Inbound Call Center Services
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                Professional Inbound <span className="text-red">Call Center Services</span> — Never Miss a Call
+                US-Based Inbound <span className="text-red">Call Center Services</span>, 24/7
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
-                Every missed call is a missed opportunity. Our US-based agents deliver prompt, professional live answering, order taking, and customer support around the clock — 24/7/365.
+                Our inbound call center services give you US-based agents for live answering, order taking, help desk and customer support around the clock, 24/7/365.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-6">
                 <div className="flex items-center gap-2 text-sm text-white/60"><CheckCircle className="h-4 w-4 text-red" /> 99.9% Answer Rate</div>

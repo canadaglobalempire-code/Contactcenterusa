@@ -5,9 +5,9 @@ import { SEOContentSection, type SEOPattern } from "@/components/shared/SEOConte
 import { PageFAQ } from "@/components/shared/PageFAQ";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Call Center Outsourcing Services | Contact Center USA";
+const title = "Outsourced Call Center Services | US-Based Agents";
 const description =
-  "Explore US-based call center outsourcing for inbound and outbound calls, customer care, technical support, telemarketing, live chat, and omnichannel CX.";
+  "Outsourced call center services from 100% US-based agents: inbound support, outbound sales, live chat, collections and after-hours coverage. Get a free quote.";
 
 export const metadata: Metadata = {
   title,

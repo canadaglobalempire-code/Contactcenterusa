@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best B2C sales outsourcing providers in the USA — a 100% US-based outbound sales BPO and consumer sales outsourcing operation purpose-built for DRTV, e-commerce, subscription, and high-volume consumer campaigns.",
       "For marketing and revenue teams searching for the best outbound sales BPO in USA, we staff, script, QA, and scale consumer sales programs that lift conversion, raise AOV, and absorb the hardest campaign spikes without dropping a call.",
+      <>Related services: <Link href="/solutions/outbound-call-center-services" className="font-semibold text-red hover:underline">outbound call center services</Link>, <Link href="/services/telemarketing-services" className="font-semibold text-red hover:underline">telemarketing services</Link> and <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/inside-sales-outsourcing-guide" className="font-semibold text-red hover:underline">inside sales outsourcing</Link> and <Link href="/blog/inbound-vs-outbound-call-center" className="font-semibold text-red hover:underline">inbound vs. outbound call centers</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "+34%", label: "Lift in consumer sales conversion on inbound and outbound" },
@@ -297,7 +299,7 @@ export default function B2CSalesOutsourcingPage() {
       badge="B2C Sales Outsourcing"
       title="B2C Sales Outsourcing BPO in USA"
       titleHighlight="B2C Sales Outsourcing BPO"
-      subtitle="Consumer sales outsourcing and outbound sales BPO USA teams that convert more shoppers, lift AOV, and absorb DRTV spikes without dropping a call."
+      subtitle="Consumer sales outsourcing and outbound sales BPO teams that convert more shoppers, lift AOV, and absorb DRTV spikes without dropping a call."
       description="Winning in consumer sales requires speed, empathy, and the ability to scale on demand. Our outsourced B2C sales teams combine persuasive selling skills with genuine customer care to drive conversions across every channel. Whether you need inbound sales support, outbound campaign execution, or always-on e-commerce assistance, we deliver agents who sound like your brand and sell like your best reps."
       features={features}
       benefits={benefits}

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -133,8 +134,9 @@ const seoContent: SEOPattern[] = [
     heading: "TCPA-Compliant Telemarketing Services for B2B and B2C",
     accent: "TCPA-Compliant Telemarketing Services",
     body: [
-      "Contact Center USA is one of the best telemarketing services providers in the USA — a 100% US-based telemarketing BPO USA operation that runs compliant, high-conversion outbound telemarketing outsourcing campaigns for B2B, B2C, healthcare, financial services, and nonprofit clients.",
+      "Contact Center USA is one of the best telemarketing services providers in the USA — a 100% US-based telemarketing BPO operation that runs compliant, high-conversion outbound telemarketing outsourcing campaigns for B2B, B2C, healthcare, financial services, and nonprofit clients.",
       "If you are evaluating telemarketing companies in the USA for lead generation, appointment setting, market research, or product launch support, our combination of predictive dialer technology, US-based agent pods, and built-in TCPA / TSR compliance delivers campaigns that actually produce qualified conversations.",
+      <>Related services: <Link href="/solutions/outbound-call-center-services" className="font-semibold text-red hover:underline">outbound call center services</Link>, <Link href="/solutions/lead-generation-appointment-setting" className="font-semibold text-red hover:underline">B2B appointment setting</Link> and <Link href="/solutions/sales-outsourcing" className="font-semibold text-red hover:underline">sales outsourcing services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/inbound-vs-outbound-call-center" className="font-semibold text-red hover:underline">inbound vs. outbound call centers</Link> and <Link href="/blog/inside-sales-outsourcing-guide" className="font-semibold text-red hover:underline">inside sales outsourcing</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "4.5x", label: "Average ROI on outbound telemarketing campaign spend" },
@@ -182,7 +184,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "In-House Telemarketing vs. Outsourced Telemarketing BPO USA",
+    heading: "In-House Telemarketing vs. Outsourced Telemarketing BPO",
     intro:
       "Every marketing and sales leader debates the same thing: build an SDR or tele-sales team internally, or run outbound telemarketing outsourcing through a specialist BPO. Here is how the two compare on speed, cost, compliance, and results.",
     leftTitle: "Internal In-House Team",
@@ -297,7 +299,7 @@ const seoContent: SEOPattern[] = [
     eyebrow: "Industries",
     heading: "Industries We Serve with Telemarketing Services",
     intro:
-      "Every vertical comes with its own regulatory overlays and buyer behavior. Our telemarketing BPO USA team pre-builds campaign templates for the sectors we serve most.",
+      "Every vertical comes with its own regulatory overlays and buyer behavior. Our telemarketing BPO team pre-builds campaign templates for the sectors we serve most.",
     items: [
       {
         icon: "landmark",
@@ -333,7 +335,7 @@ const seoContent: SEOPattern[] = [
     imagePosition: "right",
     body: [
       "Offshore telemarketing providers trip on accent recognition, cultural distance from US buyers, and inconsistent TCPA discipline — and regulators have made TCPA litigation one of the fastest-growing legal risks in B2C marketing. Generic answering services rarely carry sales-trained agents.",
-      "Contact Center USA is a US-based telemarketing BPO USA with dedicated telemarketing agent pods, weekly compliance QA, and predictive dialer infrastructure we control end-to-end — so every campaign hits its numbers without putting your brand on a regulatory watch list.",
+      "Contact Center USA is a US-based telemarketing BPO with dedicated telemarketing agent pods, weekly compliance QA, and predictive dialer infrastructure we control end-to-end — so every campaign hits its numbers without putting your brand on a regulatory watch list.",
     ],
     bullets: [
       "100% US-based telemarketing agents — no offshore, no nearshore",
@@ -388,8 +390,8 @@ export default function TelemarketingServicesPage() {
       badge="Telemarketing Services"
       title="Telemarketing Services from a US-Based Telemarketing Company"
       titleHighlight="Telemarketing Company"
-      subtitle="One of the leading telemarketing services providers in the USA — our telemarketing BPO USA runs compliant outbound telemarketing outsourcing campaigns that generate leads, drive sales, and gather insights."
-      description="Effective telemarketing services require more than just dialing numbers — they take skilled communicators, smart targeting, compelling scripts, and strict compliance management. Our professional telemarketing BPO USA teams combine all four to execute outbound telemarketing outsourcing campaigns that consistently outperform expectations. Whether you need lead generation, appointment setting, event promotion, or market research, we deliver the conversations that move your business forward."
+      subtitle="One of the leading telemarketing services providers in the USA — our telemarketing BPO runs compliant outbound telemarketing outsourcing campaigns that generate leads, drive sales, and gather insights."
+      description="Effective telemarketing services require more than just dialing numbers — they take skilled communicators, smart targeting, compelling scripts, and strict compliance management. Our professional telemarketing BPO teams combine all four to execute outbound telemarketing outsourcing campaigns that consistently outperform expectations. Whether you need lead generation, appointment setting, event promotion, or market research, we deliver the conversations that move your business forward."
       features={features}
       benefits={benefits}
       image="/images/cc-man-headset.jpg"

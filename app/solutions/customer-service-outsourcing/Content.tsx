@@ -60,6 +60,8 @@ const faqs = [
   { question: "How quickly can you scale customer service teams up or down?", answer: "We can scale teams within 2-4 weeks for planned growth and have rapid-deployment protocols for unexpected volume spikes like product launches or seasonal surges. Our flexible staffing model means you only pay for the capacity you need — no long-term headcount commitments or idle agents during slow periods." },
   { question: "How much does customer service outsourcing cost?", answer: "Pricing depends on volume, hours of coverage, channel mix, and complexity. We offer per-minute, per-contact, and dedicated agent pricing models. Most clients save 40-60% compared to maintaining equivalent in-house teams when you factor in salaries, benefits, training, technology, and management overhead. We provide transparent quotes with no hidden fees." },
   { question: "What industries do you provide customer service outsourcing for?", answer: "We serve ecommerce, healthcare, financial services, technology, insurance, real estate, legal, hospitality, and more. Each industry vertical has dedicated agent pools with specialized training — including HIPAA compliance for healthcare, PCI DSS for financial, and product-specific certifications for technology clients." },
+  { question: "Are your customer service agents based in the United States?", answer: "Yes. Every agent on our customer service programs works in the United States, either in a US contact center or from a secured US home office. We do not route calls, chats or emails offshore, so your customers reach American agents who know US time zones, holidays and consumer expectations." },
+  { question: "When should a US company choose onshore customer service outsourcing over offshore?", answer: "Onshore customer service outsourcing is the better fit when calls are complex or emotional, when you handle regulated data such as health, payment or financial records, or when customer satisfaction and retention matter more than the lowest hourly rate. Offshore can suit simple, high-volume scripted work. Many buyers start with a US-based team for their most valuable queues." },
 ];
 
 export default function CustomerServiceContent({ seoContent }: { seoContent?: SEOPattern[] } = {}) {
@@ -78,10 +80,10 @@ export default function CustomerServiceContent({ seoContent }: { seoContent?: SE
                 <Headphones className="h-4 w-4" /> Customer Service Outsourcing
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                World-Class Customer <span className="text-red">Service Outsourcing</span> — 100% US-Based
+                US-Based Customer <span className="text-red">Service Outsourcing</span>
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
-                Deliver the exceptional customer support your brand deserves with professionally trained, US-based agents who handle every interaction with empathy, expertise, and a commitment to first-call resolution.
+                Contact Center USA provides customer service outsourcing with trained, US-based agents who answer phone, email and chat for your brand, with a focus on first-call resolution.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-6">
                 <div className="flex items-center gap-2 text-sm text-white/60"><CheckCircle className="h-4 w-4 text-red" /> 93% CSAT Score</div>

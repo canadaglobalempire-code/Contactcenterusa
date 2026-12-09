@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -111,6 +112,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA provides US-based first-party and early-stage collections support — calling in your name, negotiating arrangements within your authorized parameters, and handling every contact under FDCPA and Regulation F aware procedures.",
       "Recovery rates fall sharply the longer an account ages. Most consumers in early delinquency intend to pay and simply need a reminder, a clear balance explanation, and a workable arrangement — while the relationship is still intact.",
+      <>This program works alongside our <Link href="/services/debt-collection-outsourcing" className="font-semibold text-red hover:underline">debt collection outsourcing</Link>, <Link href="/solutions/outbound-call-center-services" className="font-semibold text-red hover:underline">outbound call center services</Link> and <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/collection-agency-fees" className="font-semibold text-red hover:underline">collection agency fees</Link> and <Link href="/blog/how-to-choose-call-center-partner" className="font-semibold text-red hover:underline">how to choose a call center partner</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "100%", label: "US-based agents on compliance-approved scripts" },

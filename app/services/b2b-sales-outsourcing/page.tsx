@@ -120,6 +120,7 @@ const seoContent: SEOPattern[] = [
         </Link>{" "}
         service.
       </>,
+      <>This program works alongside our <Link href="/services/sdr-outsourcing" className="font-semibold text-red hover:underline">SDR outsourcing</Link>, <Link href="/solutions/lead-generation-appointment-setting" className="font-semibold text-red hover:underline">B2B appointment setting</Link> and <Link href="/solutions/outbound-call-center-services" className="font-semibold text-red hover:underline">outbound call center services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/inside-sales-outsourcing-guide" className="font-semibold text-red hover:underline">inside sales outsourcing</Link> and <Link href="/blog/outsourced-sdr-cost" className="font-semibold text-red hover:underline">outsourced SDR cost</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "+42%", label: "More sales-qualified leads within 90 days of launch" },
@@ -304,7 +305,7 @@ export default function B2BSalesOutsourcingPage() {
       badge="B2B Sales Outsourcing"
       title="B2B Sales Outsourcing BPO in USA"
       titleHighlight="B2B Sales Outsourcing BPO"
-      subtitle="Outsourced B2B sales teams and B2B lead generation BPO USA programs that build pipeline, book qualified meetings, and accelerate revenue for your sales org."
+      subtitle="Outsourced B2B sales teams and B2B lead generation BPO programs that build pipeline, book qualified meetings, and accelerate revenue for your sales org."
       description="Scaling a B2B sales organization is expensive and time-consuming. Our outsourced sales teams eliminate the overhead of recruiting, training, and managing inside sales reps while delivering consistent pipeline growth. We combine experienced agents, proven playbooks, and deep CRM integration to generate qualified leads and book meetings that convert — so your closers can focus on what they do best."
       features={features}
       benefits={benefits}

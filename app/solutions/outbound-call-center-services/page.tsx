@@ -1,12 +1,13 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServiceSchema } from "@/components/shared/ServiceSchema";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import Content from "./Content";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Outbound Call Center Services | US Calling Teams";
+const title = "Outbound Call Center Services | US-Based Calling Teams";
 const description =
-  "Outbound call center services with US-based agents. Lead follow-up, appointment setting, surveys and win-back campaigns. Request a free quote.";
+  "Outbound call center services with US-based agents for sales calls, lead follow-up, renewals, surveys and reminders. TCPA-aware campaigns. Get a quote.";
 
 export const metadata: Metadata = {
   title,
@@ -32,8 +33,9 @@ const seoContent: SEOPattern[] = [
     heading: "Outbound Call Center Services for Sales, Renewals and Follow-Up",
     accent: "Outbound Call Center Services",
     body: [
-      "Contact Center USA is one of the best outbound call center services providers in the USA — a 100% US-based outbound BPO USA partner running TCPA-compliant outbound sales outsourcing, telemarketing, win-back, survey, and appointment-setting campaigns for B2B and B2C brands.",
+      "Contact Center USA is one of the best outbound call center services providers in the USA — a 100% US-based outbound BPO partner running TCPA-compliant outbound sales outsourcing, telemarketing, win-back, survey, and appointment-setting campaigns for B2B and B2C brands.",
       "For revenue and marketing leaders searching for outbound sales outsourcing that can actually move pipeline and cost per acquisition in the right direction, we staff domestic outbound agents, scrub against National and state DNC registries daily, and run every campaign through a compliance review before a single dial.",
+      <>This program works alongside our <Link href="/solutions/sales-outsourcing" className="font-semibold text-red hover:underline">sales outsourcing services</Link>, <Link href="/solutions/lead-generation-appointment-setting" className="font-semibold text-red hover:underline">B2B appointment setting</Link> and <Link href="/services/telemarketing-services" className="font-semibold text-red hover:underline">telemarketing services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/inbound-vs-outbound-call-center" className="font-semibold text-red hover:underline">inbound vs. outbound call centers</Link> and <Link href="/blog/inside-sales-outsourcing-guide" className="font-semibold text-red hover:underline">inside sales outsourcing</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "200–400%", label: "Typical outbound campaign ROI across client book" },
@@ -120,7 +122,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "featured-industries",
     eyebrow: "Industries",
-    heading: "Industries We Power With Outbound BPO USA",
+    heading: "Industries We Power With Outbound BPO",
     intro:
       "Outbound motions differ sharply by industry. Our outbound call center services pods are trained on the vertical-specific playbooks that actually convert.",
     items: [
@@ -158,7 +160,7 @@ const seoContent: SEOPattern[] = [
     imagePosition: "right",
     body: [
       "Most outbound call center services vendors run offshore dial farms with scripted readers and no ownership of TCPA compliance or conversion economics. The dial counts look impressive; the conversion rates and class-action exposure tell a different story.",
-      "Contact Center USA is different: a 100% US-based outbound BPO USA partner with domestic agents, daily DNC scrubbing, and playbooks refined across hundreds of campaigns. We don't just dial — we convert, with the compliance discipline your legal team can defend.",
+      "Contact Center USA is different: a 100% US-based outbound BPO partner with domestic agents, daily DNC scrubbing, and playbooks refined across hundreds of campaigns. We don't just dial — we convert, with the compliance discipline your legal team can defend.",
     ],
     bullets: [
       "100% US-based outbound agents — no offshore dialing or nearshore handoffs",

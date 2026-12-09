@@ -44,7 +44,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "Local In-City Call Center vs. Contact Center USA Nationwide BPO",
+    heading: "Local Houston Call Center vs. Contact Center USA Nationwide BPO",
     intro:
       "Houston companies weighing call center options usually compare a local Energy Corridor or Galleria operation against a nationwide BPO. Here is how they compare for Houston BPO buyers.",
     leftTitle: "Local Houston In-City Call Center",

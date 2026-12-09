@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -111,6 +112,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA provides live, 100% US-based virtual receptionist services for small businesses and professional firms — answering in your company name, booking into your calendar, and screening the calls that would otherwise interrupt your day.",
       "For a professional firm, a missed call is rarely a missed message. It is a prospective client who called three firms, spoke to whichever one answered, and never called back.",
+      <>Related services: <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link>, <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link> and <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link> for local options, and read our guides on <Link href="/blog/us-based-answering-service" className="font-semibold text-red hover:underline">US-based answering services</Link> and <Link href="/blog/answering-service-for-small-business" className="font-semibold text-red hover:underline">answering services for small business</Link> before you request a quote.</>,
     ],
     stats: [
       { stat: "100%", label: "US-based receptionists answering in your company name" },

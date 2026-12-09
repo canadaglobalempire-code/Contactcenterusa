@@ -121,6 +121,7 @@ const seoSections: SEOPattern[] = [
     body: [
       "In the plumbing industry, after-hours and emergency calls carry the highest margins. If an emergency call goes to voicemail, the customer hangs up within three seconds and calls the next plumbing company on Google.",
       "Contact Center USA gives plumbing businesses a professional 24/7 US dispatch team that answers every call immediately, calms panicked homeowners, and books profitable jobs right onto your schedule.",
+      <>This program works alongside our <Link href="/industries/home-services-call-center" className="font-semibold text-red hover:underline">home services call center support</Link>, <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link> and <Link href="/industries/virtual-receptionist-services" className="font-semibold text-red hover:underline">US-based virtual receptionist services</Link>. See <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>, and read about <Link href="/blog/home-services-call-center-outsourcing-guide" className="font-semibold text-red hover:underline">home services call center outsourcing</Link> and <Link href="/blog/after-hours-call-center-best-practices" className="font-semibold text-red hover:underline">after-hours call center best practices</Link> when you plan your rollout.</>,
     ],
     stats: [
       { stat: "<3 Rings", label: "Rapid answer speed on every emergency line" },

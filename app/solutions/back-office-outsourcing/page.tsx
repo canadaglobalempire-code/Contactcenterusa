@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import Content from "./Content";
@@ -31,8 +32,9 @@ const seoContent: SEOPattern[] = [
     heading: "US-Based Back Office Outsourcing for Data Entry and Processing",
     accent: "Back Office Outsourcing",
     body: [
-      "Contact Center USA is one of the best back office outsourcing providers in the USA — a 100% US-based back office BPO USA partner delivering data entry, document processing, records management, and order-fulfillment operations with 99.5%+ measured accuracy.",
+      "Contact Center USA is one of the best back office outsourcing providers in the USA — a 100% US-based back office BPO partner delivering data entry, document processing, records management, and order-fulfillment operations with 99.5%+ measured accuracy.",
       "For teams searching for back office support services in the USA that actually move cost-per-transaction and turnaround time in the right direction, we deliver trained operators, HIPAA and SOC 2 controls, and elastic capacity that scales with your seasonality — without fixed headcount on your balance sheet.",
+      <>Buyers who need this often also compare <Link href="/solutions/customer-service-outsourcing" className="font-semibold text-red hover:underline">customer service outsourcing</Link>, <Link href="/solutions/information-technology-services" className="font-semibold text-red hover:underline">IT help desk outsourcing</Link> and <Link href="/industries/financial-services-call-center" className="font-semibold text-red hover:underline">financial services call center support</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/in-house-vs-outsourced-call-center" className="font-semibold text-red hover:underline">in-house vs. outsourced call centers</Link> and <Link href="/blog/how-to-choose-call-center-partner" className="font-semibold text-red hover:underline">how to choose a call center partner</Link> explain cost and fit.</>,
     ],
     stats: [
       { stat: "40%", label: "Average reduction in fully loaded back-office operating cost" },
@@ -119,7 +121,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "featured-industries",
     eyebrow: "Industries",
-    heading: "Industries That Rely on Our Back Office BPO USA",
+    heading: "Industries That Rely on Our Back Office BPO",
     intro:
       "Every industry has its own compliance overlays, document types, and accuracy bars. Our back-office teams are specialized by vertical with the certifications your auditors expect.",
     items: [
@@ -157,7 +159,7 @@ const seoContent: SEOPattern[] = [
     imagePosition: "right",
     body: [
       "Most back office outsourcing companies chase the lowest hourly rate by stacking offshore teams on time-zone-mismatched shifts, with inconsistent training and compliance evidence that falls apart under an audit. The rework, escalations, and error rates wipe out every dollar of apparent savings.",
-      "Contact Center USA is different: a 100% US-based back office BPO USA partner with trained domestic operators, HIPAA and SOC 2-aligned facilities, and the process engineering discipline to hit 99.5%+ accuracy from day one — at 30–40% less than the in-house alternative.",
+      "Contact Center USA is different: a 100% US-based back office BPO partner with trained domestic operators, HIPAA and SOC 2-aligned facilities, and the process engineering discipline to hit 99.5%+ accuracy from day one — at 30–40% less than the in-house alternative.",
     ],
     bullets: [
       "100% US-based operators — no offshore or nearshore handoffs",

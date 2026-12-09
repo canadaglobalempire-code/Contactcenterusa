@@ -78,7 +78,7 @@ export function OmnichannelContent({ seoContent }: { seoContent?: SEOPattern[] }
                 <Layers className="h-4 w-4" /> Omnichannel Solutions
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                Omnichannel Call Center <span className="text-red">Solutions</span> for Seamless Support
+                Omnichannel Contact Center <span className="text-red">Solutions</span>
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
                 Your customers don&apos;t think in channels — they just want answers. Our multichannel customer support platform unifies 7+ channels into one seamless experience with 92% first-contact resolution.

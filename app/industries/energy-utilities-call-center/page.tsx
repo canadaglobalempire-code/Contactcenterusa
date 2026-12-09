@@ -1,9 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Energy Utilities Call Center | Contact Center USA";
+const title = "Utility Call Center Outsourcing | Energy & Utilities Support";
 const description =
   "US-based energy utilities call center support for customer care, inbound calls, outbound outreach, and back office workflows. Request an outsourcing quote.";
 
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA is one of the best energy call center providers in the USA — a 100% US-based utilities BPO with CIS integrations, PUC-aligned agent certification, and storm-mode surge capacity designed for investor-owned, municipal, and cooperative utilities.",
       "For electric, gas, water, and multi-utility operators evaluating utility customer service outsourcing, we deliver lower abandonment during outages, fewer regulatory escalations, and consistent customer trust across the service lifecycle.",
+      <>Buyers who need this often also compare <Link href="/solutions/inbound-call-center-services" className="font-semibold text-red hover:underline">inbound call center services</Link>, <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link> and <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/call-center-sla-best-practices" className="font-semibold text-red hover:underline">call center SLA best practices</Link> and <Link href="/blog/benefits-us-based-call-center" className="font-semibold text-red hover:underline">the benefits of a US-based call center</Link> explain cost and fit.</>,
     ],
     stats: [
       { stat: "6x", label: "Call volume surge absorbed during Cat 3+ hurricanes without queue collapse" },
@@ -295,8 +297,8 @@ export default function EnergyUtilitiesPage() {
   return (
     <ServicePageTemplate
       badge="Energy & Utilities Call Center Services"
-      title="Reliable Call Center Solutions for Energy & Utility Companies"
-      titleHighlight="Energy & Utility Companies"
+      title="Utility Call Center Outsourcing for Energy Companies"
+      titleHighlight="Utility Call Center Outsourcing"
       subtitle="From outage management to billing support, we help energy and utility companies deliver reliable customer service that meets regulatory standards and exceeds expectations."
       description="Our energy and utilities call center is built for the unique demands of the utility industry — storm surge response, regulatory compliance, complex billing structures, and critical infrastructure communication. We partner with municipal utilities, cooperatives, and investor-owned utilities to deliver customer experiences that build trust and reduce operational costs."
       features={features}

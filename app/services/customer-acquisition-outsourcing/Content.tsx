@@ -77,7 +77,7 @@ export function CustomerAcquisitionContent() {
                 <Target className="h-4 w-4" /> Customer Acquisition
               </span>
               <h1 className="mt-6 max-w-2xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[52px]">
-                Customer Acquisition <span className="text-red">Outsourcing</span> That Drives Real Growth
+                Customer Acquisition <span className="text-red">Outsourcing</span> Services
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
                 Turn prospects into loyal customers with targeted outbound campaigns, expert lead generation, and full-cycle sales support — all delivered by US-based professionals who represent your brand.

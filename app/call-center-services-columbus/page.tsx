@@ -44,7 +44,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "Local In-City Call Center vs. Contact Center USA Nationwide BPO",
+    heading: "Local Columbus Call Center vs. Contact Center USA Nationwide BPO",
     intro:
       "Columbus companies weighing call center options often compare a local Central Ohio shop with a nationwide BPO. Here is how the two stack up for Columbus Ohio BPO buyers.",
     leftTitle: "Local Columbus In-City Call Center",

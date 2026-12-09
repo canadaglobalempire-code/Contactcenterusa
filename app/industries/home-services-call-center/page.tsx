@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -113,6 +114,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Contact Center USA runs a 100% US-based home services call center for HVAC, plumbing, electrical, roofing, and pest control contractors — answering the after-hours emergency, the overflow call during a heat wave, and the routine booking your CSRs cannot get to.",
       "Homeowners with a flooded basement do not leave voicemail. They call the next contractor on the list. Our agents answer live, triage the emergency against your own rules, dispatch your on-call tech, and book the job straight into ServiceTitan, Housecall Pro, Jobber, or FieldEdge.",
+      <>Buyers who need this often also compare <Link href="/services/overflow-after-hours-call-center" className="font-semibold text-red hover:underline">after-hours and overflow call center services</Link>, <Link href="/industries/virtual-receptionist-services" className="font-semibold text-red hover:underline">US-based virtual receptionist services</Link> and <Link href="/industries/spanish-call-center-services" className="font-semibold text-red hover:underline">bilingual call center services</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/home-services-call-center-outsourcing-guide" className="font-semibold text-red hover:underline">home services call center outsourcing</Link> and <Link href="/blog/after-hours-call-center-best-practices" className="font-semibold text-red hover:underline">after-hours call center best practices</Link> explain cost and fit.</>,
     ],
     stats: [
       { stat: "24/7", label: "Live nights, weekends, and holiday emergency coverage" },

@@ -44,7 +44,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "comparison",
     eyebrow: "Head to Head",
-    heading: "Local In-City Call Center vs. Contact Center USA Nationwide BPO",
+    heading: "Local San Francisco Call Center vs. Contact Center USA Nationwide BPO",
     intro:
       "SF companies weighing call center options often compare a local Bay Area operation against a nationwide BPO. Here is how the two compare for SF Bay Area BPO buyers.",
     leftTitle: "Local SF In-City Call Center",

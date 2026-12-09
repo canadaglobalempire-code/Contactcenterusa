@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
@@ -91,6 +92,7 @@ const seoContent: SEOPattern[] = [
     body: [
       "Hiring, ramping, and managing an internal SDR team takes months, and the role is known for high turnover. Every rep who leaves takes their pipeline knowledge with them and leaves a gap in your top of funnel.",
       "Contact Center USA provides dedicated, 100% US-based outsourced SDRs who learn your product, work your ICP, and book qualified meetings directly onto your account executives' calendars — with management, coaching, and reporting handled by us.",
+      <>Buyers who need this often also compare <Link href="/solutions/lead-generation-appointment-setting" className="font-semibold text-red hover:underline">B2B appointment setting</Link>, <Link href="/solutions/sales-outsourcing" className="font-semibold text-red hover:underline">sales outsourcing services</Link> and <Link href="/solutions/outbound-call-center-services" className="font-semibold text-red hover:underline">outbound call center services</Link>. For local coverage, see <Link href="/locations" className="font-semibold text-red hover:underline">US call center coverage by state</Link>. Our guides on <Link href="/blog/outsourced-sdr-cost" className="font-semibold text-red hover:underline">outsourced SDR cost</Link> and <Link href="/blog/inside-sales-outsourcing-guide" className="font-semibold text-red hover:underline">inside sales outsourcing</Link> explain cost and fit.</>,
     ],
   },
   {
