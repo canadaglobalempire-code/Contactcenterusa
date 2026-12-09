@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Med Spa & Aesthetics Call Center",
-    heading: "Aesthetics leads arrive at nine at night. Your team left at six.",
-    accent: "Your team left at six",
+    heading: "Why Do Med Spas Use an After-Hours Call Center?",
+    accent: "After-Hours Call Center",
     body: [
       "Contact Center USA answers for med spas, aesthetic practices, and cosmetic clinics with US-based agents — consultation booking, immediate lead response, no-show recovery, and membership retention.",
       "This category buys leads on paid social and search, where inquiries arrive continuously and evaporate within hours. Meanwhile clinic staff are in treatment rooms all day and gone by evening, which is exactly when the inquiries land.",

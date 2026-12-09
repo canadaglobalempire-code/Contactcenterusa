@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Debt Collection & Accounts Receivable BPO",
-    heading: "Most past-due balances are a contact problem, not a payment problem.",
-    accent: "a contact problem, not a payment problem",
+    heading: "How Does a Collections Call Center Improve Recovery Rates?",
+    accent: "Collections Call Center",
     body: [
       "Contact Center USA provides US-based first-party and early-stage collections support — calling in your name, negotiating arrangements within your authorized parameters, and handling every contact under FDCPA and Regulation F aware procedures.",
       "Recovery rates fall sharply the longer an account ages. Most consumers in early delinquency intend to pay and simply need a reminder, a clear balance explanation, and a workable arrangement — while the relationship is still intact.",

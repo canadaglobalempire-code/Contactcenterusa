@@ -110,8 +110,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Sales Outsourcing in USA",
-    heading: "The outsourced sales development partner growth teams trust when pipeline and close rate both need to move.",
-    accent: "pipeline and close rate",
+    heading: "Sales Outsourcing Services for Pipeline and Closing",
+    accent: "Sales Outsourcing Services",
     body: [
       "Contact Center USA is one of the best sales outsourcing providers in the USA — a 100% US-based outsourced sales team of SDRs, closers, and full-cycle reps operating under your brand, on your CRM, inside your playbooks.",
       "For revenue leaders looking for a sales development agency that can scale pipeline without ballooning cost of acquisition, we deliver trained domestic SDRs and closers, performance-aligned pricing models, and repeatable playbooks that have tripled pipeline for clients across SaaS, financial services, and B2B technology.",

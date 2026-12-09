@@ -102,8 +102,8 @@ const seoSections: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Roofing Call Center Outsourcing",
-    heading: "In storm restoration, the contractor who answers the phone in 60 seconds wins the $20,000 roof replacement.",
-    accent: "wins the $20,000 roof replacement",
+    heading: "Why Do Roofing Contractors Need Fast Lead Response After Storms?",
+    accent: "Fast Lead Response",
     body: [
       "When hail strikes a neighborhood, hundreds of homeowners search for roofers simultaneously. The company whose phones ring busy or send callers to voicemail loses tens of thousands of dollars in high-margin insurance restoration jobs.",
       "Contact Center USA provides roofing contractors with a dedicated US-based call center team that answers every call live, dials web leads in under 60 seconds, and packs your estimators' calendars with qualified appointments.",

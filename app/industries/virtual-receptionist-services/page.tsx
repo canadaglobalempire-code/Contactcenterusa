@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "US-Based Virtual Receptionist Services",
-    heading: "Voicemail is the most expensive employee you have.",
-    accent: "the most expensive employee you have",
+    heading: "Why Use a US-Based Virtual Receptionist Instead of Voicemail?",
+    accent: "US-Based Virtual Receptionist",
     body: [
       "Contact Center USA provides live, 100% US-based virtual receptionist services for small businesses and professional firms — answering in your company name, booking into your calendar, and screening the calls that would otherwise interrupt your day.",
       "For a professional firm, a missed call is rarely a missed message. It is a prospective client who called three firms, spoke to whichever one answered, and never called back.",

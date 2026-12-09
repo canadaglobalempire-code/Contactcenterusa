@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Tennessee BPO",
-    heading: "Nashville Is a Healthcare Management Capital",
-    accent: "Healthcare Management Capital",
+    heading: "Call Center and BPO Demand in Tennessee: Healthcare Management",
+    accent: "Call Center and BPO Demand in Tennessee",
     body: [
       "Nashville is home to an unusually dense cluster of healthcare management companies — hospital operators, physician practice groups, revenue cycle firms, and health IT vendors. That concentration makes Tennessee's BPO market distinctly healthcare-shaped: patient access, insurance verification, revenue cycle support, and HIPAA-governed intake dominate the work.",
       "Memphis adds a second specialization. As a global air-cargo and logistics hub, it drives demand for shipment exception handling and B2B supply chain support that runs on overnight cycles rather than business hours.",

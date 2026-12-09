@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Real Estate BPO in USA",
-    heading: "The real estate call center brokerages and property managers turn to when speed-to-lead decides who closes the deal.",
-    accent: "closes the deal",
+    heading: "Real Estate Call Center Services for Brokerages, Agents and Investors",
+    accent: "Real Estate Call Center Services",
     body: [
       "Contact Center USA is one of the best real estate call center providers in the USA — a 100% US-based real estate BPO services operation trusted by residential brokerages, commercial firms, property management companies, and real estate investment groups.",
       "For real estate operators evaluating property management customer support and lead response partners, the math is simple: 30-second response time triples qualified appointment rates, and 24/7 coverage ensures no after-hours lead is lost to a competitor. We deliver both.",

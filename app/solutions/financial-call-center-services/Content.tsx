@@ -66,8 +66,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Financial Call Center Services in USA",
-    heading: "The financial call center services partner US banks, credit unions, and lenders trust for compliant revenue operations.",
-    accent: "trust for compliant",
+    heading: "Financial Call Center Outsourcing for Banks, Credit Unions and Lenders",
+    accent: "Financial Call Center Outsourcing",
     body: [
       "Contact Center USA is one of the best financial call center services providers in the USA — a 100% US-based financial services bpo usa operator delivering PCI-DSS compliant payment processing, FDCPA-compliant collections, and professional billing support from secure domestic facilities.",
       "For banks, credit unions, lenders, insurers, and healthcare systems searching for banking call center outsourcing with zero tolerance for compliance risk, we combine trained on-shore agents with a quality program that has never produced a material regulatory finding — protecting both your revenue and your brand.",

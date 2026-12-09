@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Philadelphia",
-    heading: "The Philly BPO partner built for healthcare, pharma, and education powerhouses.",
-    accent: "healthcare, pharma, and education",
+    heading: "Call Center Services in Philadelphia for Healthcare, Pharma and Education",
+    accent: "Call Center Services in Philadelphia",
     body: [
       "Contact Center USA is one of the best call center providers in Philadelphia — a 100% US-based Philly BPO delivering Philadelphia customer service outsourcing for Penn Medicine and Jefferson Health networks, Center City financial firms, University City research institutions, and the life sciences corridor that stretches across Eastern PA.",
       "When Philadelphia businesses search for call center services Philadelphia that match the city's straight-talking professionalism, they get Eastern-time-aligned agents, HIPAA and GxP-ready operations, and a partner with deep experience in the anchor industries of the City of Brotherly Love.",

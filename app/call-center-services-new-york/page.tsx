@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in New York",
-    heading: "The NYC call center BPO trusted by Manhattan's fastest-moving brands and most regulated industries.",
-    accent: "fastest-moving brands",
+    heading: "Call Center Services in New York City for Regulated Industries",
+    accent: "Call Center Services in New York City",
     body: [
       "Contact Center USA is one of the best call center providers in New York — a 100% US-based NYC call center BPO delivering Manhattan customer support outsourcing for Wall Street firms, Madison Avenue agencies, Hudson Yards media companies, and Flatiron fintech startups.",
       "When New York businesses search for call center services New York that can match the pace and polish of the five boroughs, they get Eastern-time-aligned agents, FINRA- and HIPAA-ready operations, and a partner who understands that in NYC, every customer interaction is a brand moment.",

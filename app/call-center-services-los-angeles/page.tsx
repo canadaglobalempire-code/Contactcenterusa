@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Los Angeles",
-    heading: "The LA BPO services partner for brands that live and die by customer experience.",
-    accent: "customer experience",
+    heading: "Call Center Services in Los Angeles for Consumer and Entertainment Brands",
+    accent: "Call Center Services in Los Angeles",
     body: [
       "Contact Center USA is one of the best call center providers in Los Angeles — a 100% US-based LA BPO services partner delivering Los Angeles customer service outsourcing for Hollywood studios, Silicon Beach tech companies, Culver City media brands, and DTC e-commerce labels across Southern California.",
       "When LA businesses look for call center services Los Angeles that move at the speed of the entertainment industry and the scale of Silicon Beach, they get Pacific-time coverage, bilingual English/Spanish agents, and a BPO partner who understands that in LA, the customer is the brand.",

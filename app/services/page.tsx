@@ -21,8 +21,8 @@ const seoSections: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "How to choose",
-    heading: "Buy the outcome, not the seat",
-    accent: "the outcome",
+    heading: "How to Choose Outsourced Call Center Services: Outcomes, Not Seats",
+    accent: "Outcomes, Not Seats",
     body: [
       "Most call center quotes are priced per agent per hour, which quietly moves every risk onto you. If agents sit idle you still pay; if handle time balloons you pay more; if quality slips you pay the same. The number that actually matters is cost per resolved contact, and it is the one number most providers will not put in a proposal.",
       "Before comparing vendors, work out what a resolved contact is worth to your business and what you currently spend to produce one. That single figure turns an unreadable rate card into a straightforward comparison, and it tends to expose the gap between a low hourly rate and an expensive outcome.",

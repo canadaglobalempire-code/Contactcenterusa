@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in San Antonio",
-    heading: "The San Antonio BPO built for bilingual service, military precision, and Alamo City hospitality.",
-    accent: "Alamo City hospitality",
+    heading: "Bilingual Call Center Services in San Antonio",
+    accent: "Bilingual Call Center Services in San Antonio",
     body: [
       "Contact Center USA is one of the best call center providers in San Antonio — a 100% US-based San Antonio BPO delivering Texas call center outsourcing for Joint Base San Antonio contractors, South Texas Medical Center providers, River Walk tourism operators, and the fast-growing I-35 technology corridor.",
       "When San Antonio businesses search for call center services San Antonio that combine bilingual English/Spanish fluency with Texas hospitality and military-grade reliability, they get Central-time-aligned agents, deep bilingual capacity, and a BPO partner who understands the unique blend of cultures that defines Alamo City business.",

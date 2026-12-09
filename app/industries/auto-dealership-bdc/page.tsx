@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Auto Dealership BDC Services",
-    heading: "Your abandoned-call rate is higher than anyone in the store believes.",
-    accent: "higher than anyone in the store believes",
+    heading: "Why Use an Outsourced BDC for Your Dealership?",
+    accent: "Outsourced BDC",
     body: [
       "Contact Center USA runs outsourced sales and service BDC for auto dealerships and dealer groups — internet lead response, service booking, missed-call recovery, and unsold follow-up.",
       "Dealerships buy leads aggressively and then answer them inconsistently, because an in-house BDC is one of the hardest departments in the store to keep staffed. Response times slip quietly, and nobody notices until the set rate drops.",

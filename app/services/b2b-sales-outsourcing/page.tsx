@@ -109,8 +109,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best B2B Sales Outsourcing BPO in USA",
-    heading: "The B2B sales outsourcing partner US revenue teams trust to build predictable pipeline.",
-    accent: "predictable pipeline",
+    heading: "B2B Sales Outsourcing with US-Based SDRs and Closers",
+    accent: "B2B Sales Outsourcing",
     body: [
       "Contact Center USA is one of the best B2B sales outsourcing companies in the USA — a 100% US-based B2B lead generation BPO operating outsourced B2B sales teams that plug straight into your CRM, your ICP, and your revenue motion.",
       <>

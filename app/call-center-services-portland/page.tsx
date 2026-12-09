@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Portland",
-    heading: "The Pacific Northwest BPO partner for Silicon Forest tech, direct-to-consumer e-commerce, green energy, and outdoor apparel brands.",
-    accent: "Silicon Forest tech, direct-to-consumer e-commerce",
+    heading: "Call Center Services in Portland for Tech, E-Commerce and Apparel Brands",
+    accent: "Call Center Services in Portland",
     body: [
       "Contact Center USA provides premier call center and BPO outsourcing for businesses across Portland, Beaverton, Hillsboro, and the Pacific Northwest. We deliver 100% US-based customer service, technical support, and order management aligned with Pacific Time.",
       "When Portland businesses search for call center services Portland that embody authenticity, thoughtful communication, and technical acumen, they get dedicated US agents with no long-term contracts.",

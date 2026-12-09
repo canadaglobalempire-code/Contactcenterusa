@@ -109,8 +109,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Logistics Call Center in USA",
-    heading: "The logistics call center that keeps loads moving, drivers supported, and customers informed around the clock.",
-    accent: "around the clock",
+    heading: "Logistics Call Center Services for Carriers, 3PLs and Shippers",
+    accent: "Logistics Call Center Services",
     body: [
       "Contact Center USA is one of the best logistics call center providers in the USA — a 100% US-based shipping BPO services operation with live TMS integrations, multi-carrier tracking, and 24/7 dispatch coverage built for carriers, 3PLs, and shippers.",
       "For asset-based carriers, last-mile operators, and supply-chain teams evaluating logistics customer support partners, we deliver fewer missed deliveries, faster claims cycle times, and measurable driver-retention lift from after-hours support.",

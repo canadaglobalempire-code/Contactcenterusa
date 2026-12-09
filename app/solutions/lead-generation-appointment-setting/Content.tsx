@@ -66,8 +66,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Lead Generation Services in USA",
-    heading: "The lead generation services partner B2B sales teams trust to fill their pipeline with qualified, sales-ready meetings.",
-    accent: "trust to fill",
+    heading: "B2B Lead Generation and Appointment Setting Services",
+    accent: "Lead Generation and Appointment Setting",
     body: [
       "Contact Center USA is one of the best lead generation services providers in the USA — a 100% US-based appointment setting bpo delivering strategic cold calling, BANT qualification, and booked meetings that your sales team actually wants to take.",
       "For B2B companies searching for b2b lead gen outsourcing usa partners that understand their market, we replace unpredictable inbound volume and unqualified lead noise with a consistent flow of decision-maker conversations — at roughly 35% lower cost per lead than internal SDR teams.",

@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Travel Hospitality Call Center in USA",
-    heading: "The travel hospitality call center that delivers five-star service across reservations, concierge, and disruption recovery.",
-    accent: "five-star service",
+    heading: "Travel and Hospitality Call Center Services for Reservations and Guest Support",
+    accent: "Travel and Hospitality Call Center Services",
     body: [
       "Contact Center USA is one of the best travel hospitality call center providers in the USA — a 100% US-based hospitality BPO USA operation with GDS expertise, PMS integration, and white-glove agents trained for luxury, upper-upscale, and independent hotel brands.",
       "For hotels, resorts, OTAs, cruise lines, and travel brands evaluating hotel customer service outsourcing, we deliver higher direct-booking conversion, stronger loyalty engagement, and resilient disruption response across every travel season.",

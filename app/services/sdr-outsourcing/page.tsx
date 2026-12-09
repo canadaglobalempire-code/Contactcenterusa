@@ -86,8 +86,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Sales Development Rep Outsourcing",
-    heading: "Sales development rep outsourcing that keeps your account executives selling, not prospecting.",
-    accent: "selling, not prospecting",
+    heading: "What Does SDR Outsourcing Include?",
+    accent: "SDR Outsourcing",
     body: [
       "Hiring, ramping, and managing an internal SDR team takes months, and the role is known for high turnover. Every rep who leaves takes their pipeline knowledge with them and leaves a gap in your top of funnel.",
       "Contact Center USA provides dedicated, 100% US-based outsourced SDRs who learn your product, work your ICP, and book qualified meetings directly onto your account executives' calendars — with management, coaching, and reporting handled by us.",

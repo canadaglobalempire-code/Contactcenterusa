@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Dallas",
-    heading: "The Dallas BPO services partner for DFW Fortune 500s, telecom giants, and fast-growing finance firms.",
-    accent: "DFW Fortune 500s",
+    heading: "Call Center Services in Dallas\u2013Fort Worth for Telecom, Finance and Enterprise",
+    accent: "Call Center Services in Dallas\u2013Fort Worth",
     body: [
       "Contact Center USA is one of the best call center providers in Dallas — a 100% US-based Dallas BPO services operation delivering Dallas call center outsourcing for Uptown Fortune 500 HQs, Richardson Telecom Corridor giants, Park Cities financial firms, and the real estate and healthcare leaders across the DFW metroplex.",
       "When Dallas businesses search for call center services Dallas that can handle the volume and velocity of the fourth-largest metro in America, they get Central-time-aligned agents, elastic capacity for DFW growth cycles, and a BPO partner built for Texas-scale operations.",

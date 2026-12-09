@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Virtual Support BPO in USA",
-    heading: "The virtual remote support partner that actually delivers enterprise quality from a distributed US workforce.",
-    accent: "enterprise quality",
+    heading: "Remote Customer Support Outsourcing with US Work-From-Home Agents",
+    accent: "Remote Customer Support Outsourcing",
     body: [
       "Contact Center USA is one of the best virtual remote support providers in the USA — a 100% US-based virtual support BPO USA operation running secure, distributed work-from-home agent programs, virtual assistant services, and remote technical support for brands that want national talent without national real estate.",
       "For companies evaluating remote customer support outsourcing, we combine nationwide agent recruiting, SOC 2 Type II locked-down infrastructure, and real-time workforce management — so you get the reach and resilience of a distributed workforce with the discipline of a traditional brick-and-mortar operation.",

@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Denver",
-    heading: "The Mountain West BPO partner for Denver tech innovators, aerospace pioneers, healthcare networks, and outdoor brands.",
-    accent: "Denver tech innovators",
+    heading: "Call Center Services in Denver for Tech, Aerospace, Healthcare and Retail Brands",
+    accent: "Call Center Services in Denver",
     body: [
       "Contact Center USA provides premier call center and BPO outsourcing for businesses throughout Denver, Boulder, and the Colorado Front Range. We deliver 100% US-based customer service, technical support, and appointment setting tailored to Mountain Time operations.",
       "When Denver companies search for call center services Denver with technical proficiency and reliable 24/7 coverage, they get agents who integrate seamlessly into modern tech stacks with flexible month-to-month contracts.",

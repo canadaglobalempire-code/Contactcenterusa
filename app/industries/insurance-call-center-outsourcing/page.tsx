@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Insurance BPO in USA",
-    heading: "The insurance call center outsourcing partner carriers rely on when licensing, compliance, and CSAT all have to land at once.",
-    accent: "all have to land at once",
+    heading: "Insurance Call Center Outsourcing for Carriers, MGAs and Agencies",
+    accent: "Insurance Call Center Outsourcing",
     body: [
       "Contact Center USA is one of the best insurance BPO services providers in the USA — a 100% US-based, licensed insurance customer service BPO USA operation trusted by P&C carriers, life and health insurers, Medicare Advantage plans, and commercial specialty lines.",
       "For carriers evaluating insurance call center outsourcing, the decision comes down to licensed headcount, surge capacity during open enrollment and catastrophe events, and a compliance program that survives state DOI and CMS scrutiny. We deliver on all three.",

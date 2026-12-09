@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Home Services Call Center for US Contractors",
-    heading: "The missed call at 9pm is the job your competitor books at 9:05.",
-    accent: "the job your competitor books",
+    heading: "Why Do Home Service Companies Use a 24/7 Call Center?",
+    accent: "24/7 Call Center",
     body: [
       "Contact Center USA runs a 100% US-based home services call center for HVAC, plumbing, electrical, roofing, and pest control contractors — answering the after-hours emergency, the overflow call during a heat wave, and the routine booking your CSRs cannot get to.",
       "Homeowners with a flooded basement do not leave voicemail. They call the next contractor on the list. Our agents answer live, triage the emergency against your own rules, dispatch your on-call tech, and book the job straight into ServiceTitan, Housecall Pro, Jobber, or FieldEdge.",

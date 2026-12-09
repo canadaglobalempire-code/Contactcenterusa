@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Energy Call Center in USA",
-    heading: "The energy call center engineered for storm mode, regulatory scrutiny, and the worst day on your grid.",
-    accent: "worst day on your grid",
+    heading: "Utility Call Center Outsourcing for Energy and Utility Companies",
+    accent: "Utility Call Center Outsourcing",
     body: [
       "Contact Center USA is one of the best energy call center providers in the USA — a 100% US-based utilities BPO with CIS integrations, PUC-aligned agent certification, and storm-mode surge capacity designed for investor-owned, municipal, and cooperative utilities.",
       "For electric, gas, water, and multi-utility operators evaluating utility customer service outsourcing, we deliver lower abandonment during outages, fewer regulatory escalations, and consistent customer trust across the service lifecycle.",

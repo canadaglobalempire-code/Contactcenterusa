@@ -134,8 +134,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "US-Based Content Moderation Company",
-    heading: "The trust safety BPO that keeps your community safe without killing its voice.",
-    accent: "without killing its voice",
+    heading: "US-Based Content Moderation Services for Online Platforms",
+    accent: "Content Moderation Services",
     body: [
       "Contact Center USA is a US-based content moderation company and trust and safety BPO, with trained moderators, resilience programs, and AI triage layered into every content stream we touch.",
       "For platforms searching for content moderation outsourcing that scales without regressing on accuracy, we deliver human-in-the-loop moderation across text, image, video, and livestream — at millisecond response times and with audit-ready evidence on every decision.",

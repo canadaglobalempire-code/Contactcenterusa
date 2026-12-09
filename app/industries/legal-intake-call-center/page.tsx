@@ -114,8 +114,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Legal Intake Call Center for US Law Firms",
-    heading: "The firm that answers first signs the case.",
-    accent: "answers first signs the case",
+    heading: "Why Do Law Firms Outsource Client Intake?",
+    accent: "Outsource Client Intake",
     body: [
       "Contact Center USA runs a 100% US-based legal intake call center for personal injury, mass tort, workers' compensation, and consumer law firms — answering live 24/7, screening against your criteria, and getting the retainer signed.",
       "Legal marketing is among the most expensive customer acquisition in the country. Losing a qualified claimant because nobody answered at 11pm on a Saturday is the most expensive mistake a firm can make, and it is entirely preventable.",

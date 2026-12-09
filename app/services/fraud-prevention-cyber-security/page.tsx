@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Fraud Prevention BPO in USA",
-    heading: "The fraud prevention BPO that stops call center fraud before it becomes a regulatory problem.",
-    accent: "stops call center fraud",
+    heading: "Call Center Fraud Prevention and Order Verification Services",
+    accent: "Fraud Prevention",
     body: [
       "Contact Center USA is one of the best fraud prevention BPO companies in the USA — a 100% US-based call center fraud prevention and cyber security outsourcing USA partner for banks, credit unions, healthcare payers, insurance carriers, and ecommerce brands that cannot afford another breach.",
       "Contact centers are the number-one target for social engineering because they are the human front door to customer accounts. Our fraud prevention BPO framework combines voice biometrics, behavioral analytics, real-time transaction scoring, and a US-staffed 24/7 SOC — so suspicious activity is caught in milliseconds, not after the money moves.",

@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Atlanta",
-    heading: "The Atlanta BPO services partner for Fortune 500 enterprises, fintech disruptors, logistics giants, and healthcare leaders.",
-    accent: "Fortune 500 enterprises",
+    heading: "Call Center Services in Atlanta for Enterprise, Fintech, Logistics and Healthcare",
+    accent: "Call Center Services in Atlanta",
     body: [
       "Contact Center USA is a top-ranked call center provider in Atlanta — delivering 100% US-based customer service, technical support, and sales outreach for Buckhead corporations, Midtown technology startups, and Greater Atlanta healthcare and logistics leaders.",
       "When Atlanta companies search for call center services Atlanta that combine southern hospitality with high-speed execution and strict regulatory compliance, they get dedicated Eastern-time-aligned agents with no long-term contracts.",

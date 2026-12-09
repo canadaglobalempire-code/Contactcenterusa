@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Monitoring Services in USA",
-    heading: "The call center QA services partner for brands that refuse to ship a bad interaction.",
-    accent: "refuse to ship a bad interaction",
+    heading: "Call Monitoring and Call Center QA Services",
+    accent: "Call Monitoring and Call Center QA Services",
     body: [
       "Contact Center USA is one of the best call monitoring services providers in the USA — a 100% US-based call quality monitoring BPO with certified QA analysts, custom scorecards, and enterprise-grade recording infrastructure across every channel.",
       "For enterprises searching for the best call center QA services in the USA, we deliver consistent quality uplift, defensible compliance evidence, and agent-development programs that actually move QA scores and CSAT in the same direction.",

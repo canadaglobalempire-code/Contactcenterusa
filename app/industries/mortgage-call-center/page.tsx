@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Mortgage Call Center Services",
-    heading: "The lender who calls back in five minutes wins the loan.",
-    accent: "calls back in five minutes",
+    heading: "Why Does Speed to Lead Matter for Mortgage Lenders?",
+    accent: "Speed to Lead",
     body: [
       "Contact Center USA runs US-based mortgage call center support for lenders, brokers, and servicers — speed-to-lead response, borrower pre-qualification, document chase, and servicing coverage.",
       "Mortgage leads are among the most expensive in the country and among the fastest to go cold. A borrower who submits a rate inquiry has almost always submitted several, and response time decides the outcome long before pricing does.",

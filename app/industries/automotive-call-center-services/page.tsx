@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Automotive Call Center in USA",
-    heading: "The automotive call center built to fill service bays, close showroom floors, and protect recall compliance.",
-    accent: "fill service bays",
+    heading: "Automotive Call Center Services for OEMs, Dealers and Service Centers",
+    accent: "Automotive Call Center Services",
     body: [
       "Contact Center USA is one of the best automotive call center providers in the USA — a 100% US-based auto industry BPO with DMS-integrated agents, certified OEM training, and 24/7 roadside dispatch purpose-built for dealers and manufacturers.",
       "For dealer groups, OEMs, captive finance companies, and aftermarket businesses evaluating automotive customer support outsourcing, we deliver measurable lifts in appointment set rates, CSI scores, and recall completion — without disrupting your existing dealership workflows.",

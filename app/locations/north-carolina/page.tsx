@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "North Carolina BPO",
-    heading: "Two Economies, Two Very Different BPO Requirements",
-    accent: "Two Very Different",
+    heading: "Call Center and BPO Demand in North Carolina: Banking and Life Sciences",
+    accent: "Call Center and BPO Demand in North Carolina",
     body: [
       "North Carolina is really two outsourcing markets. Charlotte is one of the largest banking centers in the United States, which makes its BPO demand compliance-first: account servicing, fraud handling, and dispute resolution where every call is potentially examinable. The Research Triangle — Raleigh, Durham, Chapel Hill — is a technology and life sciences cluster where demand runs toward Tier 2–3 technical support and clinical-adjacent programs.",
       "A provider optimized for one is rarely strong at the other. Charlotte buyers screen for audit readiness; Triangle buyers screen for technical depth. Statewide programs need both.",

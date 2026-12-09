@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Funeral Home Answering Service",
-    heading: "The first call is the one a family remembers for the rest of their life.",
-    accent: "remembers for the rest of their life",
+    heading: "What Should a Funeral Home Answering Service Handle?",
+    accent: "Funeral Home Answering Service",
     body: [
       "Contact Center USA provides 24/7 US-based answering for funeral homes, cremation providers, and death care firms — first call intake, removal coordination, and pre-need inquiries.",
       "Death calls do not observe business hours, and they cannot go to voicemail. A family reporting a death needs a person who answers calmly, knows what to ask, and can tell them precisely what happens next.",

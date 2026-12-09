@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Dialer Administration in USA",
-    heading: "The dialer administration partner that squeezes every minute of productive talk time out of your stack.",
-    accent: "every minute",
+    heading: "Dialer and ACD Administration Services",
+    accent: "Dialer and ACD Administration",
     body: [
       "Contact Center USA is one of the best dialer administration providers in the USA — an ACD administration BPO with certified engineers across Five9, NICE CXone, Genesys, Avaya, Cisco, Amazon Connect, and Twilio Flex, managing predictive dialer management, ACD routing, and IVR tuning as a single service.",
       "For contact centers searching for predictive dialer management and ACD administration BPO services in the USA, we take configuration, pacing, routing, and compliance off your plate — so every agent hour is spent on productive customer conversations, not platform babysitting.",

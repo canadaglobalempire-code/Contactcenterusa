@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Airlines Call Center in USA",
-    heading: "The airline BPO services partner trusted by US carriers to protect passenger experience when minutes count.",
-    accent: "when minutes count",
+    heading: "US-Based Airline Call Center Services for Carriers and Travel Partners",
+    accent: "Airline Call Center Services",
     body: [
       "Contact Center USA is one of the best airlines call center providers in the USA — a 100% US-based airline BPO services operation with deep GDS expertise, IATA-aligned training, and 24/7/365 surge capacity purpose-built for passenger airlines.",
       "For airlines, regional carriers, and travel partners searching for a reliable airline customer service outsourcing partner, we deliver faster rebooking, higher NPS, and resilient coverage through the peaks, storms, and IROPS that define modern aviation.",

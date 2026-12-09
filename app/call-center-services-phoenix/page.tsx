@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Phoenix",
-    heading: "The Phoenix BPO services partner built for Valley-of-the-Sun growth and scale.",
-    accent: "Valley-of-the-Sun",
+    heading: "Call Center Services in Phoenix for Growing Arizona Businesses",
+    accent: "Call Center Services in Phoenix",
     body: [
       "Contact Center USA is one of the best call center providers in Phoenix — a 100% US-based Phoenix BPO services operation delivering Arizona call center outsourcing for Camelback Corridor financial firms, Scottsdale and Tempe tech companies, and Valley healthcare and real estate leaders.",
       "When Phoenix businesses search for call center services Phoenix that can keep pace with one of America's fastest-growing metros, they get Mountain-time-aligned agents, scalable surge capacity, and a BPO partner sized for Phoenix's explosive growth trajectory.",

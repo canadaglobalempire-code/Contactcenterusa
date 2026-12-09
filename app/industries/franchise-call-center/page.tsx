@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Franchise Call Center Services",
-    heading: "Brand standards end at the moment somebody picks up the phone.",
-    accent: "the moment somebody picks up the phone",
+    heading: "What Does a Franchise Call Center Do?",
+    accent: "Franchise Call Center",
     body: [
       "Contact Center USA provides central intake for franchise networks with US-based agents — one national number, territory-aware routing to the right franchisee, one consistent standard, and reporting the franchisor can actually trust.",
       "A franchisor can specify signage, uniforms, and pricing down to the detail, and still have no control at all over whether a customer's call is answered. Across a network that variance is usually the largest uncontrolled factor in performance.",

@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Salt Lake City",
-    heading: "The Silicon Slopes BPO partner for high-growth SaaS, fintech disruptors, outbound sales, and commercial enterprises.",
-    accent: "Silicon Slopes BPO partner",
+    heading: "Call Center Services in Salt Lake City for SaaS, Fintech and Outbound Sales",
+    accent: "Call Center Services in Salt Lake City",
     body: [
       "Contact Center USA is a premier call center provider in Salt Lake City — delivering 100% US-based technical support, inside sales development, customer success, and healthcare scheduling for Silicon Slopes tech leaders, downtown financial firms, and Wasatch Front businesses.",
       "When Utah companies search for call center services Salt Lake City that combine high energy, technical depth, and rigorous execution, they get dedicated Mountain-time-aligned agents and flexible month-to-month contracts.",

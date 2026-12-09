@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Social Customer Care in USA",
-    heading: "The social media customer service BPO brands trust when reputation moves at internet speed.",
-    accent: "internet speed",
+    heading: "Social Media Customer Care Outsourcing",
+    accent: "Social Media Customer Care",
     body: [
       "Contact Center USA is one of the best social customer care providers in the USA — a 100% US-based social CX outsourcing partner delivering real-time response, reputation management, review reply, and crisis containment across every platform your customers use.",
       "For CX and marketing leaders searching for a social media customer service BPO that can actually keep up with viral cycles, we staff domestic social care specialists, integrate with Sprinklr, Sprout, Khoros, and Hootsuite, and work within your approved playbooks under tight SLAs.",

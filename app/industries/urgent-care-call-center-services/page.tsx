@@ -102,8 +102,8 @@ const seoSections: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Urgent Care Call Center Outsourcing",
-    heading: "Free your clinic front desk from ringing phones so they can focus on in-person patient care.",
-    accent: "focus on in-person patient care",
+    heading: "Why Do Urgent Care Clinics Outsource Phone Calls?",
+    accent: "Outsource Phone Calls",
     body: [
       "When front-desk medical staff juggle check-ins, insurance verification, and constantly ringing phones, patient wait times increase, billing errors rise, and patient satisfaction plunges.",
       "Contact Center USA provides dedicated, HIPAA-trained US healthcare agents who handle all appointment scheduling, insurance pre-checks, directions, and after-hours triage—integrating directly with your EHR.",

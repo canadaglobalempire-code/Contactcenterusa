@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Customer Experience Management in USA",
-    heading: "The CXM BPO that turns customer experience from a survey score into a P&L lever.",
-    accent: "a P&L lever",
+    heading: "Customer Experience Management Services for Contact Centers",
+    accent: "Customer Experience Management Services",
     body: [
       "Contact Center USA is one of the best customer experience management providers in the USA — a 100% US-based CX management outsourcing partner with certified CX strategists, survey engineers, and VoC analysts who measure outcomes in retention and revenue, not just NPS.",
       "For leaders searching for a CXM BPO in the USA that can actually move customer lifetime value, we deliver journey mapping, VoC programs, closed-loop workflows, and executive reporting that ties every CX investment to the customer-loyalty line on your income statement.",

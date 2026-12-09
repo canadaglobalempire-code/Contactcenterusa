@@ -66,8 +66,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Government Call Center in USA",
-    heading: "The government call center federal, state, and local agencies trust for secure, accessible citizen services.",
-    accent: "trust for secure",
+    heading: "Government Call Center Services for Citizen Support",
+    accent: "Government Call Center Services",
     body: [
       "Contact Center USA is one of the best government call center providers in the USA — a 100% US-based government bpo services partner delivering citizen hotlines, benefits enrollment, emergency response, and constituent outreach from FISMA- and FedRAMP-aligned domestic facilities.",
       "For federal agencies, state programs, and municipal governments searching for public sector call center outsourcing with US-person staffing, security-clearance-capable agents, and Section 508 accessibility, we deliver mission-critical service levels without the overhead of building internal call center capacity.",

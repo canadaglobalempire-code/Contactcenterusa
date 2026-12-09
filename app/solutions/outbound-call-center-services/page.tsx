@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Outbound Call Center Services in USA",
-    heading: "The outbound BPO USA revenue teams trust when dials have to turn into deals.",
-    accent: "dials have to turn into deals",
+    heading: "Outbound Call Center Services for Sales, Renewals and Follow-Up",
+    accent: "Outbound Call Center Services",
     body: [
       "Contact Center USA is one of the best outbound call center services providers in the USA — a 100% US-based outbound BPO USA partner running TCPA-compliant outbound sales outsourcing, telemarketing, win-back, survey, and appointment-setting campaigns for B2B and B2C brands.",
       "For revenue and marketing leaders searching for outbound sales outsourcing that can actually move pipeline and cost per acquisition in the right direction, we staff domestic outbound agents, scrub against National and state DNC registries daily, and run every campaign through a compliance review before a single dial.",

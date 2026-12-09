@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in San Diego",
-    heading: "The San Diego BPO partner built for biotech precision and defense-grade security.",
-    accent: "biotech precision",
+    heading: "Call Center Services in San Diego for Biotech and Defense Companies",
+    accent: "Call Center Services in San Diego",
     body: [
       "Contact Center USA is one of the best call center providers in San Diego — a 100% US-based San Diego BPO delivering SD customer support outsourcing for Sorrento Valley biotech firms, Naval Base San Diego contractors, East Village tech startups, and the tourism operators along Mission Bay and the Gaslamp Quarter.",
       "When San Diego businesses search for call center services San Diego that combine Pacific-time alignment, scientific precision, and defense-industry security, they get bilingual agents, regulated-industry compliance, and a BPO partner who understands the knowledge-driven economy that defines SD business.",

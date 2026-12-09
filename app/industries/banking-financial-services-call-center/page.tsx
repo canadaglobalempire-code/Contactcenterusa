@@ -109,8 +109,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Banking BPO in USA",
-    heading: "The banking call center outsourcing USA partner that holds the same compliance bar your regulators do.",
-    accent: "regulators do",
+    heading: "Banking Call Center Outsourcing for Banks and Credit Unions",
+    accent: "Banking Call Center Outsourcing",
     body: [
       "Contact Center USA is one of the best banking BPO services providers in the USA — a 100% US-based, PCI DSS Level 1 and SOC 2 Type II certified financial services call center trusted by community banks, regional banks, credit unions, mortgage lenders, and fintech platforms.",
       <>

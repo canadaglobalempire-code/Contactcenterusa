@@ -66,8 +66,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Multilingual Call Center in USA",
-    heading: "The multilingual call center US brands trust to serve Spanish-speaking and global customers with native fluency.",
-    accent: "trust to serve",
+    heading: "Multilingual Call Center Services with Native-Speaking Agents",
+    accent: "Multilingual Call Center Services",
     body: [
       "Contact Center USA is one of the best multilingual call center providers in the USA — a 100% US-based bilingual bpo usa operator delivering native and fluent support across Spanish plus 20+ additional languages, with zero accent bias and zero third-party interpreter delays.",
       "For brands searching for multilingual customer support that actually moves CSAT, we serve the 42M+ Spanish-speaking consumers in the US plus global markets with culturally aware agents who resolve issues on the first call — not hand them off to a translator.",

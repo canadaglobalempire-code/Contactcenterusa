@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Texas BPO",
-    heading: "Four Major Metros, One Bilingual Requirement",
-    accent: "One Bilingual Requirement",
+    heading: "Why Do Texas Call Centers Need Bilingual Agents?",
+    accent: "Bilingual Agents",
     body: [
       "Texas is not one outsourcing market but four — Dallas–Fort Worth, Houston, Austin, and San Antonio each anchor a distinct economy at a scale most states never reach. What ties them together is a bilingual patient and customer base large enough that Spanish-language capability is an operational baseline rather than an add-on.",
       "That scale changes the staffing math. A provider built for one Texas metro's volume frequently cannot absorb a statewide program without a step change in headcount, which is where fixed local capacity becomes a real constraint.",

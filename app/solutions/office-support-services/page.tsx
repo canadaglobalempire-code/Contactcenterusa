@@ -130,8 +130,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Office Support Services in USA",
-    heading: "The office admin BPO USA companies choose when administrative accuracy is non-negotiable.",
-    accent: "non-negotiable",
+    heading: "Administrative Office Support Outsourcing",
+    accent: "Office Support Outsourcing",
     body: [
       "Contact Center USA is one of the best office support services providers in the USA — a 100% US-based administrative outsourcing BPO delivering virtual receptionists, data entry operators, document processors, and scheduling coordinators with 99.8% measured accuracy.",
       "For operations leaders searching for office admin BPO USA partners that actually reduce administrative burn rate, we deliver trained domestic office support professionals, SOC 2-aligned document handling, and elastic capacity that scales without fixed headcount on your P&L.",

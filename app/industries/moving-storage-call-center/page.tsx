@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Moving & Storage Call Center",
-    heading: "The customer requested four quotes. Three companies called back.",
-    accent: "Three companies called back",
+    heading: "Why Do Moving Companies Outsource Quote Calls?",
+    accent: "Outsource Quote Calls",
     body: [
       "Contact Center USA answers for moving companies and self-storage operators with US-based agents — quote intake, survey scheduling, unit inquiries, and peak-season surge coverage.",
       "Moving is a lean-office business by design, which means the phone rings while everyone is on a truck or showing a unit. Customers shop three or four companies at once, and the ones who answer are the ones who quote.",

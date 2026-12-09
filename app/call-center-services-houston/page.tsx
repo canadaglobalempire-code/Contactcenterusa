@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Houston",
-    heading: "The Houston BPO partner for energy, healthcare, and aerospace operations that never stop.",
-    accent: "never stop",
+    heading: "Call Center Services in Houston for Energy, Healthcare and Aerospace",
+    accent: "Call Center Services in Houston",
     body: [
       "Contact Center USA is one of the best call center providers in Houston — a 100% US-based Houston BPO delivering Houston call center outsourcing for Energy Corridor firms, Texas Medical Center hospitals, Johnson Space Center contractors, and Port of Houston logistics operators.",
       "When Houston businesses search for call center services Houston that can handle the complexity of oil and gas, the sensitivity of the world's largest medical complex, and the precision of aerospace, they get Central-time-aligned agents, bilingual English/Spanish capacity, and energy-industry-trained operators.",

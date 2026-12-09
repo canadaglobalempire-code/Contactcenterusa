@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Medical Billing & Revenue Cycle Support",
-    heading: "Most uncollected revenue was never denied. It was never followed up.",
-    accent: "never followed up",
+    heading: "How Does Outsourced Patient Balance Follow-Up Recover Revenue?",
+    accent: "Patient Balance Follow-Up",
     body: [
       "Contact Center USA provides US-based revenue cycle support for providers, health systems, and billing companies — patient balance calls, payer follow-up, denial work, and prior authorization chase.",
       "Aged AR rarely represents claims that could not be paid. It represents claims nobody had time to call about, denials nobody appealed inside the window, and patient balances that went to a statement cycle and then to write-off.",

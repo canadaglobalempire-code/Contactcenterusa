@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Charlotte",
-    heading: "The Charlotte BPO built for the second-largest banking center in America.",
-    accent: "banking center",
+    heading: "Call Center Services in Charlotte for Banks and Financial Firms",
+    accent: "Call Center Services in Charlotte",
     body: [
       "Contact Center USA is one of the best call center providers in Charlotte — a 100% US-based Charlotte BPO delivering NC customer service outsourcing for Bank of America and Truist headquarters, Wells Fargo's major operations, Atrium Health and Novant Health networks, and the South End tech firms that are diversifying the Queen City beyond banking.",
       "When Charlotte businesses search for call center services Charlotte that combine banking-grade compliance with Southern hospitality, they get Eastern-time-aligned agents, Dodd-Frank and SOC 2-compliant operations, and a BPO partner who understands that in Charlotte banking, trust is everything.",

@@ -99,8 +99,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Manufacturing Call Center in USA",
-    heading: "The manufacturing call center that keeps dealers supported, plants covered, and customers informed.",
-    accent: "dealers supported",
+    heading: "Manufacturing Call Center Services for Dealers, Distributors and Customers",
+    accent: "Manufacturing Call Center Services",
     body: [
       "Contact Center USA provides manufacturing call center services for industrial equipment makers, tier suppliers, building products manufacturers, and consumer goods brands — a 100% US-based team handling dealer support, warranty intake, order status, and after-hours plant coverage.",
       "For manufacturers evaluating a call center partner, we combine custom playbooks built around your products and dealer network, ERP and CRM integrations, and 24/7/365 live coverage — without long-term contracts.",

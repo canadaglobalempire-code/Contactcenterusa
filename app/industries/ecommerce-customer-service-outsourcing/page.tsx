@@ -116,8 +116,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "US-Based E-Commerce Call Center",
-    heading: "The ecommerce customer support partner online retailers choose when every minute of response time moves revenue.",
-    accent: "moves revenue",
+    heading: "US-Based Ecommerce Customer Service Outsourcing for Online Retailers",
+    accent: "Ecommerce Customer Service Outsourcing",
     body: [
       <>
         Contact Center USA is a 100% US-based e-commerce call center delivering ecommerce customer support for DTC brands, marketplaces, Shopify Plus stores, subscription boxes, and omnichannel retailers. Scope the full service on our{" "}

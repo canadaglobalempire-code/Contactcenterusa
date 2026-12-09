@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Healthcare BPO in USA",
-    heading: "The trusted healthcare call center USA providers turn to when patient experience and HIPAA compliance are non-negotiable.",
-    accent: "non-negotiable",
+    heading: "HIPAA-Compliant Healthcare Call Center Services in the USA",
+    accent: "HIPAA-Compliant Healthcare Call Center Services",
     body: [
       "Contact Center USA is one of the best healthcare BPO services providers in the USA — a 100% US-based, HIPAA compliant call center serving hospitals, multi-specialty clinics, pharma manufacturers, and DME suppliers with patient-grade communication workflows.",
       "For health systems searching for a reliable healthcare call center USA partner, we combine clinically-informed triage protocols, EHR-integrated scheduling, and an independently audited privacy program that has never produced a material HIPAA finding in over a decade of operation.",

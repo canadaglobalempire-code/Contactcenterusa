@@ -109,8 +109,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Financial Services BPO in USA",
-    heading: "The financial services call center partner firms trust when compliance, security, and client experience all carry the same weight.",
-    accent: "same weight",
+    heading: "Financial Services Call Center for Lenders, Wealth Firms and Fintech",
+    accent: "Financial Services Call Center",
     body: [
       "Contact Center USA is one of the best financial services call center providers in the USA — a 100% US-based, PCI DSS Level 1 certified fintech BPO USA operation trusted by wealth management firms, lending platforms, payments companies, and digital investment brands.",
       <>

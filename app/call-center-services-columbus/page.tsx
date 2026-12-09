@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Columbus",
-    heading: "The Columbus Ohio BPO partner built for the insurance capital of the Midwest.",
-    accent: "insurance capital",
+    heading: "Call Center Services in Columbus, Ohio for Insurance and Retail",
+    accent: "Call Center Services in Columbus, Ohio",
     body: [
       "Contact Center USA is one of the best call center providers in Columbus — a 100% US-based Columbus Ohio BPO delivering Columbus call center outsourcing for Nationwide, Progressive, Huntington Bank, OhioHealth, and the Short North and Grandview tech firms that have made Columbus one of the Midwest's most innovative business centers.",
       "When Columbus businesses search for call center services Columbus that combine insurance-industry depth, Ohio State talent density, and Midwestern reliability, they get Eastern-time-aligned agents, insurance- and healthcare-compliant operations, and a BPO partner who understands the values that drive Central Ohio business.",

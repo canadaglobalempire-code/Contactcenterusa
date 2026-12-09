@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Restaurant Call Center Services",
-    heading: "Nobody is answering the phone at seven o'clock on a Friday.",
-    accent: "at seven o'clock on a Friday",
+    heading: "Why Do Restaurants Outsource Reservation and Order Calls?",
+    accent: "Outsource Reservation and Order Calls",
     body: [
       "Contact Center USA answers for restaurants and multi-unit groups with US-based agents — reservations, catering inquiries, guest recovery, and overflow during the hours your team physically cannot reach the phone.",
       "Restaurant phones ring hardest exactly when the floor is busiest. The reservation that rings out at peak service, and the catering inquiry that arrives mid-rush, are the two calls an operator least wants to miss and is most likely to.",

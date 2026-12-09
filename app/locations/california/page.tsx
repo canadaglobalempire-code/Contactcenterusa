@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "California BPO",
-    heading: "The Highest-Cost Market Makes the Strongest Outsourcing Case",
-    accent: "Strongest Outsourcing Case",
+    heading: "Why Do California Companies Outsource Call Center Work?",
+    accent: "Outsource Call Center Work",
     body: [
       "California has the highest call center labor costs in the country, which is precisely why the outsourcing case is strongest here. A domestic partner drawing from a nationwide talent pool delivers California-quality support at a cost structure the in-state labor market cannot match, while keeping agents US-based and aligned to Pacific hours.",
       "The state's industries also demand a specific kind of agent — SaaS users, biotech customers, and entertainment audiences all ask product-literate questions that a generic script cannot answer. California programs live or die on agent capability, not just cost.",

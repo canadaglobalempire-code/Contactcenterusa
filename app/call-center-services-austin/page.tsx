@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Austin",
-    heading: "The Austin BPO partner built for Silicon Hills SaaS, Domain-corridor tech, and tech-fluent support.",
-    accent: "Silicon Hills SaaS",
+    heading: "Call Center Services in Austin for SaaS and Technology Companies",
+    accent: "Call Center Services in Austin",
     body: [
       "Contact Center USA is one of the best call center providers in Austin — a 100% US-based Austin BPO delivering Austin TX customer support for Domain-corridor SaaS companies, Research Boulevard enterprise tech firms, South Congress startups, and the government and healthcare operations in the Capitol complex.",
       "When Austin businesses search for call center services Austin that move at the pace of Silicon Hills and integrate with modern tech stacks, they get Central-time-aligned agents, tech-fluent operators trained on Zendesk, Intercom, and Salesforce, and a BPO partner sized for Austin's explosive growth.",

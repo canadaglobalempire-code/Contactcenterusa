@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Ticketing Call Center & Event BPO",
-    heading: "Your volume arrives in ninety-minute spikes. Fixed headcount cannot cover that.",
-    accent: "ninety-minute spikes",
+    heading: "How Does a Ticketing Call Center Handle On-Sale Spikes?",
+    accent: "Ticketing Call Center",
     body: [
       "Contact Center USA supports ticketing companies, venues, promoters, and resale marketplaces with US-based agents staffed around on-sales and event days rather than a flat weekly schedule.",
       "Ticketing demand is spikier than almost any other industry. A stadium on-sale, a surprise tour announcement, or a weather postponement can generate a month of normal contact volume in a single afternoon — and every unanswered call during that window is inventory that does not clear and a fan who posts about it.",

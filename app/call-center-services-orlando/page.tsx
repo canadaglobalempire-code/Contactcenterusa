@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Orlando",
-    heading: "The Central Florida BPO partner for global tourism, world-class hospitality, simulation & defense tech, and healthcare.",
-    accent: "global tourism, world-class hospitality",
+    heading: "Call Center Services in Orlando for Tourism, Hospitality and Healthcare",
+    accent: "Call Center Services in Orlando",
     body: [
       "Contact Center USA is a premier call center provider in Orlando — delivering 100% US-based customer service, guest booking support, patient scheduling, and technical help desk for Central Florida attractions, Lake Nona medical networks, and high-tech defense contractors.",
       "When Orlando businesses search for call center services Orlando that can absorb seasonal tourist influxes and deliver exceptional guest experiences 24/7, they get dedicated Eastern-time-aligned agents with bilingual capabilities.",

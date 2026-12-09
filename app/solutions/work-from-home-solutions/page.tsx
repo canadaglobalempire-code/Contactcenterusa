@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Work From Home Call Center in USA",
-    heading: "The WFH BPO USA operators trust when remote security, uptime, and performance all have to hold.",
-    accent: "all have to hold",
+    heading: "Work-From-Home Call Center Solutions with Secure Remote Agents",
+    accent: "Work-From-Home Call Center Solutions",
     body: [
       "Contact Center USA is one of the best work from home call center providers in the USA — a 100% US-based remote agent BPO with fully audited VDI, PCI-DSS, HIPAA, and SOC 2-aligned remote infrastructure supporting hundreds of distributed agents on any given day.",
       "For operations leaders searching for a WFH BPO USA partner that delivers on-site performance from distributed agents, we build secure remote stacks, monitor screen and adherence in real time, and manage the agent experience end-to-end — so the cost savings of WFH don't come at the expense of quality or compliance.",

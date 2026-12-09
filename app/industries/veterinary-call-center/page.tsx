@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Veterinary Call Center Services",
-    heading: "Your team is restraining a patient. The phone is still ringing.",
-    accent: "The phone is still ringing",
+    heading: "Why Do Veterinary Practices Outsource Phone Calls?",
+    accent: "Veterinary Practices",
     body: [
       "Contact Center USA answers for veterinary clinics and animal hospitals with US-based agents — appointment booking, refill intake, preventive recall, and after-hours emergency routing by your written protocol.",
       "Veterinary practices lose calls for a reason no scheduling software fixes: the people who answer the phone are the same people holding a frightened animal. Overflow and after-hours coverage is the only structural answer.",

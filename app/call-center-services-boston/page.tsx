@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Boston",
-    heading: "The New England BPO partner for Boston biotech leaders, world-class healthcare, higher education, and financial institutions.",
-    accent: "biotech leaders, world-class healthcare",
+    heading: "Call Center Services in Boston for Biotech, Healthcare, Education and Finance",
+    accent: "Call Center Services in Boston",
     body: [
       "Contact Center USA is a premier call center provider in Boston — delivering 100% US-based customer service, medical information lines, student support, and technical help desk for Kendall Square biotech innovators, Financial District asset managers, and Greater Boston institutions.",
       "When Boston organizations search for call center services Boston that reflect intellectual rigor, articulate communication, and uncompromising security standards, they get dedicated Eastern-time-aligned agents and agile month-to-month contracts.",

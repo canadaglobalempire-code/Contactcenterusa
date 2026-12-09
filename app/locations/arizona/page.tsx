@@ -28,7 +28,7 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Arizona BPO",
-    heading: "Why Arizona Became a National Call Center Hub",
+    heading: "Why Is Arizona a Call Center Hub?",
     accent: "Call Center Hub",
     body: [
       "Arizona has spent three decades building one of the deepest customer-operations labor markets in the United States. The Phoenix metro — Tempe, Chandler, Mesa, Scottsdale, and Glendale — hosts contact center operations for banking, healthcare, travel, and technology brands, and the surrounding community college system feeds a steady pipeline of agents already familiar with contact center work.",

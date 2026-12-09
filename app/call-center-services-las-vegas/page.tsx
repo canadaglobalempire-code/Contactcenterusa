@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Las Vegas",
-    heading: "The 24/7 Las Vegas BPO partner for world-class hospitality, entertainment, trade shows, and rapid commercial growth.",
-    accent: "world-class hospitality",
+    heading: "24/7 Call Center Services in Las Vegas for Hospitality and Events",
+    accent: "Call Center Services in Las Vegas",
     body: [
       "Contact Center USA is a premier call center provider in Las Vegas — delivering round-the-clock, 100% US-based customer service, reservation management, VIP concierge intake, and technical support for Strip hospitality leaders, Summerlin professional firms, and Henderson commercial enterprises.",
       "In a true 24-hour city where missed calls equal lost revenue, Las Vegas businesses get dedicated Pacific-time-aligned agents, bilingual options, and seamless after-hours dispatch.",

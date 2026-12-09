@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Seattle",
-    heading: "The Seattle BPO services partner built for the city that invented modern customer experience.",
-    accent: "modern customer experience",
+    heading: "Call Center Services in Seattle for Technology and E-Commerce Brands",
+    accent: "Call Center Services in Seattle",
     body: [
       "Contact Center USA is one of the best call center providers in Seattle — a 100% US-based Seattle BPO services operation delivering PNW customer service outsourcing for Amazon and Microsoft ecosystem partners, South Lake Union tech campuses, Boeing aerospace supply chain, and UW Medicine and Swedish healthcare networks across Puget Sound.",
       "When Seattle businesses search for call center services Seattle that match the PNW's obsession with customer experience and operational excellence, they get Pacific-time-aligned agents, cloud and aerospace-industry fluency, and a BPO partner who embodies the Pacific Northwest values of quality and customer-first thinking.",

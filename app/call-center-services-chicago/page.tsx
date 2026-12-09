@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Chicago",
-    heading: "The Chicago BPO partner built for Midwest work ethic and Loop-level professionalism.",
-    accent: "Midwest work ethic",
+    heading: "Call Center Services in Chicago with US-Based Agents",
+    accent: "Call Center Services in Chicago",
     body: [
       "Contact Center USA is one of the best call center providers in Chicago — a 100% US-based Chicago BPO delivering Chicago outsourced customer service for LaSalle Street financial firms, Fulton Market tech companies, West Loop healthcare networks, and Chicagoland manufacturers.",
       "When Chicago businesses search for call center services Chicago that match Midwest standards of reliability and follow-through, they get Central-time-aligned agents, deep financial-services compliance, and a partner that treats every customer call like a handshake.",

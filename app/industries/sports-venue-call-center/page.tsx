@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Sports & Venue Call Center Services",
-    heading: "Renewal season and a playoff run are the same problem: volume you cannot hire for.",
-    accent: "volume you cannot hire for",
+    heading: "How Do Sports Teams Cover Renewal Season and Playoff Ticket Demand?",
+    accent: "Renewal Season and Playoff Ticket Demand",
     body: [
       "Contact Center USA supports sports franchises, stadiums, and arenas with US-based agents staffed around the season calendar — renewals, playoff on-sales, game-day coverage, and premium account servicing.",
       "A ticketing office sized for a Tuesday in February is nowhere near the team needed for renewal deadline week or the forty-eight hours after a postseason berth is clinched. Hiring for those peaks means paying for idle capacity the rest of the year.",

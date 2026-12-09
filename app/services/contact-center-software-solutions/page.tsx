@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Contact Center Software Provider in USA",
-    heading: "The contact center software solutions partner enterprises trust to modernize CX without the chaos.",
-    accent: "without the chaos",
+    heading: "Contact Center Software Setup and CCaaS Migration Services",
+    accent: "Contact Center Software",
     body: [
       "Contact Center USA is one of the best contact center software solutions providers in the USA — a full-service call center software provider USA and contact center software BPO that designs, deploys, integrates, and operates modern CCaaS platforms for mid-market and enterprise CX teams.",
       "For IT, CX, and operations leaders evaluating the best call center software provider in USA, we deliver cloud contact center software, omnichannel routing, AI automation, workforce management, QA, and real-time analytics as one managed platform — not a pile of vendors.",

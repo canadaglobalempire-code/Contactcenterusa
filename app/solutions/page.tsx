@@ -20,8 +20,8 @@ const seoSections: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Solutions vs services",
-    heading: "A service is a capability. A solution is a staffed outcome.",
-    accent: "a staffed outcome",
+    heading: "Call Center Solutions vs. Services: What Is the Difference?",
+    accent: "What Is the Difference?",
     body: [
       "The distinction matters when you are reading proposals. A service is a thing agents can do — answer inbound calls, run outbound campaigns, moderate content. A solution is that capability wrapped in the staffing model, coverage hours, escalation rules, QA scorecard and reporting that make it survive contact with real volume.",
       "Buying a service and assuming the rest is included is the most common way an outsourcing program disappoints. Everything on this page is scoped as a solution: what gets done, who does it, when they are available, and how it is measured.",

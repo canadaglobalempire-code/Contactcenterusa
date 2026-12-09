@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best AI Call Center Automation in USA",
-    heading: "The AI contact center BPO enterprise CX leaders trust to automate without breaking the experience.",
-    accent: "without breaking the experience",
+    heading: "AI Call Center Automation with Human Agents for Complex Calls",
+    accent: "AI Call Center Automation",
     body: [
       "Contact Center USA is one of the best AI call center automation companies in the USA — a 100% US-based AI contact center BPO deploying call center AI agents USA-wide across voice, chat, email, and SMS, fully integrated with your CRM, WFM, and QA systems.",
       "For CX, IT, and operations leaders searching for the best AI call center automation in USA, we design, deploy, and operate AI contact center solutions that deflect routine volume, assist live agents in real time, and keep escalation paths clean and human when it matters.",

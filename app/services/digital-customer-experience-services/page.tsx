@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Digital CX BPO in USA",
-    heading: "The digital CX services partner that actually transforms customer experience instead of just digitizing tickets.",
-    accent: "actually transforms",
+    heading: "Digital Customer Experience Services Across Chat, Email, SMS and Social",
+    accent: "Digital Customer Experience Services",
     body: [
       "Contact Center USA is one of the best digital CX services companies in the USA — a 100% US-based digital customer experience BPO delivering CX transformation outsourcing for ecommerce, SaaS, healthcare, and financial services brands that compete on digital experience.",
       "When leadership teams evaluate digital customer experience BPO partners, they are looking for more than chat agents and ticket deflection — they are looking for a CX transformation outsourcing partner who can audit journeys, redesign channels, and run unified digital operations. That is the charter our digital CX services team delivers against.",

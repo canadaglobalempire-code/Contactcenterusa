@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Dental Call Center Services",
-    heading: "The new patient call goes to voicemail while you check someone out.",
-    accent: "goes to voicemail",
+    heading: "Why Do Dental Practices Outsource Patient Calls?",
+    accent: "Outsource Patient Calls",
     body: [
       "Contact Center USA answers for dental practices and DSOs with US-based agents — new patient calls, hygiene recall, insurance verification, schedule fill, and after-hours emergency triage.",
       "A dental front desk is asked to check patients out, answer the phone, verify benefits, and manage the schedule simultaneously. When those collide, the call is what gives — and the call that gives is often the highest-value one the practice will get that week.",

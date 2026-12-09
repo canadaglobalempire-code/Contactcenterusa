@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Gaming & Esports Player Support",
-    heading: "Launch week generates a quarter of tickets in seventy-two hours.",
-    accent: "a quarter of tickets in seventy-two hours",
+    heading: "How Do Game Studios Staff Player Support for Launch Week?",
+    accent: "Player Support",
     body: [
       "Contact Center USA staffs player support for game studios, publishers, and esports platforms — launch and live-ops surge, account recovery, purchase disputes, trust and safety, and community coverage.",
       "Gaming support does not resemble ordinary customer service. Volume arrives in launch and patch spikes, the audience is expert and vocal, and a mishandled account recovery costs a player years of progress and costs you a public thread about it.",

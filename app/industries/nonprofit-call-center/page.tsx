@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Nonprofit & Fundraising Call Center",
-    heading: "Most monthly donors who stop giving never decided to.",
-    accent: "never decided to",
+    heading: "How Does a Nonprofit Call Center Retain Monthly Donors?",
+    accent: "Retain Monthly Donors",
     body: [
       "Contact Center USA supports nonprofits, foundations, and membership organizations with US-based agents — donor care, recurring gift recovery, stewardship calling, campaign surge, and helpline coverage.",
       "Development teams are small and permanently oversubscribed. The work that gets cut first is the work that quietly compounds: thanking new donors, recovering a failed monthly gift, calling supporters whose renewal has lapsed.",

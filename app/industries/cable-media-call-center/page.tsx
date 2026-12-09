@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Cable Media BPO in USA",
-    heading: "The cable media BPO that saves subscribers, kills truck rolls, and lifts ARPU — all in one workforce.",
-    accent: "saves subscribers",
+    heading: "Cable and Media Call Center Services for Subscriber Support and Retention",
+    accent: "Cable and Media Call Center Services",
     body: [
       "Contact Center USA is one of the best cable media BPO providers in the USA — a 100% US-based media call center services operation with cable, broadband, and OTT experience, tier-2 tech fluency, and save-team economics that move real churn numbers.",
       "For cable MSOs, regional broadband operators, streaming platforms, and media publishers evaluating cable TV customer support partners, we deliver first-call resolution, measurable churn reduction, and upgrade revenue that more than pays for the program.",

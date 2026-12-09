@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Miami",
-    heading: "The South Florida BPO partner for bilingual customer care, hospitality, international commerce, and real estate.",
-    accent: "bilingual customer care",
+    heading: "Bilingual Call Center Services in Miami and South Florida",
+    accent: "Bilingual Call Center Services in Miami",
     body: [
       "Contact Center USA is a premier call center provider in Miami — a 100% US-based operation delivering seamless English and Spanish bilingual support for Brickell financial institutions, Downtown real estate developers, Wynwood tech innovators, and South Florida tourism and hospitality leaders.",
       "When Miami businesses search for call center services Miami that understand the cultural nuances and bilingual reality of the South Florida market, they get Eastern-time-aligned agents, native Spanish fluency, and flexible month-to-month contracts.",

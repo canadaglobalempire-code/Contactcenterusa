@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Ohio BPO",
-    heading: "Ohio Runs on Insurance and Back Office",
-    accent: "Insurance and Back Office",
+    heading: "Call Center and BPO Demand in Ohio: Insurance and Back Office",
+    accent: "Call Center and BPO Demand in Ohio",
     body: [
       "Ohio hosts one of the larger concentrations of insurance carriers and mutual insurers in the United States, spread across Columbus, Cincinnati, and Cleveland. That gives the state's BPO market a distinctly back-office character: claims first notice of loss, policyholder servicing, endorsement processing, and document handling rather than pure inbound customer care.",
       "Cleveland's healthcare systems add a second major stream, and the state's manufacturing and logistics base — sitting within a day's drive of a large share of the US population — adds a third. Ohio programs tend to be process-heavy and accuracy-sensitive.",

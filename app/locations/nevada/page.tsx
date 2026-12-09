@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Nevada BPO",
-    heading: "A 24/7 Economy Needs a 24/7 Support Model",
-    accent: "24/7 Support Model",
+    heading: "Why Do Nevada Businesses Need 24/7 Call Center Coverage?",
+    accent: "24/7 Call Center Coverage",
     body: [
       "Nevada is one of the few states where round-the-clock customer contact is the baseline rather than a premium add-on. Las Vegas hospitality, gaming, and entertainment operate continuously, and guest-facing volume does not respect business hours — a 3am reservation change or resort service request is ordinary traffic, not an exception.",
       "That reality makes standard weekday staffing models a poor fit. Nevada businesses evaluating BPO companies should be testing overnight coverage economics first, because that is where most providers quietly price the work out of reach.",

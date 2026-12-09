@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Colorado BPO",
-    heading: "Mountain Time Is a Strategic Advantage",
-    accent: "Strategic Advantage",
+    heading: "Why Choose a Colorado Call Center for National Coverage?",
+    accent: "Colorado Call Center",
     body: [
       "Colorado's position in Mountain Time is genuinely useful for national support operations. A single Denver-aligned shift reaches East Coast customers through their afternoon and West Coast customers from mid-morning, which is why companies running nationwide programs frequently anchor coverage here rather than on either coast.",
       "The state's economy reinforces that: a substantial Denver–Boulder technology cluster, aerospace and defense concentration around Colorado Springs, and an outdoor recreation industry whose brands need product-literate support rather than script readers.",

@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best CX Analytics Services in USA",
-    heading: "The CX analytics services partner enterprise CX leaders trust to turn contacts into insight.",
-    accent: "contacts into insight",
+    heading: "Customer Experience Analytics for Contact Centers",
+    accent: "Customer Experience Analytics",
     body: [
       "Contact Center USA is one of the best CX analytics services providers in the USA — a 100% US-based contact center analytics BPO delivering customer experience analytics outsourcing across voice, chat, email, surveys, and CRM.",
       "For CX, operations, and analytics leaders searching for the best customer experience analytics outsourcing in USA, we stand up speech, text, and journey analytics programs that measure what matters, surface why it's happening, and drive the changes that actually lift NPS and CSAT.",

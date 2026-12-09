@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Florida BPO",
-    heading: "Hurricane Season Is a Continuity Requirement, Not a Footnote",
-    accent: "Continuity Requirement",
+    heading: "How Do Florida Call Centers Plan for Hurricane Season?",
+    accent: "Hurricane Season",
     body: [
       "Florida is one of the few states where business continuity is a primary vendor selection criterion rather than a contract appendix. A hurricane does not reduce contact volume — it produces claim surges, medication refill waves, and rescheduling spikes at exactly the moment a single-site in-state provider may be closed.",
       "Layered on top are a large Medicare-eligible population, sharp seasonal swings from part-year residents, and substantial Spanish- and Creole-speaking communities. Each reshapes what a competent Florida BPO program looks like.",

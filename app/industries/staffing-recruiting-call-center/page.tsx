@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Staffing & Recruiting Call Center",
-    heading: "Your recruiters are dialing an applicant list instead of filling orders.",
-    accent: "instead of filling orders",
+    heading: "Why Do Staffing Agencies Outsource Candidate Screening Calls?",
+    accent: "Outsource Candidate Screening Calls",
     body: [
       "Contact Center USA supports staffing agencies and recruiters with US-based agents — applicant screening, urgent shift filling, after-hours branch coverage, and redeployment calling.",
       "Staffing is a speed business on both sides. The client whose order is filled first keeps using you, and the candidate who is called first takes the assignment. Both races are lost to the same thing: recruiters buried in volume calling that does not need a recruiter.",

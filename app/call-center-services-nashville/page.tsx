@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Nashville",
-    heading: "The Nashville BPO partner for the nation's healthcare capital, music & entertainment powerhouses, and booming commercial brands.",
-    accent: "healthcare capital",
+    heading: "Call Center Services in Nashville for Healthcare and Entertainment",
+    accent: "Call Center Services in Nashville",
     body: [
       "Contact Center USA is a premier call center provider in Nashville — delivering 100% US-based customer service, revenue cycle patient support, doctor answering services, and event booking for Middle Tennessee enterprises, Music Row studios, and fast-growing regional businesses.",
       "When Nashville companies search for call center services Nashville with genuine southern warmth, medical expertise, and 24/7 reliability, they get dedicated Central-time-aligned agents and flexible month-to-month contracts.",

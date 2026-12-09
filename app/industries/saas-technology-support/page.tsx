@@ -119,8 +119,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Technology BPO in USA",
-    heading: "The SaaS technical support partner engineering teams choose when every unresolved ticket drags down NPS and product velocity.",
-    accent: "product velocity",
+    heading: "SaaS Customer Support Outsourcing for Software Companies",
+    accent: "SaaS Customer Support Outsourcing",
     body: [
       "Contact Center USA is one of the best SaaS technical support providers in the USA — a 100% US-based technology BPO USA operation delivering SaaS customer support outsourcing for venture-backed startups, PE-backed scale-ups, and enterprise SaaS platforms.",
       "For SaaS operators evaluating technical support outsourcing, the priorities are clear: first-contact resolution, ticketing fluency, developer-grade API knowledge, and a team that keeps engineers out of the support queue so they can ship product.",

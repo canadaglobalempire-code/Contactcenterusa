@@ -116,8 +116,8 @@ const seoSections: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Plumbing Call Center Outsourcing",
-    heading: "When a pipe bursts at midnight, homeowners call the first plumber who picks up the phone.",
-    accent: "who picks up the phone",
+    heading: "Why Do Plumbers Need a 24/7 Answering Service?",
+    accent: "24/7 Answering Service",
     body: [
       "In the plumbing industry, after-hours and emergency calls carry the highest margins. If an emergency call goes to voicemail, the customer hangs up within three seconds and calls the next plumbing company on Google.",
       "Contact Center USA gives plumbing businesses a professional 24/7 US dispatch team that answers every call immediately, calms panicked homeowners, and books profitable jobs right onto your schedule.",

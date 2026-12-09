@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Telecom BPO in USA",
-    heading: "The telecom call center partner carriers rely on when subscriber churn, truck-roll costs, and technical NPS all have to move in the right direction.",
-    accent: "the right direction",
+    heading: "Telecom Call Center Outsourcing for Carriers and Internet Providers",
+    accent: "Telecom Call Center Outsourcing",
     body: [
       "Contact Center USA is one of the best telecom call center providers in the USA — a 100% US-based telecommunications BPO USA operation trusted by wireless carriers, wireline providers, broadband and fiber operators, MVNOs, cable operators, and MSOs.",
       "For telecom leaders evaluating telecom customer service outsourcing, the metrics that matter are first-call resolution, technician dispatch avoidance, and subscriber save rate on porting-out interactions. We deliver meaningful movement on all three.",

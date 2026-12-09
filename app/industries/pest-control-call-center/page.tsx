@@ -107,8 +107,8 @@ const seoSections: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Pest Control Call Center Outsourcing",
-    heading: "Homeowners with pest problems do not wait for callbacks. Live speed to lead wins the customer.",
-    accent: "wins the customer",
+    heading: "Why Do Pest Control Companies Need Live Call Answering?",
+    accent: "Live Call Answering",
     body: [
       "Whether it is termites in the walls, rodents in the attic, or wasps by the front door, pest problems cause immediate emotional urgency. When callers reach voicemail, they immediately call the next exterminator on Google.",
       "Contact Center USA provides dedicated US agents who answer immediately, empathize with the customer, quote your initial inspection rate, and book the job directly onto your route.",

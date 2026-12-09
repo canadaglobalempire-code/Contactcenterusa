@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best B2C Sales Outsourcing BPO in USA",
-    heading: "The outbound sales BPO US consumer brands trust to convert on every call.",
-    accent: "convert on every call",
+    heading: "B2C Sales Outsourcing for Consumer Brands",
+    accent: "B2C Sales Outsourcing",
     body: [
       "Contact Center USA is one of the best B2C sales outsourcing providers in the USA — a 100% US-based outbound sales BPO and consumer sales outsourcing operation purpose-built for DRTV, e-commerce, subscription, and high-volume consumer campaigns.",
       "For marketing and revenue teams searching for the best outbound sales BPO in USA, we staff, script, QA, and scale consumer sales programs that lift conversion, raise AOV, and absorb the hardest campaign spikes without dropping a call.",

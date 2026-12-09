@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Property Management Call Center",
-    heading: "Nobody should be deciding at 2am whether a leak is an emergency.",
-    accent: "whether a leak is an emergency",
+    heading: "What Does a Property Management Call Center Handle After Hours?",
+    accent: "Property Management Call Center",
     body: [
       "Contact Center USA runs US-based tenant and resident lines for property managers, apartment communities, and HOAs — triaging after-hours maintenance, creating work orders in your software, and answering the leasing calls that turn into signed leases.",
       "Property management runs on interruptions. A single manager fields maintenance calls, leasing inquiries, rent questions, and vendor coordination simultaneously, and the calls that get answered are simply the ones that rang at a convenient moment.",

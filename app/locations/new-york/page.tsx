@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "New York BPO",
-    heading: "Wall Street Sets the Compliance Bar for the Whole State",
-    accent: "Compliance Bar",
+    heading: "What Compliance Rules Shape Call Centers in New York?",
+    accent: "Compliance Rules",
     body: [
       "New York's outsourcing market is anchored by the densest financial services concentration in the world. That makes it a compliance-first environment where programs operate under the assumption of examination — by the SEC, FINRA, the NY Department of Financial Services, or all three — and where a general call center simply cannot meet the documentation bar.",
       "Beyond Manhattan finance, the state spans a large media and publishing industry, major healthcare systems, and upstate manufacturing and education economies. But the compliance rigor set by financial services raises the baseline across every New York program.",

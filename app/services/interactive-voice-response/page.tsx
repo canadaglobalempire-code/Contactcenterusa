@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best IVR BPO in USA",
-    heading: "The IVR services partner that actually contains calls, cuts cost, and lifts CSAT — all at the same time.",
-    accent: "contains calls",
+    heading: "IVR Design and Management Services",
+    accent: "IVR Design and Management",
     body: [
       "Contact Center USA is one of the best IVR services providers in the USA — a 100% US-based IVR BPO delivering custom interactive voice response outsourcing for banks, healthcare systems, utilities, telecom carriers, and Fortune 1000 enterprises across every US time zone.",
       "If you are evaluating IVR outsourcing companies or looking for the best IVR BPO USA option for a new deployment or a rebuild of a legacy phone tree, our engineering team designs containment-first IVR flows, tunes speech recognition grammars, and instruments analytics that prove ROI inside 90 days.",

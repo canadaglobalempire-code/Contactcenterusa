@@ -132,8 +132,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Customer Care Outsourcing in the USA",
-    heading: "The customer care outsourcing partner US brands trust to protect revenue and loyalty.",
-    accent: "protect revenue and loyalty",
+    heading: "Customer Care Outsourcing for US Brands",
+    accent: "Customer Care Outsourcing",
     body: [
       "Contact Center USA is a 100% US-based customer care outsourcing provider. Our outsourced customer care services are built to lower churn, lift NPS, and protect lifetime value across every channel.",
       "For CX, support, and success leaders, we run customer care teams for omnichannel support, retention, loyalty, VIP, and complaint resolution, so your customer care feels like your own team rather than an outsourced one.",

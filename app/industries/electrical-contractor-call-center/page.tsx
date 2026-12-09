@@ -106,8 +106,8 @@ const seoSections: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Electrical Call Center Outsourcing",
-    heading: "Emergency electrical calls demand immediate, articulate, and calm response.",
-    accent: "immediate, articulate, and calm response",
+    heading: "24/7 Answering and Dispatch for Electrical Contractors",
+    accent: "Answering and Dispatch",
     body: [
       "When a business loses power or a homeowner experiences sparking panels at 10 PM, they need a professional who can assess the urgency and dispatch a technician immediately.",
       "Contact Center USA gives electrical contractors a dedicated 24/7 US dispatch team that answers every call live, calms concerned customers, and locks profitable service calls onto your board.",

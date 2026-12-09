@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Live Chat Outsourcing in USA",
-    heading: "The live chat outsourcing partner that actually converts visitors into pipeline and customers.",
-    accent: "converts visitors",
+    heading: "US-Based Live Chat Outsourcing for Sales and Support",
+    accent: "Live Chat Outsourcing",
     body: [
       "Contact Center USA is one of the best live chat outsourcing providers in the USA — a 100% US-based live chat support BPO delivering 24/7 live chat services for SaaS, ecommerce, healthcare, and financial services brands that refuse to lose leads after business hours.",
       "Unlike generic chat answering services, our live chat agents are recruited, trained, and managed in the USA — fluent in your brand voice, your product catalog, and your sales playbook. Every conversation is an opportunity to deflect a ticket, close a sale, or capture a qualified lead.",

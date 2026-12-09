@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Omnichannel CX BPO in USA",
-    heading: "The omnichannel contact center partner that actually unifies channels instead of just listing them.",
-    accent: "actually unifies",
+    heading: "Omnichannel Contact Center Solutions for Phone, Chat, Email and Social",
+    accent: "Omnichannel Contact Center Solutions",
     body: [
       "Contact Center USA is one of the best omnichannel contact center providers in the USA — a 100% US-based omnichannel CX BPO delivering omnichannel customer support in the USA for enterprise brands that are tired of siloed channel performance and repeat-contact customer frustration.",
       "When you compare omnichannel contact center vendors, the difference that matters is whether context actually follows the customer from chat to phone to email. Our platform unifies 7+ channels into a single agent desktop with full conversation history, customer profile, and open-case context — so customers never repeat themselves and agents never work blind.",

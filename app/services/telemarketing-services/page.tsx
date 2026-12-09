@@ -130,8 +130,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Telemarketing BPO in USA",
-    heading: "The telemarketing services partner that drives pipeline without putting your brand on a TCPA complaint list.",
-    accent: "drives pipeline",
+    heading: "TCPA-Compliant Telemarketing Services for B2B and B2C",
+    accent: "TCPA-Compliant Telemarketing Services",
     body: [
       "Contact Center USA is one of the best telemarketing services providers in the USA — a 100% US-based telemarketing BPO USA operation that runs compliant, high-conversion outbound telemarketing outsourcing campaigns for B2B, B2C, healthcare, financial services, and nonprofit clients.",
       "If you are evaluating telemarketing companies in the USA for lead generation, appointment setting, market research, or product launch support, our combination of predictive dialer technology, US-based agent pods, and built-in TCPA / TSR compliance delivers campaigns that actually produce qualified conversations.",

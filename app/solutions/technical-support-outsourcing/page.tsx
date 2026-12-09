@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Technical Support Outsourcing in USA",
-    heading: "The tech support BPO USA product and IT leaders trust when tickets have to close, not just get answered.",
-    accent: "close, not just get answered",
+    heading: "Technical Support Outsourcing for Tier 1, 2 and 3",
+    accent: "Technical Support Outsourcing",
     body: [
       "Contact Center USA is one of the best technical support outsourcing providers in the USA — a 100% US-based tech support BPO USA partner delivering Tier 1, Tier 2, and Tier 3 support across software, SaaS, hardware, and internal IT help desk programs.",
       "For product, IT, and CX leaders searching for tier 2 3 support outsourcing that can actually deflect escalations and close complex tickets, we staff domestic engineers and technicians, integrate with Zendesk, Jira Service Management, ServiceNow, and Salesforce, and deliver 82% first-call resolution at 50% lower blended cost per ticket.",

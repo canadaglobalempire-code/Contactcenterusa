@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Utah BPO",
-    heading: "The Wasatch Front Is Built for Outbound",
-    accent: "Built for Outbound",
+    heading: "Why Is Utah Strong for Outbound Call Center Work?",
+    accent: "Outbound Call Center Work",
     body: [
       "The corridor running from Ogden through Salt Lake City to Provo has one of the most distinctive labor markets in US customer operations. A large multilingual talent pool created by widespread international service experience, combined with the Silicon Slopes technology cluster, has made the Wasatch Front a national center for outbound sales, inside sales, and SaaS customer success.",
       "That specialization is why Utah shows up on shortlists for programs other states struggle to staff: multilingual outbound, technical inside sales, and SaaS support that requires agents who can actually hold a product conversation rather than read a script.",

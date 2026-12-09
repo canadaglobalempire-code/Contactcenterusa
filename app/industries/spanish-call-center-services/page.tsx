@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Bilingual & Multilingual Call Center Services",
-    heading: "Forty-three million Americans speak Spanish at home. Most support lines still don't.",
-    accent: "Most support lines still don't",
+    heading: "Why Do US Companies Need Bilingual Call Center Services?",
+    accent: "Bilingual Call Center Services",
     body: [
       "Contact Center USA staffs native Spanish-speaking, US-based agents for inbound support, outbound campaigns, chat, and back office work — handling the entire interaction in Spanish rather than routing to an interpreter.",
       "Bilingual capability is treated as a checkbox by most providers: an IVR option that leads to a longer hold and an interpreter on a per-minute meter. Customers notice, and the abandon rate on that queue tells the story.",

@@ -132,8 +132,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best IT Services Outsourcing in USA",
-    heading: "The IT services outsourcing partner US businesses trust to run their help desk, cloud, and cybersecurity 24/7.",
-    accent: "trust to run",
+    heading: "IT Help Desk Outsourcing and Managed IT Support",
+    accent: "IT Help Desk Outsourcing",
     body: [
       "Contact Center USA is one of the best it services outsourcing providers in the USA — a 100% US-based IT help desk BPO and managed IT services USA operator delivering Level 1–3 support, cloud administration, and enterprise-grade cybersecurity from secure domestic facilities.",
       "For businesses searching for managed it services usa partners that combine certified engineers, 24/7 NOC coverage, and predictable fixed-fee pricing, we replace fragmented vendors, aging internal help desks, and unpredictable ticket volumes with a single outsourced it support function built around your SLAs.",

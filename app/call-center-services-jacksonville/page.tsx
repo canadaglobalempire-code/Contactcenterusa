@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Jacksonville",
-    heading: "The Jacksonville BPO partner built for the Insurance City and Southeast's financial corridor.",
-    accent: "Insurance City",
+    heading: "Call Center Services in Jacksonville for Insurance and Financial Services",
+    accent: "Call Center Services in Jacksonville",
     body: [
       "Contact Center USA is one of the best call center providers in Jacksonville — a 100% US-based Jacksonville BPO delivering Florida customer service outsourcing for FIS, Fidelity National Financial, Mayo Clinic Florida, Baptist Health, Naval Station Mayport contractors, and the logistics operators that move goods through Jacksonville's natural deep-water harbor.",
       "When Jacksonville businesses search for call center services Jacksonville that combine insurance-industry depth, Southern hospitality, and hurricane-season resilience, they get Eastern-time-aligned agents, insurance-compliant operations, and a BPO partner who understands the anchor industries of the First Coast.",

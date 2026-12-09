@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Fitness & Gym Call Center",
-    heading: "The person calling to join reaches voicemail. Your staff are on the floor.",
-    accent: "reaches voicemail",
+    heading: "Why Do Gyms Outsource Membership Calls?",
+    accent: "Outsource Membership Calls",
     body: [
       "Contact Center USA answers for gyms, boutique studios, and fitness franchises with US-based agents — membership inquiries, tour booking, lead follow-up, cancellation saves, and failed payment recovery.",
       "Fitness businesses are staffed for the members in the building, not for the prospects calling about joining. The result is that the single highest-value call a club receives is routinely the one nobody can pick up.",

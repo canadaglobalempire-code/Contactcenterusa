@@ -66,8 +66,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Inbound Call Center Services in USA",
-    heading: "The inbound call center services partner US brands trust to answer every customer call, every hour of the day.",
-    accent: "trust to answer",
+    heading: "24/7 Inbound Call Center Services with US-Based Agents",
+    accent: "Inbound Call Center Services",
     body: [
       "Contact Center USA is one of the best inbound call center services providers in the USA — a 100% US-based inbound bpo usa operator delivering live call answering, order taking, help desk, appointment scheduling, and customer care from secure domestic facilities.",
       "For businesses searching for 24/7 inbound support outsourcing that protects revenue and brand, we replace missed calls, long hold times, and offshore-accent complaints with trained on-shore agents answering within 15 seconds — 99.9% of the time, every single day of the year.",

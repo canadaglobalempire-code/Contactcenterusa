@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Pennsylvania BPO",
-    heading: "Two Anchors: Philadelphia Health and Pittsburgh Tech",
-    accent: "Health and Tech",
+    heading: "Call Center and BPO Demand in Pennsylvania: Healthcare and Technology",
+    accent: "Call Center and BPO Demand in Pennsylvania",
     body: [
       "Pennsylvania's outsourcing market runs on two very different engines. Philadelphia is one of the largest healthcare and higher-education centers on the East Coast, generating steady demand for patient access and student services. Pittsburgh has reinvented itself as a robotics, healthcare, and technology hub, shifting its support needs toward the technical.",
       "Between and around them sits a large insurance and financial services sector and a manufacturing base spread across the state. Pennsylvania programs tend to be compliance-aware and process-heavy rather than pure consumer care.",

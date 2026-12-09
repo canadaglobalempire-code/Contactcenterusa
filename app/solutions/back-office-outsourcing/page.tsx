@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Back Office Outsourcing in USA",
-    heading: "The back office BPO USA enterprises trust when accuracy and compliance are non-negotiable.",
-    accent: "non-negotiable",
+    heading: "US-Based Back Office Outsourcing for Data Entry and Processing",
+    accent: "Back Office Outsourcing",
     body: [
       "Contact Center USA is one of the best back office outsourcing providers in the USA — a 100% US-based back office BPO USA partner delivering data entry, document processing, records management, and order-fulfillment operations with 99.5%+ measured accuracy.",
       "For teams searching for back office support services in the USA that actually move cost-per-transaction and turnaround time in the right direction, we deliver trained operators, HIPAA and SOC 2 controls, and elastic capacity that scales with your seasonality — without fixed headcount on your balance sheet.",

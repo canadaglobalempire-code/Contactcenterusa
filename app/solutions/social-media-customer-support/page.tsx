@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Social Media Customer Support in USA",
-    heading: "The social support BPO USA brands trust when reputation travels faster than an email.",
-    accent: "faster than an email",
+    heading: "Social Media Customer Support for Brand Pages and DMs",
+    accent: "Social Media Customer Support",
     body: [
       "Contact Center USA is one of the best social media customer support providers in the USA — a 100% US-based social media CS outsourcing partner delivering 24/7 monitoring, under-five-minute first response, and tiered crisis escalation across Facebook, X, Instagram, TikTok, LinkedIn, and Reddit.",
       "For CX and marketing leaders searching for a social support BPO USA partner that can actually match internet speed, we staff domestic social specialists, integrate with Sprinklr, Sprout, Khoros, and Hootsuite, and work within your approved brand voice and escalation playbooks.",

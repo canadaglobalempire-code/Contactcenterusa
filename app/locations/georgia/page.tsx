@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Georgia BPO",
-    heading: "Atlanta Is the Payments Capital — and It Shapes Georgia BPO",
-    accent: "Payments Capital",
+    heading: "Call Center and BPO Demand in Georgia: Payments, Logistics and Healthcare",
+    accent: "Call Center and BPO Demand in Georgia",
     body: [
       "A large share of US card transactions is processed by companies headquartered in metro Atlanta, a concentration that gave the region the nickname \"Transaction Alley.\" That fintech and payments density defines what BPO looks like in Georgia: high-compliance, high-accuracy programs where a mishandled call is a regulatory issue, not just a CSAT dip.",
       "Georgia buyers evaluating BPO companies therefore weight compliance depth and quality assurance more heavily than raw seat cost. A provider that cannot evidence PCI-DSS discipline and call monitoring rigor will not survive procurement at an Atlanta payments or banking firm.",

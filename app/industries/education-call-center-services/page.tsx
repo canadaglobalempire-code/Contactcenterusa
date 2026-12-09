@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Education Call Center in USA",
-    heading: "The education call center that turns inquiries into enrollments and protects every student interaction under FERPA.",
-    accent: "under FERPA",
+    heading: "Education Call Center Services for Enrollment and Student Support",
+    accent: "Education Call Center Services",
     body: [
       "Contact Center USA is one of the best education call center providers in the USA — a 100% US-based university BPO services operation with FERPA-certified agents, SIS integrations, and enrollment playbooks built for the US higher-ed funnel.",
       "For universities, community colleges, EdTech platforms, and K-12 district offices evaluating student support outsourcing, we deliver faster response times, higher yield, and accessible, empathetic service across every stage of the student lifecycle.",

@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Illinois BPO",
-    heading: "Chicago Is the Logistics Crossroads of America",
-    accent: "Logistics Crossroads",
+    heading: "Call Center and BPO Demand in Illinois: Logistics, Insurance and Finance",
+    accent: "Call Center and BPO Demand in Illinois",
     body: [
       "Chicago sits at the center of the US freight network — the largest rail hub in the country and a major air-cargo and trucking crossroads. That makes Illinois outsourcing distinctly logistics-shaped: shipment exception handling, tracking, and B2B supply chain support that runs on overnight and irregular cycles rather than tidy business hours.",
       "Around that core sit a deep insurance and financial services sector, a large manufacturing base, and healthcare systems serving both the metro and downstate. Illinois programs tend to combine steady transactional volume with unpredictable exception spikes.",

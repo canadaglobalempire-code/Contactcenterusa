@@ -108,8 +108,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Retail Call Center Services in USA",
-    heading: "The retail BPO USA brands trust from Black Friday through post-holiday returns.",
-    accent: "Black Friday through post-holiday returns",
+    heading: "Retail Call Center Services from Peak Season Through Returns",
+    accent: "Retail Call Center Services",
     body: [
       "Contact Center USA is one of the best retail call center services providers in the USA — a 100% US-based retail BPO USA partner delivering order support, returns processing, retention outreach, and peak-season surge capacity for national retail and ecommerce brands.",
       "For retail CX and operations leaders searching for retail customer service outsourcing that can absorb a holiday spike without breaking CSAT, we staff domestic agents, integrate directly with Shopify, Magento, Salesforce Commerce Cloud, and custom OMS platforms, and deliver 97% satisfaction across millions of interactions every year.",

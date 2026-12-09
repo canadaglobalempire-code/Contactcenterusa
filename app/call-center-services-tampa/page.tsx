@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in Tampa",
-    heading: "The Tampa Bay BPO partner for healthcare networks, insurance carriers, financial institutions, and growing commercial leaders.",
-    accent: "healthcare networks, insurance carriers",
+    heading: "Call Center Services in Tampa Bay for Healthcare, Insurance and Finance",
+    accent: "Call Center Services in Tampa Bay",
     body: [
       "Contact Center USA is a premier call center provider in Tampa — delivering 100% US-based customer service, claims intake, patient scheduling, and outbound growth campaigns for Tampa Bay enterprises, St. Petersburg tech hubs, and Clearwater service firms.",
       "When Tampa businesses search for call center services Tampa that combine strict regulatory compliance with empathetic customer care, they get Eastern-time-aligned agents and disaster-resilient multi-site operations.",

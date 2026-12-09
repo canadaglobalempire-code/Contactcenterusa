@@ -86,8 +86,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "First-Party Collections",
-    heading: "First-party collections that recover the balance and keep the customer.",
-    accent: "keep the customer",
+    heading: "First-Party Collections Under Your Brand Name",
+    accent: "First-Party Collections",
     body: [
       "A missed payment is not always a bad customer. It is often an expired card, a billing question, or a tough month. First-party collections reach those customers early, in your company's name, and help them get current before the account turns into bad debt.",
       "Contact Center USA runs outsourced first-party collections with 100% US-based agents who sound like part of your team, follow your policies, and treat every customer with respect — because many of them will still be your customers next year.",

@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Solar & Home Improvement Call Center",
-    heading: "That lead was sold to four companies. The first to call sets the appointment.",
-    accent: "The first to call sets the appointment",
+    heading: "Why Does Speed to Lead Decide Home Improvement Appointments?",
+    accent: "Speed to Lead",
     body: [
       "Contact Center USA provides US-based lead response and appointment setting for solar, roofing, window, and remodeling companies — qualifying homeowners and booking sit-downs before competitors make contact.",
       "Home improvement leads are expensive, non-exclusive, and perishable. A lead worked within a minute and a lead worked the next morning are not the same lead, and no amount of closing skill recovers the difference.",

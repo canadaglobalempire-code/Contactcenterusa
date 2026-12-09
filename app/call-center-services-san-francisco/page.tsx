@@ -29,8 +29,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Best Call Center Services in San Francisco",
-    heading: "The SF Bay Area BPO built for the world's most demanding customer experience expectations.",
-    accent: "customer experience expectations",
+    heading: "Call Center Services in San Francisco and the Bay Area",
+    accent: "Call Center Services in San Francisco",
     body: [
       "Contact Center USA is one of the best call center providers in San Francisco — a 100% US-based SF Bay Area BPO delivering Bay Area customer support outsourcing for Salesforce, Uber, Airbnb, and the thousands of SoMa SaaS companies, FiDi fintech firms, Mission District startups, and biotech operations that define the Bay Area economy.",
       "When San Francisco businesses search for call center services San Francisco that can match the pace of Silicon Valley and the metrics-driven rigor of Bay Area CX teams, they get Pacific-time-aligned agents, modern tech-stack fluency, and a BPO partner who understands that in SF, customer support is a competitive weapon.",

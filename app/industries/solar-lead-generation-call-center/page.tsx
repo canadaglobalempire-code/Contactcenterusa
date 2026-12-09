@@ -91,8 +91,8 @@ const seoSections: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Solar Call Center Outsourcing",
-    heading: "In residential solar, speed to lead determines your cost per acquisition.",
-    accent: "determines your cost per acquisition",
+    heading: "How Does Solar Lead Qualification Lower Cost per Acquisition?",
+    accent: "Solar Lead Qualification",
     body: [
       "Residential solar leads are among the most expensive in digital marketing. When a homeowner fills out a quote form online, they often submit their info to multiple installers. The company that calls within 60 seconds books the consultation 80% of the time.",
       "Contact Center USA provides dedicated US solar qualification agents who respond instantly, verify electric bills and roof suitability, and fill your sales reps' calendars with high-intent appointments.",

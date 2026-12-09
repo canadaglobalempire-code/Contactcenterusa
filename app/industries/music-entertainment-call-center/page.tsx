@@ -106,8 +106,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Music & Entertainment BPO",
-    heading: "Fans do not file support tickets. They post about you.",
-    accent: "They post about you",
+    heading: "What Does a Fan Support Call Center Handle?",
+    accent: "Fan Support Call Center",
     body: [
       "Contact Center USA supports labels, artist management, streaming platforms, fan clubs, and merch brands with US-based agents trained to speak in an artist's voice — across phone, chat, email, and social.",
       "Entertainment support is unlike ordinary e-commerce care. Volume arrives in drop-day and tour-announcement spikes, the audience is emotionally invested, and an unanswered question about a missing presale code becomes a public thread within minutes.",

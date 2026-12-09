@@ -102,8 +102,8 @@ const seoSections: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Accounting & CPA Call Center Outsourcing",
-    heading: "Stop wasting $350/hour billable CPA time answering $25/hour administrative phone calls.",
-    accent: "answering $25/hour administrative phone calls",
+    heading: "Why Do CPA Firms Outsource Their Phones During Tax Season?",
+    accent: "Outsource Their Phones",
     body: [
       "Every phone interruption during tax season derails deep analytical work, causing delays, burnout, and lost billable hours. Yet letting calls go to voicemail risks losing lucrative business advisory and high-net-worth tax clients to competing firms.",
       "Contact Center USA provides professional, articulate US agents who screen callers, handle document status questions, qualify new clients, and book appointments directly on your calendar.",

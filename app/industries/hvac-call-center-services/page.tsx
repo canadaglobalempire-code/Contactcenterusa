@@ -96,8 +96,8 @@ const seoSections: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "HVAC Call Center Outsourcing",
-    heading: "In the HVAC business, the contractor who answers the phone first gets the $12,000 replacement job.",
-    accent: "gets the $12,000 replacement job",
+    heading: "Why Do HVAC Companies Need a 24/7 Answering Service?",
+    accent: "24/7 Answering Service",
     body: [
       "When a homeowner's air conditioning fails during a 95°F heatwave or a heating system quits on Christmas Eve, they do not leave voicemails. They call the next HVAC company on Google until a live human answers.",
       <>Contact Center USA provides dedicated, trade-trained US call center agents who answer your calls in under three rings, qualify the job, and lock the appointment into your dispatch software before the customer calls your competitor. Our <Link href="/blog/top-10-hvac-home-services-call-center-companies-usa" style={{ color: "inherit", textDecoration: "inherit" }}>HVAC call center company guide</Link> explains provider comparisons, while the <Link href="/blog/after-hours-answering-service-hvac-companies" style={{ color: "inherit", textDecoration: "inherit" }}>after-hours HVAC answering guide</Link> helps you prepare dispatch and escalation rules.</>,

@@ -28,8 +28,8 @@ const seoContent: SEOPattern[] = [
   {
     pattern: "hero-statement",
     eyebrow: "Washington BPO",
-    heading: "The Cloud Capital Demands Technical Support at Scale",
-    accent: "Technical Support at Scale",
+    heading: "Technical Support Outsourcing Demand in Washington State",
+    accent: "Technical Support Outsourcing",
     body: [
       "Seattle anchors the global cloud computing and ecommerce industry, and that concentration defines Washington's outsourcing market. Support demand here runs heavily technical — Tier 1–3 help desk, developer support, SaaS customer success, and marketplace seller support — the kind of work a scripted generalist cannot handle.",
       "Add a major aerospace manufacturing base and one of the largest ecommerce operations in the world, and Washington programs consistently require product-literate agents rather than commodity call handlers.",
