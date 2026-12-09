@@ -157,7 +157,6 @@ export function generateOrganizationSchema() {
     },
     areaServed: [
       { "@type": "Country", name: "United States" },
-      { "@type": "Country", name: "Canada" },
     ],
     knowsAbout: [
       "call center outsourcing",
@@ -187,7 +186,6 @@ export function generateOrganizationSchema() {
       availableLanguage: ["English", "Spanish"],
       areaServed: [
         { "@type": "Country", name: "United States" },
-        { "@type": "Country", name: "Canada" },
       ],
     },
     potentialAction: {
@@ -217,7 +215,6 @@ export function generateOrganizationSchema() {
           provider: { "@id": ORGANIZATION_ID },
           areaServed: [
             { "@type": "Country", name: "United States" },
-            { "@type": "Country", name: "Canada" },
           ],
         },
       })),
@@ -276,7 +273,6 @@ export function generateServiceCatalogSchema() {
         },
         areaServed: [
           { "@type": "Country", name: "United States" },
-          { "@type": "Country", name: "Canada" },
         ],
       },
     })),
@@ -347,7 +343,6 @@ export function generateServiceSchema(
     },
     areaServed: [
       { "@type": "Country", name: "United States" },
-      { "@type": "Country", name: "Canada" },
     ],
   };
 }
