@@ -293,9 +293,9 @@ export default function SolarHomeImprovementPage() {
   return (
     <ServicePageTemplate
       badge="Solar & Home Improvement"
-      title="Lead Response & Appointment Setting for Home Improvement"
-      titleHighlight="Home Improvement"
-      subtitle="Solar, roofing, window, and remodeling companies use our US-based agents to call new leads within a minute, qualify against their disqualifiers, and book confirmed sits onto rep calendars."
+      title="Solar & Home Improvement Call Center for Appointment Setting"
+      titleHighlight="Solar & Home Improvement Call Center"
+      subtitle="Our solar and home improvement call center gives solar, roofing, window, and remodeling companies US-based agents who call new leads within a minute, qualify against their disqualifiers, and book confirmed sits onto rep calendars."
       description="Home improvement leads are expensive, non-exclusive, and perishable — sold to several companies at once and effectively dead within the hour. We call within a minute of submission, verify ownership, condition, timeline, and decision-maker presence before dispatching anyone, book with territory and drive-time awareness, and confirm ahead of the appointment so your closers stop driving to empty houses."
       features={features}
       benefits={benefits}

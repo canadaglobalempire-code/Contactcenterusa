@@ -5,7 +5,7 @@ import { articleMeta } from "@/lib/seo-config";
 
 const title = "Lawyer Answering Service: Intake, Conflicts, UPL";
 const description =
-  "How law firms run 24/7 intake without crossing into legal advice, where conflict checks belong, and what legal intake costs per signed case.";
+  "How a lawyer answering service runs 24/7 intake without giving legal advice, where conflict checks belong, and what intake costs per signed case.";
 
 export const metadata: Metadata = {
   title,

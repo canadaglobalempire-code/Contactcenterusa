@@ -293,9 +293,9 @@ export default function MedSpaPage() {
   return (
     <ServicePageTemplate
       badge="Med Spa & Aesthetics"
-      title="Consultation Booking & Retention for Aesthetic Practices"
-      titleHighlight="Aesthetic Practices"
-      subtitle="Med spas, injectables studios, and cosmetic practices use our US-based agents to answer evening inquiries live, book consultations on the call, and bring patients back on treatment cycle."
+      title="Med Spa Call Center for Consultation Booking & Retention"
+      titleHighlight="Med Spa Call Center"
+      subtitle="Our med spa call center gives med spas, injectables studios, and cosmetic practices US-based agents who answer evening inquiries live, book consultations on the call, and bring patients back on treatment cycle."
       description="Aesthetics leads arrive from paid social and search at nine at night, and clinic staff left at six. We answer within a minute across evenings and weekends, book consultations live in Zenoti, Boulevard, or Aesthetic Record, run confirmation calls that protect a high-value book, and handle treatment recall and membership retention — with a firm boundary that keeps every clinical question with your providers."
       features={features}
       benefits={benefits}

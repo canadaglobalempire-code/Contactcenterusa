@@ -293,9 +293,9 @@ export default function FuneralHomePage() {
   return (
     <ServicePageTemplate
       badge="Funeral Home Answering Service"
-      title="24/7 First Call Coverage for Funeral Homes"
-      titleHighlight="Funeral Homes"
-      subtitle="Funeral homes, cremation providers, and death care groups rely on our US-based agents to answer every first call live, capture what the director needs, and reach the on-call rotation immediately."
+      title="24/7 Funeral Home Answering Service for First Calls"
+      titleHighlight="Funeral Home Answering Service"
+      subtitle="Our funeral home answering service gives funeral homes, cremation providers, and death care groups US-based agents who answer every first call live, capture what the director needs, and reach the on-call rotation immediately."
       description="A death call cannot reach voicemail. Families calling at three in the morning have usually never made this call before and need a person who answers calmly, knows what to ask, and can tell them what happens next. Our agents are trained specifically for death care: they answer in your firm's name around the clock, capture complete removal detail, work your on-call escalation order live, and handle pre-need inquiries during the hours nobody is at the office."
       features={features}
       benefits={benefits}

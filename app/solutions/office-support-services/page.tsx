@@ -340,7 +340,7 @@ export default function OfficeSupportServicesPage() {
       badge="Office Support Services"
       title="Office Support & Administrative Outsourcing Services"
       titleHighlight="Administrative Outsourcing"
-      subtitle="Streamline administration, eliminate data backlogs, and deliver a polished professional image with dedicated office support teams."
+      subtitle="Our office support and administrative outsourcing services streamline administration, clear data backlogs, and give you a polished professional image."
       description="Our office support services provide the administrative backbone your business needs to operate efficiently. From data entry and document management to virtual receptionist services and appointment scheduling, we handle the operational details so your team can focus on strategic priorities. Scalable, accurate, and available when you need us."
       features={features}
       benefits={benefits}

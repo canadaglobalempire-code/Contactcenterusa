@@ -293,9 +293,9 @@ export default function FitnessGymPage() {
   return (
     <ServicePageTemplate
       badge="Fitness & Gym Call Center"
-      title="Membership Sales & Retention for Fitness Businesses"
-      titleHighlight="Fitness Businesses"
-      subtitle="Gyms, studios, and franchise networks use our US-based agents to answer membership inquiries live, book tours on the call, run cancellation saves, and recover failed payments."
+      title="Gym Call Center for Membership Sales & Retention"
+      titleHighlight="Gym Call Center"
+      subtitle="Our gym call center gives gyms, studios, and franchise networks US-based agents who answer membership inquiries live, book tours on the call, run cancellation saves, and recover failed payments."
       description="Fitness businesses are staffed for the members in the building, which is why the call from someone ready to join is the one that reaches voicemail. We answer those inquiries live and book the tour during the call, follow up on web leads within a minute, turn cancellation requests into save conversations inside offers you authorize, and recover the failed card payments that drive most membership churn."
       features={features}
       benefits={benefits}

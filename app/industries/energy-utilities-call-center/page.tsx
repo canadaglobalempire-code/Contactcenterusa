@@ -299,7 +299,7 @@ export default function EnergyUtilitiesPage() {
       badge="Energy & Utilities Call Center Services"
       title="Utility Call Center Outsourcing for Energy Companies"
       titleHighlight="Utility Call Center Outsourcing"
-      subtitle="From outage management to billing support, we help energy and utility companies deliver reliable customer service that meets regulatory standards and exceeds expectations."
+      subtitle="Our energy and utility call center handles outage reporting, billing support, and service requests, giving utility companies reliable customer service that meets regulatory standards."
       description="Our energy and utilities call center is built for the unique demands of the utility industry — storm surge response, regulatory compliance, complex billing structures, and critical infrastructure communication. We partner with municipal utilities, cooperatives, and investor-owned utilities to deliver customer experiences that build trust and reduce operational costs."
       features={features}
       benefits={benefits}

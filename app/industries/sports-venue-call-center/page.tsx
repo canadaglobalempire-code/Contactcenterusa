@@ -293,9 +293,9 @@ export default function SportsVenuePage() {
   return (
     <ServicePageTemplate
       badge="Sports & Venue Call Center"
-      title="Season Ticket & Game-Day Support for Sports Organizations"
-      titleHighlight="Sports Organizations"
-      subtitle="Franchises, stadiums, and arenas use our US-based agents to work renewal books before the deadline, staff playoff on-sales on days of notice, and cover the two hours before kickoff."
+      title="Sports Call Center Services for Season Tickets & Game Day"
+      titleHighlight="Sports Call Center Services"
+      subtitle="Our sports call center gives franchises, stadiums, and arenas US-based agents who work renewal books before the deadline, staff playoff on-sales on days of notice, and cover the two hours before kickoff."
       description="Sports ticketing revenue is decided in a handful of weeks each year — renewal deadline, a postseason berth, and every game day in between. We staff against your season calendar rather than a flat roster: working the full renewal book with real save conversations, holding reserve capacity for a playoff run, and covering match nights when your ticket office has closed."
       features={features}
       benefits={benefits}

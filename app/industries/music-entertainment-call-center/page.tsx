@@ -293,9 +293,9 @@ export default function MusicEntertainmentPage() {
   return (
     <ServicePageTemplate
       badge="Music & Entertainment Call Center"
-      title="Fan Support Outsourcing for the Music & Entertainment Industry"
-      titleHighlight="Music & Entertainment Industry"
-      subtitle="Labels, artist management, streaming platforms, fan clubs, and merch brands use our US-based agents to cover drop days, tour windows, and everyday fan support across phone, chat, email, and social."
+      title="Music Industry Call Center for Fan Support"
+      titleHighlight="Music Industry Call Center"
+      subtitle="Our music industry call center gives labels, artist management, streaming platforms, fan clubs, and merch brands US-based agents who cover drop days, tour windows, and everyday fan support across phone, chat, email, and social."
       description="Entertainment support arrives in spikes and plays out in public. We staff against your release and tour calendar, train agents on your artist's voice with a documented escalation path to management, and cover fan club memberships, merch orders, streaming accounts, and social channels from a single US-based team."
       features={features}
       benefits={benefits}

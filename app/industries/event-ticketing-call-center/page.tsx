@@ -293,9 +293,9 @@ export default function EventTicketingPage() {
   return (
     <ServicePageTemplate
       badge="Event Ticketing Call Center"
-      title="Surge-Ready Support for the Event Ticketing Industry"
-      titleHighlight="Event Ticketing Industry"
-      subtitle="Ticketing platforms, venues, promoters, and resale marketplaces use our US-based agents to cover on-sale spikes, event-day issues, refunds, and chargebacks — staffed around your calendar, not a fixed roster."
+      title="Ticketing Call Center for Event On-Sales & Fan Support"
+      titleHighlight="Ticketing Call Center"
+      subtitle="Our ticketing call center gives ticketing platforms, venues, promoters, and resale marketplaces US-based agents who cover on-sale spikes, event-day issues, refunds, and chargebacks — staffed around your calendar, not a fixed roster."
       description="Ticketing volume does not arrive evenly. It arrives in ninety-minute on-sale spikes, on event nights after your office has closed, and in a wall of refund calls the morning a show is postponed. We staff against your event calendar so those windows are covered, work live inside your ticketing platform, and handle the refunds, transfers, and disputes that follow."
       features={features}
       benefits={benefits}

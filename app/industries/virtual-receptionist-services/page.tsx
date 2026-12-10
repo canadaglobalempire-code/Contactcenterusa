@@ -295,8 +295,8 @@ export default function VirtualReceptionistPage() {
   return (
     <ServicePageTemplate
       badge="Virtual Receptionist Services"
-      title="Live US-Based Reception for Growing Businesses"
-      titleHighlight="Growing Businesses"
+      title="US-Based Virtual Receptionist Services for Growing Businesses"
+      titleHighlight="Virtual Receptionist Services"
       subtitle="Every call answered in your company name by a US-based receptionist who books appointments into your calendar, screens the noise, and gets you the messages that matter within minutes."
       description="Our virtual receptionist service gives small businesses and professional firms a full-time front desk without a full-time hire. Receptionists answer in your company name, book directly into your calendar, screen and warm-transfer by your rules, and cover the gaps a single in-house hire never can — lunch, after hours, vacation, and the moments when three lines ring at once."
       features={features}

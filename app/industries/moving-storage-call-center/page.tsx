@@ -293,9 +293,9 @@ export default function MovingStoragePage() {
   return (
     <ServicePageTemplate
       badge="Moving & Storage Call Center"
-      title="Quote Intake & Booking for Moving and Storage"
-      titleHighlight="Moving and Storage"
-      subtitle="Moving companies and self-storage operators use our US-based agents to answer quote inquiries within a minute, capture full intake detail, book surveys, and cover the summer peak."
+      title="Moving Company Call Center for Quote Intake & Booking"
+      titleHighlight="Moving Company Call Center"
+      subtitle="Our moving company call center gives moving companies and self-storage operators US-based agents who answer quote inquiries within a minute, capture full intake detail, book surveys, and cover the summer peak."
       description="Moving is a lean-office business, so the phone rings while everyone is on a truck or showing a unit — and customers who requested four quotes book with whoever calls back first. We answer live seven days a week, capture the origin, access, size, and date detail your estimators need to price on the first pass, book surveys with drive-time logic, and scale capacity to your seasonal curve instead of your winter payroll."
       features={features}
       benefits={benefits}

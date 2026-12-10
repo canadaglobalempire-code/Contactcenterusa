@@ -299,7 +299,7 @@ export default function AutomotivePage() {
       badge="Automotive Call Center Services"
       title="Automotive Call Center Services for OEMs and Dealers"
       titleHighlight="Automotive Call Center Services"
-      subtitle="From dealer BDC support to OEM customer care, we help automotive businesses deliver exceptional experiences at every stage of the ownership journey."
+      subtitle="Our automotive call center services cover dealer BDC support and OEM customer care, helping automotive businesses deliver a better experience at every stage of ownership."
       description="Our automotive call center combines deep industry knowledge with advanced technology to support dealerships, manufacturers, and aftermarket companies. Whether you need roadside assistance dispatch, recall management, warranty claims processing, or full BDC services, our trained agents represent your brand with the expertise your customers expect."
       features={features}
       benefits={benefits}

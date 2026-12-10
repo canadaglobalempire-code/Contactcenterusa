@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo-config";
 
 const title = "Interactive Voice Response | IVR Design & Management";
 const description =
-  "IVR design, build and ongoing management. Call flow mapping, self-service containment and clean escalation to live US agents. Request a free quote.";
+  "Interactive voice response (IVR) design, build and management: call flow mapping, self-service containment and clean escalation to live US agents. Free quote.";
 
 export const metadata: Metadata = {
   title,

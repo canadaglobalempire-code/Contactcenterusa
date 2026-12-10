@@ -305,8 +305,8 @@ export default function SpanishCallCenterPage() {
   return (
     <ServicePageTemplate
       badge="Spanish Call Center Services"
-      title="Bilingual Call Center Services with English & Spanish Agents"
-      titleHighlight="English & Spanish Agents"
+      title="Spanish Call Center Services with Bilingual US-Based Agents"
+      titleHighlight="Spanish Call Center Services"
       subtitle="Bilingual call center services from native Spanish-speaking, US-based agents who handle the entire interaction in your customer's language — on the phone, in chat, and in writing — instead of routing to a per-minute interpreter."
       description="Bilingual support only works when the agent actually speaks the language. We staff native Spanish-speaking US agents who own the conversation from greeting to resolution, route both languages through a single number without a mid-call transfer, and write chat and email natively rather than machine-translating your English replies."
       features={features}

@@ -90,7 +90,7 @@ export function CaseStudiesContent() {
               Case Studies
             </span>
             <h1 className="mx-auto mt-6 max-w-3xl text-4xl font-bold leading-[1.1] text-white sm:text-5xl lg:text-6xl">
-              Client <span className="text-red">Success</span> Stories
+              Call Center Outsourcing <span className="text-red">Case Studies</span>
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-white/60">
               See how businesses across industries have transformed their

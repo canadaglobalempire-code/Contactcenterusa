@@ -299,7 +299,7 @@ export default function WorkFromHomeSolutionsPage() {
       badge="Work-From-Home Solutions"
       title="Work-From-Home Contact Center Solutions with US Agents"
       titleHighlight="Work-From-Home"
-      subtitle="Enable secure, high-performing remote agents with complete infrastructure, monitoring, and management tools built for distributed contact centers."
+      subtitle="Our work-from-home contact center solutions give you secure, high-performing remote US agents with complete infrastructure, monitoring, and management tools."
       description="Our work-from-home solutions provide everything you need to run a distributed contact center that performs as well or better than traditional on-site operations. From secure remote infrastructure and virtual desktops to performance monitoring and virtual training, we deliver the technology, processes, and expertise to make remote work a strategic advantage for your business."
       features={features}
       benefits={benefits}

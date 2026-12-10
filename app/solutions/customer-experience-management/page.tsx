@@ -299,7 +299,7 @@ export default function CustomerExperienceManagementPage() {
       badge="Customer Experience Management"
       title="Customer Experience Management Services for US Brands"
       titleHighlight="Customer Experience Management"
-      subtitle="Transform every customer touchpoint into a competitive advantage with data-driven CX strategy, journey mapping, and continuous improvement programs."
+      subtitle="Our customer experience management services turn every touchpoint into a competitive advantage with data-driven CX strategy, journey mapping, and continuous improvement."
       description="Our customer experience management services help organizations design, measure, and optimize every interaction across the customer lifecycle. From NPS programs and journey mapping to voice-of-customer analytics and CX consulting, we provide the strategy and execution to turn customer experience into your strongest differentiator."
       features={features}
       benefits={benefits}

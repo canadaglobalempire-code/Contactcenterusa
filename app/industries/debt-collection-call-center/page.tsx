@@ -305,8 +305,8 @@ export default function DebtCollectionCallCenterPage() {
   return (
     <ServicePageTemplate
       badge="Debt Collection Call Center"
-      title="Accounts Receivable Recovery for the Collections Industry"
-      titleHighlight="Collections Industry"
+      title="Debt Collection Call Center for Accounts Receivable Recovery"
+      titleHighlight="Debt Collection Call Center"
       subtitle="US-based first-party and early-stage recovery — calling in your name, negotiating arrangements inside the authority you grant, and handling every contact under your compliance framework."
       description="Recovery rates collapse as accounts age, and most billing teams never get to collections calling until the easy window has closed. We work that early window systematically: contacting past-due accounts as an extension of your own billing team, explaining balances clearly, securing structured payment arrangements within your authorized parameters, and documenting every contact on recorded, QA-reviewed calls."
       features={features}

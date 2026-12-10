@@ -304,7 +304,7 @@ export default function PharmaceuticalsPage() {
       badge="Pharmaceutical Call Center Services"
       title="Pharmaceutical Call Center Services for Patient Programs"
       titleHighlight="Pharmaceutical Call Center Services"
-      subtitle="FDA-compliant patient support, adverse event reporting, and HCP services that help pharmaceutical companies deliver better patient outcomes while meeting every regulatory requirement."
+      subtitle="Our pharmaceutical call center provides FDA-compliant patient support, adverse event reporting, and HCP services that help pharmaceutical companies improve patient outcomes."
       description="Our pharmaceutical call center services are built on a foundation of regulatory compliance and clinical accuracy. From patient assistance program management and adverse event reporting to medical information services and clinical trial support, we partner with pharmaceutical manufacturers to deliver programs that improve patient access, ensure safety reporting compliance, and support commercial success."
       features={features}
       benefits={benefits}

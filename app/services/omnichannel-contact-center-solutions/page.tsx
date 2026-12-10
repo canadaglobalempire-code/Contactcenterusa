@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo-config";
 
 const title = "Omnichannel Contact Center Solutions | US-Based Agents";
 const description =
-  "Unify phone, chat, email, SMS and social into one connected queue with US-based agents and a single shared customer history. Request a free quote.";
+  "Omnichannel contact center solutions that unify phone, chat, email, SMS and social into one queue with US-based agents and one customer history. Get a quote.";
 
 export const metadata: Metadata = {
   title,

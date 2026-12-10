@@ -5,7 +5,7 @@ import { articleMeta } from "@/lib/seo-config";
 
 const title = "Medical Office Answering Service (2026 Guide)";
 const description =
-  "How practices cut phone abandonment, verify insurance at booking, and separate front-desk overflow from on-call paging. HIPAA rules and costs.";
+  "How a medical office answering service cuts phone abandonment, verifies insurance at booking and separates overflow from on-call paging, plus HIPAA and costs.";
 
 export const metadata: Metadata = {
   title,

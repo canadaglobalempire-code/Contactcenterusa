@@ -220,6 +220,48 @@ function familyUpdated(route: string): string | undefined {
  * blog posts are dated by dateModified in lib/traffic-blog-posts.ts instead.
  */
 const ROUTE_UPDATED: Record<string, string> = {
+  // 2026-12-10: keyword-led H1s and intro sentences, keyword in meta descriptions.
+  "/blog/answering-service-near-me": "2026-12-10",
+  "/blog/automated-answering-service": "2026-12-10",
+  "/blog/medical-office-answering-service": "2026-12-10",
+  "/blog/spanish-speaking-answering-service-personal-injury": "2026-12-10",
+  "/industries/airlines-call-center": "2026-12-10",
+  "/industries/auto-dealership-bdc": "2026-12-10",
+  "/industries/automotive-call-center-services": "2026-12-10",
+  "/industries/dental-call-center": "2026-12-10",
+  "/industries/energy-utilities-call-center": "2026-12-10",
+  "/industries/event-ticketing-call-center": "2026-12-10",
+  "/industries/fitness-gym-call-center": "2026-12-10",
+  "/industries/franchise-call-center": "2026-12-10",
+  "/industries/funeral-home-answering-service": "2026-12-10",
+  "/industries/gaming-esports-support": "2026-12-10",
+  "/industries/government-call-center": "2026-12-10",
+  "/industries/home-services-call-center": "2026-12-10",
+  "/industries/insurance-call-center-outsourcing": "2026-12-10",
+  "/industries/logistics-shipping-call-center": "2026-12-10",
+  "/industries/manufacturing-call-center-services": "2026-12-10",
+  "/industries/med-spa-aesthetics-call-center": "2026-12-10",
+  "/industries/medical-billing-rcm": "2026-12-10",
+  "/industries/mortgage-call-center": "2026-12-10",
+  "/industries/moving-storage-call-center": "2026-12-10",
+  "/industries/music-entertainment-call-center": "2026-12-10",
+  "/industries/nonprofit-call-center": "2026-12-10",
+  "/industries/property-management-call-center": "2026-12-10",
+  "/industries/restaurant-call-center": "2026-12-10",
+  "/industries/retail-call-center-services": "2026-12-10",
+  "/industries/solar-home-improvement-call-center": "2026-12-10",
+  "/industries/spanish-call-center-services": "2026-12-10",
+  "/industries/sports-venue-call-center": "2026-12-10",
+  "/industries/staffing-recruiting-call-center": "2026-12-10",
+  "/industries/telecommunications-call-center": "2026-12-10",
+  "/industries/travel-hospitality-call-center": "2026-12-10",
+  "/industries/veterinary-call-center": "2026-12-10",
+  "/industries/virtual-receptionist-services": "2026-12-10",
+  "/services/customer-acquisition-outsourcing": "2026-12-10",
+  "/services/interactive-voice-response": "2026-12-10",
+  "/services/omnichannel-contact-center-solutions": "2026-12-10",
+  "/solutions/customer-experience-management": "2026-12-10",
+  "/solutions/work-from-home-solutions": "2026-12-10",
   // Shorter titles and meta descriptions that fit the search result.
   "/blog/ai-call-center-vs-human-agents": "2026-09-30",
   "/call-center-services-boston": "2026-09-30",
@@ -227,9 +269,9 @@ const ROUTE_UPDATED: Record<string, string> = {
   "/industries/pest-control-call-center": "2026-09-30",
   "/industries/solar-lead-generation-call-center": "2026-09-30",
   // In-body links to the Boston city page.
-  "/industries/education-call-center-services": "2026-09-30",
+  "/industries/education-call-center-services": "2026-12-10",
   "/industries/healthcare-call-center-services": "2026-09-30",
-  "/industries/pharmaceuticals-call-center": "2026-09-30",
+  "/industries/pharmaceuticals-call-center": "2026-12-10",
   // Ranked lists: one in-body link to the matching service page, and title or
   // description wording on the healthcare, ecommerce and legal lists.
   "/blog/top-10-bpo-companies-in-usa": "2026-09-30",
@@ -251,7 +293,7 @@ const ROUTE_UPDATED: Record<string, string> = {
   // Collection reminder section with Regulation F and TCPA citations.
   "/services/debt-collection-outsourcing": "2026-09-30",
   // Related link to the collections article.
-  "/industries/debt-collection-call-center": "2026-09-30",
+  "/industries/debt-collection-call-center": "2026-12-10",
   // Customer care vs support and dedicated vs shared team sections, FAQs.
   "/services/customer-care-outsourcing": "2026-09-30",
   // Buyer checklist for content moderation companies, chat moderation, FAQs.
@@ -260,8 +302,8 @@ const ROUTE_UPDATED: Record<string, string> = {
   // got WISMO, returns and peak-season sections and new title, H1 and FAQs.)
   // "What is legal intake outsourcing?" section and FAQ, and the article's
   // in-body link to it.
-  "/industries/legal-intake-call-center": "2026-09-30",
-  "/blog/lawyer-answering-service": "2026-09-30",
+  "/industries/legal-intake-call-center": "2026-12-10",
+  "/blog/lawyer-answering-service": "2026-12-10",
   // Blog index card for the new contingency collection agency guide.
   "/blog": "2026-09-30",
   // SaaS customer support outsourcing title, H1, guide sections and FAQs.
@@ -275,11 +317,11 @@ const ROUTE_UPDATED: Record<string, string> = {
   // IT help desk outsourcing: title, H1, tiers, service desk vs help desk,
   // desktop support, ITSM handoff, FAQs; and the in-body link to it from
   // technical support outsourcing (the SaaS page is dated above).
-  "/solutions/information-technology-services": "2026-09-30",
+  "/solutions/information-technology-services": "2026-12-10",
   "/solutions/technical-support-outsourcing": "2026-09-30",
   // Administrative outsourcing section, FAQs, title and H1, and the in-body
   // link to it from back office outsourcing.
-  "/solutions/office-support-services": "2026-09-30",
+  "/solutions/office-support-services": "2026-12-10",
   "/solutions/back-office-outsourcing": "2026-09-30",
   // Answers hub lists the new and renamed pages from lib/ai-context.ts.
   "/answers": "2026-09-30",

@@ -299,7 +299,7 @@ export default function GovernmentPage() {
       badge="Government Call Center Services"
       title="Government Contact Center Outsourcing for Agencies"
       titleHighlight="Government Contact Center"
-      subtitle="FedRAMP-ready citizen support services that meet the highest security standards while delivering the responsive, accessible service your constituents deserve."
+      subtitle="Our government call center delivers secure, FedRAMP-ready citizen support with the responsive, accessible service your constituents deserve."
       description="Our government call center services are built on a foundation of security, compliance, and accessibility. We partner with federal, state, and local agencies to deliver citizen-facing programs that meet rigorous regulatory requirements while providing the responsive, empathetic service that builds public trust. From benefits enrollment to emergency notification, we handle the full spectrum of government communication needs."
       features={features}
       benefits={benefits}

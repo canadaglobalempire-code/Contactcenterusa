@@ -299,7 +299,7 @@ export default function TravelPage() {
       badge="Travel & Hospitality Call Center"
       title="Travel & Hospitality Call Center and Reservations Support"
       titleHighlight="Travel & Hospitality Call Center"
-      subtitle="From reservations and concierge to crisis response and loyalty programs, deliver five-star guest experiences at every touchpoint with our travel-specialized agents."
+      subtitle="Our travel and hospitality call center covers reservations, concierge requests, crisis response, and loyalty programs with travel-trained agents at every guest touchpoint."
       description="Travel is personal, and your support should be too. Our agents are trained in hospitality standards, fluent in GDS platforms, and equipped to handle everything from a simple booking change to a full-scale travel disruption. We represent your brand with the warmth and professionalism that turns first-time guests into lifelong loyal travelers."
       features={features}
       benefits={benefits}

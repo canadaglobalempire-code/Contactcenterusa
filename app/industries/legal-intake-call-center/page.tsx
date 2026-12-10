@@ -327,9 +327,9 @@ export default function LegalIntakePage() {
   return (
     <ServicePageTemplate
       badge="Legal Intake Call Center"
-      title="24/7 Client Intake for the Legal Industry"
-      titleHighlight="Legal Industry"
-      subtitle="Personal injury, mass tort, and consumer law firms rely on our US-based intake specialists to answer every call live, screen against your criteria, and get the retainer signed."
+      title="24/7 Legal Intake Call Center for Law Firms"
+      titleHighlight="Legal Intake Call Center"
+      subtitle="Our legal intake call center gives personal injury, mass tort, and consumer law firms US-based intake specialists who answer every call live, screen against your criteria, and get the retainer signed."
       description="Our legal intake call center is built for firms that spend real money on client acquisition and cannot afford to lose a qualified claimant to voicemail. We answer 24/7, apply your exact qualification criteria, deliver and follow up on retainers, and write every intake directly into Litify, Filevine, Clio, or your case management system."
       features={features}
       benefits={benefits}

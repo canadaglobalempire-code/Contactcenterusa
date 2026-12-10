@@ -295,9 +295,9 @@ export default function MortgageCallCenterPage() {
   return (
     <ServicePageTemplate
       badge="Mortgage Call Center Services"
-      title="Speed-to-Lead & Borrower Support for the Lending Industry"
-      titleHighlight="Lending Industry"
-      subtitle="Lenders, brokers, and servicers use our US-based agents to reach new borrowers within a minute, pre-qualify against their criteria, chase conditions, and cover high-volume servicing calls."
+      title="Mortgage Call Center for Speed-to-Lead & Borrower Support"
+      titleHighlight="Mortgage Call Center"
+      subtitle="Our mortgage call center gives lenders, brokers, and servicers US-based agents who reach new borrowers within a minute, pre-qualify against their criteria, chase conditions, and cover high-volume servicing calls."
       description="Mortgage is a speed business. We work new inquiries within a minute of submission, pre-qualify borrowers against your own criteria, and hand your licensed originators a live, screened conversation. Beyond origination, we chase outstanding conditions to shorten cycle time and absorb the payment, escrow, and payoff calls that otherwise interrupt your servicing team all day."
       features={features}
       benefits={benefits}

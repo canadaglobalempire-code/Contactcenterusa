@@ -293,9 +293,9 @@ export default function FranchiseCallCenterPage() {
   return (
     <ServicePageTemplate
       badge="Franchise Call Center"
-      title="Central Intake & Territory Routing for Franchise Networks"
-      titleHighlight="Franchise Networks"
-      subtitle="Franchisors use our US-based agents to run one national number, route every caller to the owning territory, apply a single brand standard, and finally get comparable data across locations."
+      title="Franchise Call Center for Central Intake & Territory Routing"
+      titleHighlight="Franchise Call Center"
+      subtitle="Our franchise call center gives franchisors US-based agents who run one national number, route every caller to the owning territory, apply a single brand standard, and finally get comparable data across locations."
       description="A franchisor can control signage, pricing, and uniforms, and still have no control over whether a customer's call gets answered — which across a network is usually the biggest uncontrolled variable in performance. We run central intake on one national number, route by your territory map, apply one greeting and qualification standard everywhere, keep each location's hours and promotions accurate, and report answer and conversion rates per location."
       features={features}
       benefits={benefits}

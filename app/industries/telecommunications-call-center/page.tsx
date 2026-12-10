@@ -299,7 +299,7 @@ export default function TelecommunicationsPage() {
       badge="Telecommunications Call Center Services"
       title="Telecom Call Center Outsourcing for Carriers and ISPs"
       titleHighlight="Telecom Call Center Outsourcing"
-      subtitle="From tier 1 troubleshooting to advanced network support, we help telecom providers deliver the technical expertise and customer care that reduces churn and drives subscriber growth."
+      subtitle="Our telecom call center handles tier 1 troubleshooting through advanced network support, giving telecom providers the technical expertise and customer care that reduce churn."
       description="Our telecommunications call center combines deep technical knowledge with proven customer experience strategies to support wireless, wireline, broadband, and MVNO providers. We handle millions of telecom interactions annually — resolving technical issues, processing service changes, retaining at-risk subscribers, and driving revenue through upgrade campaigns. Our agents become a seamless extension of your brand."
       features={features}
       benefits={benefits}

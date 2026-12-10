@@ -299,7 +299,7 @@ export default function RetailPage() {
       badge="Retail Call Center Services"
       title="Retail Call Center Services with US-Based Agents"
       titleHighlight="Retail Call Center Services"
-      subtitle="From order tracking and returns to customer retention and peak season support, we help retailers deliver exceptional shopping experiences that drive loyalty and revenue."
+      subtitle="Our retail call center services cover order tracking, returns, customer retention, and peak-season support, helping retailers deliver shopping experiences that drive loyalty and repeat sales."
       description="Our retail call center combines deep industry expertise with advanced technology to support brands of all sizes. Whether you need order management, returns processing, upselling programs, or holiday surge staffing, our trained agents represent your brand with the care and knowledge your customers expect."
       features={features}
       benefits={benefits}

@@ -293,9 +293,9 @@ export default function StaffingRecruitingPage() {
   return (
     <ServicePageTemplate
       badge="Staffing & Recruiting Call Center"
-      title="Candidate Screening & Shift Coverage for Staffing Agencies"
-      titleHighlight="Staffing Agencies"
-      subtitle="Staffing firms and recruiters use our US-based agents to screen applicants within a minute, fill urgent shifts in parallel, cover branches after hours, and work the redeployment bench."
+      title="Staffing Agency Call Center for Candidate Screening & Shifts"
+      titleHighlight="Staffing Agency Call Center"
+      subtitle="Our staffing agency call center gives staffing firms and recruiters US-based agents who screen applicants within a minute, fill urgent shifts in parallel, cover branches after hours, and work the redeployment bench."
       description="Staffing is a race on both sides — the agency that fills first keeps the client, and the recruiter who calls first gets the candidate. Both are usually lost to volume calling that does not require a recruiter. We contact applicants within a minute and screen them against your documented criteria, work urgent shift fills in parallel, answer call-offs and emergency orders overnight, and run the redeployment calling nobody has time for."
       features={features}
       benefits={benefits}

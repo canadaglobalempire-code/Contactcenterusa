@@ -293,9 +293,9 @@ export default function NonprofitCallCenterPage() {
   return (
     <ServicePageTemplate
       badge="Nonprofit Call Center"
-      title="Donor Care & Fundraising Support for Nonprofits"
-      titleHighlight="Nonprofits"
-      subtitle="Nonprofits, foundations, and membership organizations use our US-based agents to recover lapsed recurring gifts, steward new donors, and cover the year-end surge."
+      title="Nonprofit Call Center for Donor Care & Fundraising"
+      titleHighlight="Nonprofit Call Center"
+      subtitle="Our nonprofit call center gives nonprofits, foundations, and membership organizations US-based agents who recover lapsed recurring gifts, steward new donors, and cover the year-end surge."
       description="Most monthly donors who stop giving never made that decision — a card expired and nobody called. We recover those commitments, make the thank-you calls that development teams universally endorse and never have time for, run renewal and upgrade conversations against segments you define, and add surge capacity for year-end and giving days. All inside your donor CRM, in your voice."
       features={features}
       benefits={benefits}

@@ -404,7 +404,7 @@ export default function InformationTechnologyServicesPage() {
       badge="Information Technology Services"
       title="IT Help Desk Outsourcing & Information Technology Services"
       titleHighlight="IT Help Desk Outsourcing"
-      subtitle="Keep your technology running, your data secure, and your teams productive with fully managed IT services from help desk to cloud infrastructure."
+      subtitle="Keep your technology running, your data secure, and your teams productive with IT help desk outsourcing and fully managed IT services, from L1 support to cloud infrastructure."
       description="Our information technology services provide end-to-end IT support for businesses that need enterprise-grade capabilities without the overhead of a large internal team. From 24/7 help desk and cloud management to cybersecurity and strategic consulting, we deliver the technology foundation your business needs to operate efficiently and scale confidently."
       features={features}
       benefits={benefits}

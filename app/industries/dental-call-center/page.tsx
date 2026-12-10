@@ -295,9 +295,9 @@ export default function DentalCallCenterPage() {
   return (
     <ServicePageTemplate
       badge="Dental Call Center"
-      title="Patient Scheduling & Recall for Dental Practices"
-      titleHighlight="Dental Practices"
-      subtitle="Practices and DSOs use our US-based agents to answer new patient calls live, book into their own practice software, work the recall list, and triage after-hours emergencies."
+      title="Dental Call Center for Patient Scheduling & Recall"
+      titleHighlight="Dental Call Center"
+      subtitle="Our dental call center gives practices and DSOs US-based agents who answer new patient calls live, book into their own practice software, work the recall list, and triage after-hours emergencies."
       description="Dental front desks are asked to do four jobs at once, and the phone is what loses. We answer new patient calls within three rings and book them during the call, verify benefits before the visit, work the hygiene recall and reactivation lists your team never reaches, and triage after-hours pain and trauma calls against criteria you define — all inside Dentrix, Eaglesoft, Open Dental, or Denticon."
       features={features}
       benefits={benefits}

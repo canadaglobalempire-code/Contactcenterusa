@@ -304,7 +304,7 @@ export default function EducationPage() {
       badge="Education Call Center Services"
       title="Education Call Center Services for Schools and Universities"
       titleHighlight="Education Call Center Services"
-      subtitle="From enrollment and admissions to alumni engagement and financial aid, support every stage of the student journey with dedicated, FERPA-compliant agents."
+      subtitle="Our education call center services support enrollment, admissions, financial aid, and alumni engagement with dedicated, FERPA-compliant agents at every stage of the student journey."
       description="Educational institutions juggle enrollment targets, student satisfaction, alumni relations, and tight budgets — all at once. Our agents bring higher education expertise to every interaction, whether it is guiding a prospective student through admissions, helping a current student navigate financial aid, or connecting with alumni for fundraising. We help you do more with less while delivering experiences that reflect your institution's values."
       features={features}
       benefits={benefits}

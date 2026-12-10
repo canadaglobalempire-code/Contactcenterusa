@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Spanish Answering Service for PI Law Firms (2026)";
+const title = "Spanish-Speaking Answering Service for Personal Injury Firms";
 const description =
   "A bilingual Spanish answering service for personal injury law firms — capture more intakes 24/7 with native Spanish-speaking agents. Get a quote.";
 

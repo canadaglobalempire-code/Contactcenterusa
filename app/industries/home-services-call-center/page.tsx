@@ -297,9 +297,9 @@ export default function HomeServicesPage() {
   return (
     <ServicePageTemplate
       badge="Home Services Call Center"
-      title="24/7 Answering & Dispatch for the Home Services Industry"
-      titleHighlight="Home Services Industry"
-      subtitle="HVAC, plumbing, electrical, roofing, and pest control contractors trust our US-based agents to answer every emergency call, triage it correctly, and book the job straight into your dispatch board."
+      title="Home Services Call Center for 24/7 Answering & Dispatch"
+      titleHighlight="Home Services Call Center"
+      subtitle="Our home services call center gives HVAC, plumbing, electrical, roofing, and pest control contractors US-based agents who answer every emergency call, triage it correctly, and book the job straight into your dispatch board."
       description="Our home services call center is built around one number: booked jobs. We answer nights, weekends, and holidays, absorb your seasonal overflow, triage true emergencies to your on-call technician, and book routine work directly in ServiceTitan, Housecall Pro, Jobber, or FieldEdge — so the marketing dollars you already spent turn into revenue instead of voicemail."
       features={features}
       benefits={benefits}

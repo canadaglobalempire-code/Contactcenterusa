@@ -293,9 +293,9 @@ export default function MedicalBillingRcmPage() {
   return (
     <ServicePageTemplate
       badge="Medical Billing & RCM"
-      title="Revenue Cycle Support for Healthcare Providers"
-      titleHighlight="Healthcare Providers"
-      subtitle="Providers, health systems, and billing companies use our US-based agents to work aged AR, appeal denials inside the deadline, chase prior authorizations, and call patients about balances."
+      title="Medical Billing Call Center for Revenue Cycle Support"
+      titleHighlight="Medical Billing Call Center"
+      subtitle="Our medical billing call center gives providers, health systems, and billing companies US-based agents who work aged AR, appeal denials inside the deadline, chase prior authorizations, and call patients about balances."
       description="Most uncollected healthcare revenue was never denied — it was never followed up, because in-house billing teams are sized for submission rather than pursuit. We work payer follow-up by aging bucket, appeal denials by reason code before the window closes, chase prior authorizations to determination, and handle patient balance conversations with the tone a medical bill requires. All under signed BAAs, documented in your own system."
       features={features}
       benefits={benefits}

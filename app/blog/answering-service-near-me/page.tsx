@@ -5,7 +5,7 @@ import { articleMeta } from "@/lib/seo-config";
 
 const title = "Answering Service Near Me: Does Location Matter?";
 const description =
-  "Whether a local answering service is actually better, the four things proximity genuinely buys you, and how to judge any provider.";
+  "Is an answering service near me actually better? The four things a local answering service really buys you, and how to judge any provider.";
 
 export const metadata: Metadata = {
   title,

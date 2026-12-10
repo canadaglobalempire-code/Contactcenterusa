@@ -280,7 +280,7 @@ export default function ManufacturingPage() {
       badge="Manufacturing Call Center Services"
       title="Manufacturing Call Center Services for Dealers and Distributors"
       titleHighlight="Manufacturing Call Center Services"
-      subtitle="US-based dealer support, warranty intake, order status, and after-hours plant coverage that keeps your network moving while your team stays focused on production."
+      subtitle="Our manufacturing call center services give your network US-based dealer support, warranty intake, order status, and after-hours plant coverage while your team stays focused on production."
       description="Manufacturing communication runs on precision — dealers need order answers, customers need product support, and plants need after-hours coverage that reaches the right on-call people. Our manufacturing call center services combine US-based agents trained on your products, ERP and CRM integrations, and documented escalation protocols so every call is handled the way your team would handle it."
       features={features}
       benefits={benefits}

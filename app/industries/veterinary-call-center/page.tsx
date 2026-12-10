@@ -293,9 +293,9 @@ export default function VeterinaryCallCenterPage() {
   return (
     <ServicePageTemplate
       badge="Veterinary Call Center"
-      title="Appointment & Emergency Coverage for Veterinary Practices"
-      titleHighlight="Veterinary Practices"
-      subtitle="Clinics, emergency hospitals, and multi-site groups use our US-based agents to catch overflow during clinic hours, cover after close, and route emergencies by their own written protocol."
+      title="Veterinary Call Center for Appointments & Emergency Coverage"
+      titleHighlight="Veterinary Call Center"
+      subtitle="Our veterinary call center gives clinics, emergency hospitals, and multi-site groups US-based agents who catch overflow during clinic hours, cover after close, and route emergencies by their own written protocol."
       description="Veterinary practices miss calls because the people answering the phone are the people restraining the patient. We provide overflow coverage during clinic hours and live answering after close, booking appointments directly in AVImark, Cornerstone, ezyVet, or Vetspire, capturing refill requests for your authorization, and routing emergencies strictly by the triage protocol you document — never by agent judgment."
       features={features}
       benefits={benefits}

@@ -293,9 +293,9 @@ export default function GamingEsportsPage() {
   return (
     <ServicePageTemplate
       badge="Gaming & Esports Support"
-      title="Player Support & Trust and Safety for the Gaming Industry"
-      titleHighlight="Gaming Industry"
-      subtitle="Studios, publishers, and esports platforms use our agents to absorb launch-week surge, run account recovery safely, resolve purchase disputes, and moderate their communities."
+      title="Gaming Player Support Outsourcing & Trust and Safety"
+      titleHighlight="Gaming Player Support Outsourcing"
+      subtitle="Our gaming player support team gives studios, publishers, and esports platforms agents who absorb launch-week surge, run account recovery safely, resolve purchase disputes, and moderate their communities."
       description="Player support is spiky, expert, and public. We staff against your release calendar so launch week does not build a backlog that outlives the patch, train agents on your title and its systems before they touch a queue, run account recovery strictly to your verification requirements, and moderate reports with the documentation an appeal process needs."
       features={features}
       benefits={benefits}

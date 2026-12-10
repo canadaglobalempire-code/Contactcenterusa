@@ -295,9 +295,9 @@ export default function PropertyManagementPage() {
   return (
     <ServicePageTemplate
       badge="Property Management Call Center"
-      title="Tenant, Resident & Maintenance Lines for Property Management"
-      titleHighlight="Property Management"
-      subtitle="Property managers, apartment communities, and HOAs use our US-based agents to triage after-hours emergencies, create work orders in their own software, and answer the leasing calls that fill vacant units."
+      title="Property Management Call Center for Tenant & Maintenance Lines"
+      titleHighlight="Property Management Call Center"
+      subtitle="Our property management call center gives property managers, apartment communities, and HOAs US-based agents who triage after-hours emergencies, create work orders in their own software, and answer the leasing calls that fill vacant units."
       description="Property management is an interruption business, and the calls that get answered are usually just the ones that rang at a convenient time. We answer all of them: triaging after-hours maintenance against your written emergency criteria, dispatching your on-call vendor when the rules call for it, creating the work order directly in AppFolio, Buildium, or Yardi, and booking leasing tours onto your calendar."
       features={features}
       benefits={benefits}

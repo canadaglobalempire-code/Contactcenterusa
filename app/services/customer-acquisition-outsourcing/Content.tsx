@@ -80,7 +80,7 @@ export function CustomerAcquisitionContent() {
                 Customer Acquisition <span className="text-red">Outsourcing</span> Services
               </h1>
               <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-white/70">
-                Turn prospects into loyal customers with targeted outbound campaigns, expert lead generation, and full-cycle sales support — all delivered by US-based professionals who represent your brand.
+                Our customer acquisition outsourcing turns prospects into loyal customers with targeted outbound campaigns, lead generation, and full-cycle sales support from US-based professionals who represent your brand.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-6">
                 <div className="flex items-center gap-2 text-sm text-white/60"><CheckCircle className="h-4 w-4 text-red" /> 35% More Qualified Leads</div>

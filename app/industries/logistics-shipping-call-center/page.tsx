@@ -294,7 +294,7 @@ export default function LogisticsPage() {
       badge="Logistics Call Center Services"
       title="Logistics and Shipping Call Center Services"
       titleHighlight="Shipping Call Center Services"
-      subtitle="24/7 dispatch coordination, shipment tracking, and delivery support that keeps your supply chain moving and your customers informed at every step."
+      subtitle="Our logistics call center provides 24/7 dispatch coordination, shipment tracking, and delivery support that keeps your supply chain moving and your customers informed at every step."
       description="Logistics operations demand precision, speed, and round-the-clock reliability. Our agents integrate directly with your TMS and carrier platforms to provide real-time tracking, coordinate dispatch, resolve delivery issues, and support your drivers — all from a team that understands the urgency and complexity of supply chain operations."
       features={features}
       benefits={benefits}

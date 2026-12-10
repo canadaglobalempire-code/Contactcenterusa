@@ -293,9 +293,9 @@ export default function RestaurantCallCenterPage() {
   return (
     <ServicePageTemplate
       badge="Restaurant Call Center"
-      title="Reservations & Catering Coverage for Restaurants"
-      titleHighlight="Restaurants"
-      subtitle="Independent restaurants and multi-unit groups use our US-based agents to catch overflow at peak service, book reservations live, and qualify the catering inquiries that arrive mid-rush."
+      title="Restaurant Call Center for Reservations & Catering"
+      titleHighlight="Restaurant Call Center"
+      subtitle="Our restaurant call center gives independent restaurants and multi-unit groups US-based agents who catch overflow at peak service, book reservations live, and qualify the catering inquiries that arrive mid-rush."
       description="Restaurant phones ring hardest exactly when the floor is busiest, and the two calls that ring out most — a Saturday reservation and a catering inquiry — are the two worth the most. We take overflow only, so your host keeps every call they can answer, booking live in OpenTable, Resy, SevenRooms, or Tock and routing qualified catering inquiries to your events team the same day."
       features={features}
       benefits={benefits}

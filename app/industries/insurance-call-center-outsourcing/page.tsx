@@ -289,7 +289,7 @@ export default function InsurancePage() {
       badge="Insurance Call Center Services"
       title="Insurance Call Center Outsourcing with US-Based Agents"
       titleHighlight="Insurance Call Center Outsourcing"
-      subtitle="Licensed agents, claims expertise, and enrollment surge capacity — everything your insurance organization needs to deliver outstanding policyholder experiences."
+      subtitle="Our insurance call center outsourcing gives your organization licensed agents, claims expertise, and enrollment surge capacity for a better policyholder experience."
       description="Insurance customers need clear answers, fast claims processing, and a human touch during stressful moments. Our licensed agents combine deep insurance knowledge with genuine empathy to handle claims intake, policy servicing, enrollment support, and retention outreach. We understand the regulatory landscape and build compliance into every interaction."
       features={features}
       benefits={benefits}

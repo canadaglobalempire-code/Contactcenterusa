@@ -295,7 +295,7 @@ export default function AutoDealershipBdcPage() {
       badge="Auto Dealership BDC"
       title="Outsourced Sales & Service BDC for Auto Dealerships"
       titleHighlight="Auto Dealerships"
-      subtitle="Dealerships and dealer groups use our US-based agents to answer internet leads within a minute, book service into real advisor capacity, return every missed call, and work the unsold list."
+      subtitle="Our outsourced BDC gives dealerships and dealer groups US-based agents who answer internet leads within a minute, book service into real advisor capacity, return every missed call, and work the unsold list."
       description="The BDC is the hardest department in the store to keep staffed, and performance slips quietly every time somebody leaves — while the lead bills stay the same. We run it as a service: internet leads answered within a minute by phone and text, service appointments booked into real advisor capacity in your DMS, every missed and abandoned call returned, and systematic follow-up on the unsold, aged, and equity lists nobody has time for."
       features={features}
       benefits={benefits}
