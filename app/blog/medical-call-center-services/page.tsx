@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Medical Call Center Services Guide (2026)";
+const title = "Medical Call Center Services Guide";
 const description =
   "Medical call center services — HIPAA-compliant patient scheduling, triage, and 24/7 answering for clinics and hospitals. Compare options & get a quote.";
 

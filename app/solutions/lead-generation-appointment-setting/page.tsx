@@ -3,7 +3,7 @@ import { ServiceSchema } from "@/components/shared/ServiceSchema";
 import Content from "./Content";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Appointment Setting Services | US-Based B2B SDR Teams";
+const title = "Best Appointment Setting Services | US-Based B2B SDRs";
 const description =
   "Outsourced appointment setting and B2B lead generation with US-based SDRs. Qualified meetings booked straight onto your reps' calendars. Get a quote.";
 

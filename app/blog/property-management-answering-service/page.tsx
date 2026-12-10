@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Property Management Answering Service (2026 Guide)";
+const title = "Property Management Answering Service Guide";
 const description =
-  "How a US-based property management answering service handles maintenance emergencies, lockouts, leasing calls and Fair Housing compliance — with 2026 pricing.";
+  "How a US-based property management answering service handles maintenance emergencies, lockouts, leasing calls and Fair Housing compliance — with pricing.";
 
 export const metadata: Metadata = {
   title,
@@ -71,8 +71,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/property-management-answering-service",
-              headline: "Property Management Answering Service (2026 Guide)",
-              description: "How a US-based property management answering service handles maintenance emergencies, lockouts, leasing calls and Fair Housing compliance, with 2026 pricing and property software integration.",
+              headline: "Property Management Answering Service Guide",
+              description: "How a US-based property management answering service handles maintenance emergencies, lockouts, leasing calls and Fair Housing compliance, with pricing and property software integration.",
               datePublished: "2026-08-20",
               dateModified: "2026-08-20",
               image: "https://contactcenterusa.com/images/cc-woman-typing.jpg",

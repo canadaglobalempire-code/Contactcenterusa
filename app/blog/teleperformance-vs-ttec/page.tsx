@@ -26,9 +26,9 @@ const faqs = [
   },
 ];
 
-const title = "Teleperformance vs TTEC: Full 2026 Comparison";
+const title = "Teleperformance vs TTEC: Full Comparison";
 const description =
-  "Teleperformance vs TTEC for 2026 — scale, delivery location, pricing, verticals and contract flexibility, plus which fits enterprise vs mid-market.";
+  "Teleperformance vs TTEC — scale, delivery location, pricing, verticals and contract flexibility, plus which fits enterprise vs mid-market.";
 
 export const metadata: Metadata = {
   title,
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
 export default function Page() {
   const schemas = generateBlogAEOSchema({
     slug: "teleperformance-vs-ttec",
-    headline: "Teleperformance vs TTEC: The 2026 Head-to-Head Comparison",
+    headline: "Teleperformance vs TTEC: The Head-to-Head Comparison",
     description:
       "A side-by-side comparison of Teleperformance and TTEC on scale, delivery, pricing, verticals, technology, and contract flexibility — plus where a US-based alternative fits.",
     datePublished: "2026-06-26",

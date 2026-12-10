@@ -74,7 +74,7 @@ export default function Page() {
               url: "https://contactcenterusa.com/blog/lawyer-answering-service",
               headline: "Lawyer Answering Service: Intake, Conflict Checks and the UPL Line",
               description:
-                "How law firms run 24/7 intake without crossing into legal advice, where conflict checks belong in the call, and what a lawyer answering service costs per signed case in 2026.",
+                "How law firms run 24/7 intake without crossing into legal advice, where conflict checks belong in the call, and what a lawyer answering service costs per signed case.",
               datePublished: "2026-08-21",
               dateModified: "2026-08-21",
               image: "https://contactcenterusa.com/images/cc-man-headset.jpg",

@@ -19,7 +19,7 @@ export default function Content() {
               HEAD-TO-HEAD COMPARISON
             </span>
             <h1 className="max-w-4xl text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
-              Teleperformance vs TTEC: The 2026 Head-to-Head Comparison
+              Teleperformance vs TTEC: The Head-to-Head Comparison
             </h1>
             <div className="mt-4 flex items-center gap-4 text-sm text-white/50">
               <span className="flex items-center gap-1"><Calendar className="h-4 w-4" /> June 2026</span>

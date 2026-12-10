@@ -1544,9 +1544,9 @@ function buildPost(seed: StateSeed): TrafficBlogPost {
 
   return {
     slug,
-    title: `Top 10 BPO Companies in ${state} (2026 Rankings)`,
-    h1: `Top 10 BPO Companies in ${state} (2026)`,
-    description: `The top 10 BPO companies in ${state} for 2026, ranked for US-based support, compliance and CX — plus ${state} call-recording consent rules.`,
+    title: `Top 10 BPO Companies in ${state}`,
+    h1: `Top 10 BPO Companies in ${state}`,
+    description: `The top 10 BPO companies in ${state}, ranked for US-based support, compliance and CX — plus ${state} call-recording consent rules.`,
     category: "Industry Rankings",
     readTime: "16 min read",
     datePublished: "2026-07-23",

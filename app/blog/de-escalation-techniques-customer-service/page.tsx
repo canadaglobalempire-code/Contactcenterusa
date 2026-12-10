@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Customer Service De-escalation Techniques (2026)";
+const title = "Customer Service De-escalation Techniques";
 const description =
   "De-escalation techniques for customer service teams — calm angry customers, defuse tension, and turn complaints into loyalty. Real scripts included.";
 

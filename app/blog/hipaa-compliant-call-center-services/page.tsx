@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "HIPAA-Compliant Call Center Services (2026)";
+const title = "HIPAA-Compliant Call Center Services";
 const description =
   "HIPAA-compliant call center services for healthcare — secure PHI handling, trained agents, and full compliance. Protect patients and get a quote.";
 
@@ -22,8 +22,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/hipaa-compliant-call-center-services",
-              headline: "HIPAA-Compliant Call Center Services: Complete 2026 Guide",
-              description: "Everything healthcare leaders need to know about HIPAA-compliant call centers — BAA requirements, safeguards, vendor checklist, cost, and 2026 compliance trends.",
+              headline: "HIPAA-Compliant Call Center Services: Complete Guide",
+              description: "Everything healthcare leaders need to know about HIPAA-compliant call centers — BAA requirements, safeguards, vendor checklist, cost, and compliance trends.",
               datePublished: "2026-04-23",
               image: "https://contactcenterusa.com/images/cc-agent-headset.jpg",
             })),

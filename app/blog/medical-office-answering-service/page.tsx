@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Medical Office Answering Service (2026 Guide)";
+const title = "Medical Office Answering Service Guide";
 const description =
   "How a medical office answering service cuts phone abandonment, verifies insurance at booking and separates overflow from on-call paging, plus HIPAA and costs.";
 
@@ -72,9 +72,9 @@ export default function Page() {
           __html: JSON.stringify(
             buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/medical-office-answering-service",
-              headline: "Medical Office Answering Service: A 2026 Buyer's Guide for Practices",
+              headline: "Medical Office Answering Service: A Buyer's Guide for Practices",
               description:
-                "How practices cut phone abandonment, verify insurance at booking, and separate front-desk overflow from on-call physician paging, with HIPAA requirements and 2026 costs.",
+                "How practices cut phone abandonment, verify insurance at booking, and separate front-desk overflow from on-call physician paging, with HIPAA requirements and costs.",
               datePublished: "2026-08-21",
               dateModified: "2026-08-21",
               image: "https://contactcenterusa.com/images/cc-woman-typing.jpg",

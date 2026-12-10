@@ -4,7 +4,7 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Best Insurance BPO Companies in USA (2026)";
+const title = "Best Insurance BPO Companies in USA";
 const description =
   "Compare insurance BPO providers by claims support, policyholder CX, compliance workflows, surge coverage, technology, and reporting.";
 
@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-15-insurance-bpo-companies-usa",
-              headline: "Top 15 Insurance BPO Companies in the USA (2026 Rankings)",
-              description: "Comprehensive ranking of the top insurance BPO companies in the USA for 2026, evaluated by regulatory compliance, claims processing expertise, technology maturity, and customer experience quality.",
+              headline: "Top 15 Insurance BPO Companies in the USA",
+              description: "Comprehensive ranking of the top insurance BPO companies in the USA, evaluated by regulatory compliance, claims processing expertise, technology maturity, and customer experience quality.",
               datePublished: "2026-04-10",
               dateModified: "2026-04-10",
               image: "https://contactcenterusa.com/images/cc-agent-focus.jpg",

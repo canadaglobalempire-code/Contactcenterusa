@@ -36,9 +36,9 @@ const companies = [
   { rank: 7, name: "TaskUs", description: "High-growth digital brands, trust & safety, and content moderation." },
 ];
 
-const title = "7 TTEC Alternatives for Mid-Market CX (2026)";
+const title = "7 TTEC Alternatives for Mid-Market CX";
 const description =
-  "Compare the 7 best TTEC alternatives for 2026 — delivery-first US providers without the consulting overhead, plus how to unpick a bundled TTEC engagement.";
+  "Compare the 7 best TTEC alternatives — delivery-first US providers without the consulting overhead, plus how to unpick a bundled TTEC engagement.";
 
 export const metadata: Metadata = {
   title,
@@ -50,9 +50,9 @@ export const metadata: Metadata = {
 export default function Page() {
   const schemas = generateBlogAEOSchema({
     slug: "ttec-alternatives",
-    headline: "TTEC Alternatives: 7 Better Options for Mid-Market (2026)",
+    headline: "TTEC Alternatives: 7 Better Options for Mid-Market",
     description:
-      "Looking for a TTEC alternative in 2026? Compare 7 outsourcing partners by CX quality, delivery location, contract flexibility, and cost.",
+      "Looking for a TTEC alternative? Compare 7 outsourcing partners by CX quality, delivery location, contract flexibility, and cost.",
     datePublished: "2026-06-26",
     keywords: ["ttec alternatives", "ttec competitors", "companies like ttec", "call center outsourcing"],
     faqs,

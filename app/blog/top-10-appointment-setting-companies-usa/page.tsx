@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "10 Best Appointment Setting Companies (2026)";
+const title = "10 Best Appointment Setting Companies";
 const description =
-  "Compare 10 US appointment setting companies by SDR quality, lead qualification, CRM fit, and qualified-meeting process. Updated for 2026.";
+  "Compare 10 US appointment setting companies by SDR quality, lead qualification, CRM fit, and qualified-meeting process.";
 
 export const metadata: Metadata = {
   title,
@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-appointment-setting-companies-usa",
-              headline: "Top 10 Appointment Setting Companies in USA (2026)",
-              description: "Comprehensive ranking of the best B2B appointment setting companies and outsourced appointment setters in the USA for 2026, evaluated by qualified meeting delivery, SDR quality, multichannel cadence execution, CRM integrations, and pipeline impact.",
+              headline: "Top 10 Appointment Setting Companies in USA",
+              description: "Comprehensive ranking of the best B2B appointment setting companies and outsourced appointment setters in the USA, evaluated by qualified meeting delivery, SDR quality, multichannel cadence execution, CRM integrations, and pipeline impact.",
               datePublished: "2026-04-21",
               dateModified: "2026-08-19",
               image: "https://contactcenterusa.com/images/cc-discussion.jpg",

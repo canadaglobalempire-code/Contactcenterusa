@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 Real Estate Call Center Companies USA (2026)";
+const title = "Top 10 Real Estate Call Center Companies USA";
 const description =
-  "The top 10 real estate call center companies in the USA for 2026, ranked by lead response, ISA services & pricing. Compare and get a quote.";
+  "The top 10 real estate call center companies in the USA, ranked by lead response, ISA services & pricing. Compare and get a quote.";
 
 export const metadata: Metadata = {
   title,
@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-real-estate-call-center-companies-usa",
-              headline: "Top 10 Real Estate Call Center Companies in USA (2026)",
-              description: "Comprehensive ranking of the best real estate call center companies in the USA for 2026, evaluated by ISA quality, lead qualification, CRM integration, motivated seller outreach, and realtor satisfaction.",
+              headline: "Top 10 Real Estate Call Center Companies in USA",
+              description: "Comprehensive ranking of the best real estate call center companies in the USA, evaluated by ISA quality, lead qualification, CRM integration, motivated seller outreach, and realtor satisfaction.",
               datePublished: "2026-04-19",
               dateModified: "2026-04-19",
               image: "https://contactcenterusa.com/images/cc-discussion.jpg",

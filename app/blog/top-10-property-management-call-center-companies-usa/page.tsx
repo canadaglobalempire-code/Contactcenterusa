@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 Property Management Call Center Companies (2026)";
+const title = "Top 10 Property Management Call Center Companies";
 const description =
-  "Compare the top 10 property management call center companies for 2026 — ranked by maintenance dispatch, leasing support & pricing. Get a quote.";
+  "Compare the top 10 property management call center companies — ranked by maintenance dispatch, leasing support & pricing. Get a quote.";
 
 export const metadata: Metadata = {
   title,
@@ -74,8 +74,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-property-management-call-center-companies-usa",
-              headline: "Top 10 Property Management Call Center Companies in USA (2026)",
-              description: "Comprehensive 2026 ranking of the best property management call center companies in the USA — evaluated on PMS integrations, tenant emergency triage, leasing conversion, bilingual coverage, and after-hours availability.",
+              headline: "Top 10 Property Management Call Center Companies in USA",
+              description: "Comprehensive ranking of the best property management call center companies in the USA — evaluated on PMS integrations, tenant emergency triage, leasing conversion, bilingual coverage, and after-hours availability.",
               datePublished: "2026-04-29",
               dateModified: "2026-04-29",
               image: "https://contactcenterusa.com/images/cc-agent-headset.jpg",

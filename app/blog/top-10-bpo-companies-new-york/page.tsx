@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 BPO Companies in New York (2026)";
+const title = "Top 10 BPO Companies in New York";
 const description =
-  "Compare the top 10 BPO companies in New York for 2026 — ranked by service quality, finance/CX expertise, scalability & cost. Find your partner.";
+  "Compare the top 10 BPO companies in New York — ranked by service quality, finance/CX expertise, scalability & cost. Find your partner.";
 
 export const metadata: Metadata = {
   title,
@@ -72,8 +72,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-bpo-companies-new-york",
-              headline: "Top 10 BPO Companies in New York (2026 Rankings)",
-              description: "Comprehensive 2026 ranking of the top 10 BPO companies in New York — evaluated on Manhattan, Buffalo, Rochester, and Albany delivery, Wall Street financial services experience, multilingual coverage, and NYS DFS 23 NYCRR Part 500 + SHIELD Act compliance.",
+              headline: "Top 10 BPO Companies in New York",
+              description: "Comprehensive ranking of the top 10 BPO companies in New York — evaluated on Manhattan, Buffalo, Rochester, and Albany delivery, Wall Street financial services experience, multilingual coverage, and NYS DFS 23 NYCRR Part 500 + SHIELD Act compliance.",
               datePublished: "2026-04-29",
               dateModified: "2026-04-29",
               image: "https://contactcenterusa.com/images/cc-management.jpg",

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "7 Teleperformance Alternatives for Mid-Market CX (2026)";
+const title = "7 Teleperformance Alternatives for Mid-Market CX";
 const description =
   "Compare flexible Teleperformance competitors for US-based support, omnichannel CX, contract fit, migration planning, and service quality.";
 
@@ -22,8 +22,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/teleperformance-alternatives",
-              headline: "Teleperformance Alternatives: 7 Better Options for Mid-Market (2026)",
-              description: "Looking for a Teleperformance alternative in 2026? Compare 7 outsourcing partners by CX quality, service model, contract fit, and migration readiness.",
+              headline: "Teleperformance Alternatives: 7 Better Options for Mid-Market",
+              description: "Looking for a Teleperformance alternative? Compare 7 outsourcing partners by CX quality, service model, contract fit, and migration readiness.",
               datePublished: "2026-04-23",
               image: "https://contactcenterusa.com/images/cc-team-huddle.jpg",
             })),

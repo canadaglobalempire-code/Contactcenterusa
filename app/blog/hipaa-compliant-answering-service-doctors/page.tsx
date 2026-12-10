@@ -38,7 +38,7 @@ const FAQS = [
   },
 ];
 
-const title = "HIPAA Answering Service for Doctors (2026)";
+const title = "HIPAA Answering Service for Doctors";
 const description =
   "A HIPAA-compliant answering service for doctors and medical offices — secure patient messaging, 24/7 coverage, and signed BAAs. Get a free quote.";
 
@@ -71,8 +71,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/hipaa-compliant-answering-service-doctors",
-              headline: "HIPAA-Compliant Answering Service for Doctors: BAA, PHI, Triage & Cost (2026 Guide)",
-              description: "Practical 2026 buyer guide to HIPAA-compliant answering services for medical practices: BAA must-haves, PHI handling, nurse triage vs message-only, EHR integration, OCR risk, and real pricing.",
+              headline: "HIPAA-Compliant Answering Service for Doctors: BAA, PHI, Triage & Cost Guide",
+              description: "Practical buyer guide to HIPAA-compliant answering services for medical practices: BAA must-haves, PHI handling, nurse triage vs message-only, EHR integration, OCR risk, and real pricing.",
               datePublished: "2026-04-29",
               dateModified: "2026-04-29",
               image: "https://contactcenterusa.com/images/cc-agent-headset.jpg",

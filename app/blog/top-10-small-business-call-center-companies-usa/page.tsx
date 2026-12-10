@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 Small Business Call Center Companies (2026)";
+const title = "Top 10 Small Business Call Center Companies";
 const description =
-  "The top 10 small business call center companies for 2026, ranked by affordability, flexibility & no-contract plans. Compare US providers and get a quote.";
+  "The top 10 small business call center companies, ranked by affordability, flexibility & no-contract plans. Compare US providers and get a quote.";
 
 export const metadata: Metadata = {
   title,
@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-small-business-call-center-companies-usa",
-              headline: "Top 10 Small Business Call Center Companies in USA (2026)",
-              description: "Comprehensive 2026 ranking of the best small business call center companies and small business answering services in the USA. Evaluated by affordability, no-minimum contracts, 24/7 coverage, pay-as-you-go pricing, English-only US agents, and SMB-friendly features for startups, entrepreneurs, and growing small businesses.",
+              headline: "Top 10 Small Business Call Center Companies in USA",
+              description: "Comprehensive ranking of the best small business call center companies and small business answering services in the USA. Evaluated by affordability, no-minimum contracts, 24/7 coverage, pay-as-you-go pricing, English-only US agents, and SMB-friendly features for startups, entrepreneurs, and growing small businesses.",
               datePublished: "2026-04-21",
               dateModified: "2026-04-21",
               image: "https://contactcenterusa.com/images/cc-agent-smile.jpg",

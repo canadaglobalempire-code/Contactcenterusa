@@ -74,7 +74,7 @@ export default function Page() {
               url: "https://contactcenterusa.com/blog/bilingual-answering-service",
               headline: "Bilingual Answering Service: Native vs Translated Coverage",
               description:
-                "Why a Spanish menu option is not a bilingual answering service, what native-speaker coverage costs in 2026, and how to test whether a provider staffs bilingual agents overnight.",
+                "Why a Spanish menu option is not a bilingual answering service, what native-speaker coverage costs, and how to test whether a provider staffs bilingual agents overnight.",
               datePublished: "2026-08-21",
               dateModified: "2026-08-21",
               image: "https://contactcenterusa.com/images/cc-diverse-team.jpg",

@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 BPO Companies in Florida (2026)";
+const title = "Top 10 BPO Companies in Florida";
 const description =
-  "Compare the top 10 BPO companies in Florida for 2026 — ranked by service quality, multilingual support, scalability & cost. Find your partner.";
+  "Compare the top 10 BPO companies in Florida — ranked by service quality, multilingual support, scalability & cost. Find your partner.";
 
 export const metadata: Metadata = {
   title,
@@ -74,8 +74,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-bpo-companies-florida",
-              headline: "Top 10 BPO Companies in Florida (2026 Rankings)",
-              description: "Comprehensive 2026 ranking of the best BPO and call center outsourcing companies serving Florida — evaluated on FTSA (Florida Telephone Solicitation Act) compliance, FIPA breach-notification readiness, hurricane disaster-recovery infrastructure, premium vertical experience (insurance, tourism, healthcare, fintech, cruise lines), and Spanish bilingual coverage for Miami, Orlando, Tampa, Jacksonville, and Fort Lauderdale.",
+              headline: "Top 10 BPO Companies in Florida",
+              description: "Comprehensive ranking of the best BPO and call center outsourcing companies serving Florida — evaluated on FTSA (Florida Telephone Solicitation Act) compliance, FIPA breach-notification readiness, hurricane disaster-recovery infrastructure, premium vertical experience (insurance, tourism, healthcare, fintech, cruise lines), and Spanish bilingual coverage for Miami, Orlando, Tampa, Jacksonville, and Fort Lauderdale.",
               datePublished: "2026-04-29",
               dateModified: "2026-04-29",
               image: "https://contactcenterusa.com/images/cc-discussion.jpg",

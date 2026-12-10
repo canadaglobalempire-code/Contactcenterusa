@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Nearshore Call Center Outsourcing Guide (2026)";
+const title = "Nearshore Call Center Outsourcing Guide";
 const description =
-  "Nearshore call center outsourcing in 2026 — costs, time-zone and bilingual advantages, and top locations vs offshore. Find the right fit.";
+  "Nearshore call center outsourcing — costs, time-zone and bilingual advantages, and top locations vs offshore. Find the right fit.";
 
 export const metadata: Metadata = {
   title,

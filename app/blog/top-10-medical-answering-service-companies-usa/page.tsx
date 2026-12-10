@@ -39,9 +39,9 @@ const FAQS = [
   },
 ];
 
-const title = "Top 10 Medical Answering Service Companies (2026)";
+const title = "Top 10 Medical Answering Service Companies";
 const description =
-  "The top 10 medical answering service companies for 2026, ranked by HIPAA compliance, 24/7 triage & pricing. Compare US providers and get a quote.";
+  "The top 10 medical answering service companies, ranked by HIPAA compliance, 24/7 triage & pricing. Compare US providers and get a quote.";
 
 export const metadata: Metadata = {
   title,
@@ -72,8 +72,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-medical-answering-service-companies-usa",
-              headline: "Top 10 Medical Answering Service Companies in USA (2026)",
-              description: "Comprehensive ranking of the best HIPAA-compliant US-based medical answering service companies for 2026, evaluated by BAA terms, live RN triage, EHR integration, encrypted on-call dispatch, and OCR-audit readiness.",
+              headline: "Top 10 Medical Answering Service Companies in USA",
+              description: "Comprehensive ranking of the best HIPAA-compliant US-based medical answering service companies, evaluated by BAA terms, live RN triage, EHR integration, encrypted on-call dispatch, and OCR-audit readiness.",
               datePublished: "2026-04-29",
               dateModified: "2026-04-29",
               image: "https://contactcenterusa.com/images/cc-agent-headset.jpg",

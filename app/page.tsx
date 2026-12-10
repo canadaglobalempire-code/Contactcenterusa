@@ -16,7 +16,7 @@ import { BlogSection } from "@/components/sections/BlogSection";
 import { CTASection } from "@/components/sections/CTASection";
 
 export const metadata: Metadata = {
-  title: "US-Based Call Center Services | Contact Center USA",
+  title: "Best US-Based Call Center Services | Contact Center USA",
   description:
     "US-based call center services with American agents for inbound support, outbound calls, customer service, tech support and live chat. Get a free quote today.",
   keywords: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/" },
   openGraph: {
-    title: "US-Based Call Center Services | Contact Center USA",
+    title: "Best US-Based Call Center Services | Contact Center USA",
     description:
       "US-based call center services for inbound support, outbound sales, customer care, technical support, live chat, and lead response.",
     url: "/",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "US-Based Call Center Services | Contact Center USA",
+    title: "Best US-Based Call Center Services | Contact Center USA",
     description:
       "US-based call center services for inbound support, outbound sales, customer care, technical support, live chat, and lead response.",
   },

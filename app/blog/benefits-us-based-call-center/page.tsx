@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Benefits of US-Based Call Centers (2026)";
+const title = "Benefits of US-Based Call Centers";
 const description =
   "The benefits of a US-based call center: native-English agents, data security, time-zone coverage, and stronger CX. See if onshore is right for you.";
 

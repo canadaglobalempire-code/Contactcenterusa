@@ -4,7 +4,7 @@ import { ServicePageTemplate } from "@/components/shared/ServicePageTemplate";
 import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Healthcare Call Center Services | HIPAA-Compliant US Agents";
+const title = "Top Healthcare Call Center Services | HIPAA-Compliant";
 const description =
   "HIPAA-compliant healthcare call center services with US-based agents. Patient scheduling, insurance verification and after-hours triage. Get a quote.";
 
@@ -287,7 +287,7 @@ const relatedServices = [
     href: "/solutions/multilingual-call-center-services",
   },
   {
-    title: "Top 15 Healthcare BPO Companies (2026)",
+    title: "Top 15 Healthcare BPO Companies",
     desc: "See our ranked guide to the best healthcare BPO companies in the USA.",
     href: "/blog/top-15-healthcare-bpo-companies-usa",
   },

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Virtual Receptionist for Real Estate Investors (2026)";
+const title = "Virtual Receptionist for Real Estate Investors";
 const description =
   "A US-based virtual receptionist for real estate investors — answer seller leads 24/7, screen calls, and book more deals. Get a free quote.";
 

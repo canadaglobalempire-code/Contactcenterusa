@@ -7,7 +7,7 @@ import { ArrowRight, Clock } from "lucide-react";
 
 const posts = [
   {
-    title: "Call Center Outsourcing Cost Per Hour: 2026 Rates",
+    title: "Call Center Outsourcing Cost Per Hour: Rates",
     excerpt:
       "See US, nearshore, and offshore hourly benchmarks, hidden fees, and pricing models before you request a quote.",
     image: "/images/hero-agent-2.jpg",
@@ -27,7 +27,7 @@ const posts = [
   {
     title: "HVAC & Home Services Call Center Companies",
     excerpt:
-      "Compare HVAC, plumbing, electrical, roofing, locksmith, and home services call center partners for 2026.",
+      "Compare HVAC, plumbing, electrical, roofing, locksmith, and home services call center partners.",
     image: "/images/agent-focused.jpg",
     category: "Industry Ranking",
     readTime: "18 min read",

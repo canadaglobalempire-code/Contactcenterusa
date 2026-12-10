@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 BPO Companies in Illinois (2026)";
+const title = "Top 10 BPO Companies in Illinois";
 const description =
-  "Compare the top 10 BPO companies in Illinois for 2026 — ranked by service quality, technology, compliance & cost. Find your outsourcing partner.";
+  "Compare the top 10 BPO companies in Illinois — ranked by service quality, technology, compliance & cost. Find your outsourcing partner.";
 
 export const metadata: Metadata = {
   title,
@@ -74,8 +74,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-bpo-companies-illinois",
-              headline: "Top 10 BPO Companies in Illinois (2026 Rankings)",
-              description: "Comprehensive 2026 ranking of the best BPO and call center outsourcing companies serving Illinois — evaluated on BIPA (740 ILCS 14) biometric consent, ICRAA collections licensing, IL-PIPA breach readiness, insurance and healthcare vertical depth, Chicago Central Time alignment, and Spanish + Polish multilingual coverage for Chicago, Naperville, Aurora, Joliet, Rockford, Springfield, and Peoria.",
+              headline: "Top 10 BPO Companies in Illinois",
+              description: "Comprehensive ranking of the best BPO and call center outsourcing companies serving Illinois — evaluated on BIPA (740 ILCS 14) biometric consent, ICRAA collections licensing, IL-PIPA breach readiness, insurance and healthcare vertical depth, Chicago Central Time alignment, and Spanish + Polish multilingual coverage for Chicago, Naperville, Aurora, Joliet, Rockford, Springfield, and Peoria.",
               datePublished: "2026-04-29",
               dateModified: "2026-04-29",
               image: "https://contactcenterusa.com/images/cc-team-huddle.jpg",

@@ -1773,7 +1773,7 @@ function buildPost(seed: CitySeed): TrafficBlogPost {
 
   return {
     slug: seed.slug,
-    title: `Answering Service in ${city}: 2026 Buyer's Guide`,
+    title: `Answering Service in ${city}: Buyer's Guide`,
     h1: `Answering Service in ${city}, ${seed.stateAbbr}`,
     description: `What a US-based answering service costs in ${city}, the ${state} call-recording rule that applies, and how to judge coverage against local call patterns.`,
     category: "Buyer's Guide",

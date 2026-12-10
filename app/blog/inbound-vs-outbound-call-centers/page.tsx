@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Inbound vs Outbound Call Centers Explained (2026)";
+const title = "Inbound vs Outbound Call Centers Explained";
 const description =
-  "Inbound vs outbound call centers — the difference, use cases, and which your business needs. A clear 2026 guide with examples. Get a quote.";
+  "Inbound vs outbound call centers — the difference, use cases, and which your business needs. A clear guide with examples. Get a quote.";
 
 export const metadata: Metadata = {
   title,

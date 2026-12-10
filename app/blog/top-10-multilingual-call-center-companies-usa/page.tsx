@@ -4,7 +4,7 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Best Multilingual Call Center Companies in USA (2026)";
+const title = "Best Multilingual Call Center Companies in USA";
 const description =
   "Compare bilingual and multilingual call center providers for US brands, including Spanish support, language coverage, compliance, and CX fit.";
 
@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-multilingual-call-center-companies-usa",
-              headline: "Top 10 Multilingual Call Center Companies in USA (2026)",
-              description: "Comprehensive ranking of the best multilingual call center companies in the USA for 2026, evaluated by bilingual agent quality, language coverage, Hispanic market reach, compliance, and client outcomes.",
+              headline: "Top 10 Multilingual Call Center Companies in USA",
+              description: "Comprehensive ranking of the best multilingual call center companies in the USA, evaluated by bilingual agent quality, language coverage, Hispanic market reach, compliance, and client outcomes.",
               datePublished: "2026-04-19",
               dateModified: "2026-04-19",
               image: "https://contactcenterusa.com/images/cc-diverse-team.jpg",

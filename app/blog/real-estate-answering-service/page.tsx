@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Real Estate Answering Service: Speed-to-Lead in 2026";
+const title = "Real Estate Answering Service: Speed-to-Lead";
 const description =
   "How a US-based real estate answering service captures Zillow and portal leads in under five minutes, books showings live, and routes to Follow Up Boss, kvCORE.";
 
@@ -71,7 +71,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/real-estate-answering-service",
-              headline: "Real Estate Answering Service: Speed-to-Lead in 2026",
+              headline: "Real Estate Answering Service: Speed-to-Lead",
               description: "How a US-based real estate answering service captures portal leads in under five minutes, books showings live, and routes into Follow Up Boss, kvCORE and BoomTown.",
               datePublished: "2026-08-20",
               dateModified: "2026-08-20",

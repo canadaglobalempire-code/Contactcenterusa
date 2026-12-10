@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Answering Service Appointment Scheduling (2026 Guide)";
+const title = "Answering Service Appointment Scheduling Guide";
 const description =
-  "How answering service appointment scheduling works, the calendar rules that prevent double-booking, SMS reminder flows that cut no-shows, and 2026 per-booking.";
+  "How answering service appointment scheduling works, the calendar rules that prevent double-booking, SMS reminder flows that cut no-shows, and per-booking pricing.";
 
 export const metadata: Metadata = {
   title,
@@ -71,8 +71,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/answering-service-appointment-scheduling",
-              headline: "Answering Service Appointment Scheduling (2026 Guide)",
-              description: "How answering service appointment scheduling works, the calendar rules that prevent double-booking, SMS reminder flows that cut no-shows, and 2026 per-booking.",
+              headline: "Answering Service Appointment Scheduling Guide",
+              description: "How answering service appointment scheduling works, the calendar rules that prevent double-booking, SMS reminder flows that cut no-shows, and per-booking pricing.",
               datePublished: "2026-08-20",
               dateModified: "2026-08-20",
               image: "https://contactcenterusa.com/images/cc-woman-headset.jpg",

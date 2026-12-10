@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 BPO Companies in Texas (2026)";
+const title = "Top 10 BPO Companies in Texas";
 const description =
-  "Compare the top 10 BPO companies in Texas for 2026 — ranked by service quality, bilingual support, scalability & cost. Find your outsourcing partner.";
+  "Compare the top 10 BPO companies in Texas — ranked by service quality, bilingual support, scalability & cost. Find your outsourcing partner.";
 
 export const metadata: Metadata = {
   title,
@@ -72,8 +72,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-bpo-companies-texas",
-              headline: "Top 10 BPO Companies in Texas (2026 Rankings)",
-              description: "Comprehensive 2026 ranking of the top 10 BPO companies in Texas — evaluated on Dallas, Houston, Austin, and San Antonio delivery, Spanish-bilingual coverage, vertical depth in energy, healthcare, SaaS, real estate, and insurance, and Texas-specific TCPA + TTSA compliance.",
+              headline: "Top 10 BPO Companies in Texas",
+              description: "Comprehensive ranking of the top 10 BPO companies in Texas — evaluated on Dallas, Houston, Austin, and San Antonio delivery, Spanish-bilingual coverage, vertical depth in energy, healthcare, SaaS, real estate, and insurance, and Texas-specific TCPA + TTSA compliance.",
               datePublished: "2026-04-29",
               dateModified: "2026-04-29",
               image: "https://contactcenterusa.com/images/cc-team-meeting.jpg",

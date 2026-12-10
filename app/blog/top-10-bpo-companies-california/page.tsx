@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 BPO Companies in California (2026)";
+const title = "Top 10 BPO Companies in California";
 const description =
-  "Compare the top 10 BPO companies in California for 2026 — ranked by CX quality, bilingual support, technology & pricing. Find your outsourcing partner.";
+  "Compare the top 10 BPO companies in California — ranked by CX quality, bilingual support, technology & pricing. Find your outsourcing partner.";
 
 export const metadata: Metadata = {
   title,
@@ -74,8 +74,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-bpo-companies-california",
-              headline: "Top 10 BPO Companies in California (2026 Rankings)",
-              description: "Comprehensive 2026 ranking of the best BPO and call center outsourcing companies serving California — evaluated on CIPA two-party recording compliance, CCPA / CPRA data handling, AB-5 employee classification, premium vertical experience (SaaS, biotech, entertainment, fintech), and Spanish bilingual coverage for Los Angeles, San Francisco, San Diego, San Jose, and Sacramento.",
+              headline: "Top 10 BPO Companies in California",
+              description: "Comprehensive ranking of the best BPO and call center outsourcing companies serving California — evaluated on CIPA two-party recording compliance, CCPA / CPRA data handling, AB-5 employee classification, premium vertical experience (SaaS, biotech, entertainment, fintech), and Spanish bilingual coverage for Los Angeles, San Francisco, San Diego, San Jose, and Sacramento.",
               datePublished: "2026-04-29",
               dateModified: "2026-04-29",
               image: "https://contactcenterusa.com/images/cc-management.jpg",

@@ -36,9 +36,9 @@ const companies = [
   { rank: 7, name: "TaskUs", description: "High-growth digital brands, trust & safety, and content moderation." },
 ];
 
-const title = "7 Alorica Alternatives for US-Based CX (2026)";
+const title = "7 Alorica Alternatives for US-Based CX";
 const description =
-  "Compare the 7 best Alorica alternatives for 2026 — 100% US-based delivery, no enterprise minimums, month-to-month contracts, and a 60-90 day switching plan.";
+  "Compare the 7 best Alorica alternatives — 100% US-based delivery, no enterprise minimums, month-to-month contracts, and a 60-90 day switching plan.";
 
 export const metadata: Metadata = {
   title,
@@ -50,9 +50,9 @@ export const metadata: Metadata = {
 export default function Page() {
   const schemas = generateBlogAEOSchema({
     slug: "alorica-alternatives",
-    headline: "Alorica Alternatives: 7 Better Options for US-Based CX (2026)",
+    headline: "Alorica Alternatives: 7 Better Options for US-Based CX",
     description:
-      "Looking for an Alorica alternative in 2026? Compare 7 outsourcing partners by CX quality, onshore delivery, contract flexibility, and mid-market fit.",
+      "Looking for an Alorica alternative? Compare 7 outsourcing partners by CX quality, onshore delivery, contract flexibility, and mid-market fit.",
     datePublished: "2026-06-26",
     keywords: ["alorica alternatives", "alorica competitors", "companies like alorica", "call center outsourcing"],
     faqs,

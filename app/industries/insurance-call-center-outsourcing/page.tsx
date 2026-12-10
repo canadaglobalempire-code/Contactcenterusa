@@ -277,7 +277,7 @@ const relatedServices = [
     href: "/solutions/customer-service-outsourcing",
   },
   {
-    title: "Top 15 Insurance BPO Companies (2026)",
+    title: "Top 15 Insurance BPO Companies",
     desc: "Compare the best insurance BPO providers in the USA in our ranked buyer's guide.",
     href: "/blog/top-15-insurance-bpo-companies-usa",
   },

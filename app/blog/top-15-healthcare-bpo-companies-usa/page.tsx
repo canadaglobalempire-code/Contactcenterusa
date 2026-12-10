@@ -4,7 +4,7 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Healthcare BPO in the USA: Top 15 Companies (2026)";
+const title = "Healthcare BPO in the USA: Top 15 Companies";
 const description =
   "Compare 15 providers of healthcare BPO in the USA by HIPAA readiness, patient support workflows, scheduling capability, technology fit and CX quality.";
 
@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-15-healthcare-bpo-companies-usa",
-              headline: "Top 15 Healthcare BPO Companies in the USA (2026 Rankings)",
-              description: "Comprehensive ranking of the best healthcare BPO companies in the USA for 2026, evaluated by HIPAA compliance, patient experience, technology, and operational excellence.",
+              headline: "Top 15 Healthcare BPO Companies in the USA",
+              description: "Comprehensive ranking of the best healthcare BPO companies in the USA, evaluated by HIPAA compliance, patient experience, technology, and operational excellence.",
               datePublished: "2026-03-15",
               dateModified: "2026-04-10",
               image: "https://contactcenterusa.com/images/cc-team-meeting.jpg",

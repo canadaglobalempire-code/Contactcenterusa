@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 Inbound Call Center Companies USA (2026)";
+const title = "Top 10 Inbound Call Center Companies USA";
 const description =
-  "Compare the top 10 inbound call center companies in the USA for 2026 — ranked by answer speed, CSAT, channels & pricing. Get a free quote.";
+  "Compare the top 10 inbound call center companies in the USA — ranked by answer speed, CSAT, channels & pricing. Get a free quote.";
 
 export const metadata: Metadata = {
   title,
@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-inbound-call-center-companies-usa",
-              headline: "Top 10 Inbound Call Center Companies in USA (2026)",
-              description: "Comprehensive ranking of the best inbound call center companies in the USA for 2026, evaluated by 24/7 live agent coverage, FCR, CSAT, omnichannel inbound capability, and client satisfaction.",
+              headline: "Top 10 Inbound Call Center Companies in USA",
+              description: "Comprehensive ranking of the best inbound call center companies in the USA, evaluated by 24/7 live agent coverage, FCR, CSAT, omnichannel inbound capability, and client satisfaction.",
               datePublished: "2026-04-19",
               dateModified: "2026-04-19",
               image: "https://contactcenterusa.com/images/cc-agent-headset.jpg",

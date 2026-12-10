@@ -5,7 +5,7 @@ import type { SEOPattern } from "@/components/shared/SEOContentSection";
 import Content from "./Content";
 import { pageMeta } from "@/lib/seo-config";
 
-const title = "Customer Service Outsourcing | US-Based Support Agents";
+const title = "Best Customer Service Outsourcing | US-Based Support Agents";
 const description =
   "US-based customer service outsourcing for phone, email, chat and social: outsourced customer support by American agents, 24/7 coverage, no long contracts.";
 

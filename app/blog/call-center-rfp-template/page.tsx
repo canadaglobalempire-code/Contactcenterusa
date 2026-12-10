@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Call Center RFP Template & Checklist (2026)";
+const title = "Call Center RFP Template & Checklist";
 const description =
   "A free call center RFP template and checklist — the exact questions, scoring criteria, and SLAs to include so you choose the right BPO partner.";
 
@@ -22,7 +22,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/call-center-rfp-template",
-              headline: "How to Write a Call Center RFP (Free Template + Checklist) — 2026",
+              headline: "How to Write a Call Center RFP (Free Template + Checklist)",
               description: "Write a call center RFP that gets apples-to-apples vendor proposals. Free template, scoring rubric, and top buyer questions.",
               datePublished: "2026-04-23",
               image: "https://contactcenterusa.com/images/cc-team-plan.jpg",

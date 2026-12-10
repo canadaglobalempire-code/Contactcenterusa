@@ -356,7 +356,7 @@ export default function HowToChooseCallCenterPartnerContent() {
                   <ul className="space-y-3">
                     <li>
                       <Link href="/blog/call-center-outsourcing-cost" className="text-sm text-gray-600 hover:text-red transition-colors">
-                        Call Center Outsourcing Cost: Complete 2026 Guide
+                        Call Center Outsourcing Cost: Complete Guide
                       </Link>
                     </li>
                     <li>

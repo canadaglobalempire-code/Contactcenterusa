@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-customer-service-outsourcing-companies-usa",
-              headline: "Top 10 Customer Service Outsourcing Companies in USA (2026)",
-              description: "Comprehensive ranking of the best customer service outsourcing companies in the USA for 2026, evaluated by CX quality, technology, scalability, omnichannel coverage, and client satisfaction.",
+              headline: "Top 10 Customer Service Outsourcing Companies in USA",
+              description: "Comprehensive ranking of the best customer service outsourcing companies in the USA, evaluated by CX quality, technology, scalability, omnichannel coverage, and client satisfaction.",
               datePublished: "2026-04-19",
               dateModified: "2026-04-19",
               image: "https://contactcenterusa.com/images/cc-agent-smile.jpg",

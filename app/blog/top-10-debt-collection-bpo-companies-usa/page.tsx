@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-debt-collection-bpo-companies-usa",
-              headline: "Top 10 Debt Collection BPO Companies in USA (2026 Rankings)",
-              description: "Comprehensive ranking of the best debt collection BPO companies in the USA for 2026, evaluated by FDCPA compliance, recovery rates, technology, and client satisfaction.",
+              headline: "Top 10 Debt Collection BPO Companies in USA",
+              description: "Comprehensive ranking of the best debt collection BPO companies in the USA, evaluated by FDCPA compliance, recovery rates, technology, and client satisfaction.",
               datePublished: "2026-04-19",
               dateModified: "2026-04-19",
               image: "https://contactcenterusa.com/images/cc-management.jpg",

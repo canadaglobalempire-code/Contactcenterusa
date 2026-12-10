@@ -23,7 +23,7 @@ export default function Content() {
               COST COMPARISON
             </span>
             <h1 className="max-w-4xl text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
-              In-House vs Outsourced Call Center: True Cost Comparison (2026)
+              In-House vs Outsourced Call Center: True Cost Comparison
             </h1>
             <div className="mt-4 flex items-center gap-4 text-sm text-white/50">
               <span className="flex items-center gap-1">

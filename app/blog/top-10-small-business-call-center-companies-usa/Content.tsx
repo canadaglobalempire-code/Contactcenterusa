@@ -258,7 +258,7 @@ export default function Top10SmallBusinessCallCenterContent() {
           <div className="mb-6" />
           <span className="inline-block rounded-full bg-red px-3 py-1 text-xs font-semibold text-white mb-5">Industry Rankings</span>
           <h1 className="max-w-4xl text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
-            Top 10 Small Business Call Center Companies in USA (2026)
+            Top 10 Small Business Call Center Companies in USA
           </h1>
           <p className="mt-4 max-w-3xl text-base text-white/70 sm:text-lg">
             The best <strong>call center services for small business</strong> in 2026 — ranked by affordability, 24/7 coverage, no-minimum contracts, pay-as-you-go pricing, and US-based agent quality for entrepreneurs, solo founders, startups, and growing SMBs.

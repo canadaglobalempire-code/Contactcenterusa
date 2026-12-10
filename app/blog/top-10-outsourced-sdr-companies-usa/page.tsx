@@ -39,9 +39,9 @@ const FAQS = [
   },
 ];
 
-const title = "Top 10 Outsourced SDR Companies in the USA (2026)";
+const title = "Top 10 Outsourced SDR Companies in the USA";
 const description =
-  "Compare the top 10 outsourced SDR companies in the USA for 2026 — ranked by pipeline quality, booked meetings & pricing. Get a free quote.";
+  "Compare the top 10 outsourced SDR companies in the USA — ranked by pipeline quality, booked meetings & pricing. Get a free quote.";
 
 export const metadata: Metadata = {
   title,
@@ -72,8 +72,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-outsourced-sdr-companies-usa",
-              headline: "Top 10 Outsourced SDR Companies in USA (2026)",
-              description: "Comprehensive ranking of the best outsourced SDR companies in the USA for 2026, evaluated on cadence sophistication, US-based SDR talent, sales engagement stack fluency, ICP work, and qualified-meeting accept rates.",
+              headline: "Top 10 Outsourced SDR Companies in USA",
+              description: "Comprehensive ranking of the best outsourced SDR companies in the USA, evaluated on cadence sophistication, US-based SDR talent, sales engagement stack fluency, ICP work, and qualified-meeting accept rates.",
               datePublished: "2026-04-29",
               dateModified: "2026-04-29",
               image: "https://contactcenterusa.com/images/cc-agent-focus.jpg",

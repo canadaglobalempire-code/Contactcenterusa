@@ -5,7 +5,7 @@ import { articleMeta } from "@/lib/seo-config";
 
 const title = "24 Hour Answering Service: How to Verify It's Real";
 const description =
-  "Most 24/7 answering services are not truly staffed at 3 AM. How to test a provider before you sign, and what genuine round-the-clock cover costs in 2026.";
+  "Most 24/7 answering services are not truly staffed at 3 AM. How to test a provider before you sign, and what genuine round-the-clock cover costs.";
 
 export const metadata: Metadata = {
   title,
@@ -72,7 +72,7 @@ export default function Page() {
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/24-hour-answering-service",
               headline: "24 Hour Answering Service: How to Verify It's Real",
-              description: "How to test whether a 24/7 answering service is genuinely staffed overnight, what true 24 hour live coverage costs in 2026, and the holiday and SLA clauses that matter.",
+              description: "How to test whether a 24/7 answering service is genuinely staffed overnight, what true 24 hour live coverage costs, and the holiday and SLA clauses that matter.",
               datePublished: "2026-08-20",
               dateModified: "2026-08-20",
               image: "https://contactcenterusa.com/images/cc-agent-night.jpg",

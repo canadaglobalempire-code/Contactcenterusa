@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 Legal Intake Call Center Companies (2026)";
+const title = "Top 10 Legal Intake Call Center Companies";
 const description =
-  "Compare the top 10 legal intake call center companies for 2026 on 24/7 intake, conversion and law-firm fit, and see what legal intake outsourcing involves.";
+  "Compare the top 10 legal intake call center companies on 24/7 intake, conversion and law-firm fit, and see what legal intake outsourcing involves.";
 
 export const metadata: Metadata = {
   title,
@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-legal-intake-call-center-companies-usa",
-              headline: "Top 10 Legal Intake Call Center Companies in USA (2026)",
-              description: "Comprehensive ranking of the best legal intake call center companies in the USA for 2026, evaluated on 24/7 live intake, attorney lead qualification, personal injury and mass tort intake, bilingual Spanish intake, HIPAA compliance, and Litify/Clio/MyCase integrations.",
+              headline: "Top 10 Legal Intake Call Center Companies in USA",
+              description: "Comprehensive ranking of the best legal intake call center companies in the USA, evaluated on 24/7 live intake, attorney lead qualification, personal injury and mass tort intake, bilingual Spanish intake, HIPAA compliance, and Litify/Clio/MyCase integrations.",
               datePublished: "2026-04-21",
               dateModified: "2026-04-21",
               image: "https://contactcenterusa.com/images/cc-agent-headset.jpg",

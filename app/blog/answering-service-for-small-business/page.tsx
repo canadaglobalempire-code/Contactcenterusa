@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Answering Service for Small Business (2026 Costs)";
+const title = "Answering Service for Small Business";
 const description =
-  "What US answering service coverage costs a small business in 2026, when it beats hiring a receptionist, and how to pick one that books work.";
+  "What US answering service coverage costs a small business, when it beats hiring a receptionist, and how to pick one that books work.";
 
 export const metadata: Metadata = {
   title,
@@ -72,9 +72,9 @@ export default function Page() {
           __html: JSON.stringify(
             buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/answering-service-for-small-business",
-              headline: "Answering Service for Small Business: 2026 Costs and Buyer's Guide",
+              headline: "Answering Service for Small Business: Costs and Buyer's Guide",
               description:
-                "What a US-based answering service costs a small business in 2026, when it beats hiring a receptionist, and how to choose one that books work rather than taking messages.",
+                "What a US-based answering service costs a small business, when it beats hiring a receptionist, and how to choose one that books work rather than taking messages.",
               datePublished: "2026-08-21",
               dateModified: "2026-08-21",
               image: "https://contactcenterusa.com/images/cc-agent-smile.jpg",

@@ -378,7 +378,7 @@ const relatedServices = [
     href: "/solutions/inbound-call-center-services",
   },
   {
-    title: "Top 10 Telemarketing Companies (2026)",
+    title: "Top 10 Telemarketing Companies",
     desc: "Compare the top US telemarketing companies in our ranked buyer's guide.",
     href: "/blog/top-10-telemarketing-companies-usa",
   },

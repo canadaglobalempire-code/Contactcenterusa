@@ -4,7 +4,7 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Best American Call Centers: US-Based Agents (2026)";
+const title = "Best American Call Centers: US-Based Agents";
 const description =
   "What makes the best American call centers — US-based agents, accent neutrality, compliance, and CX quality. Compare your options and get a quote.";
 
@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/american-call-centers",
-              headline: "Top 15 American Call Centers: Best US-Based Call Center Companies (2026)",
-              description: "Comprehensive ranking of the best American call centers and US-based call center companies for 2026, evaluated by domestic workforce quality, onshore capabilities, technology, and customer satisfaction.",
+              headline: "Top 15 American Call Centers: Best US-Based Call Center Companies",
+              description: "Comprehensive ranking of the best American call centers and US-based call center companies, evaluated by domestic workforce quality, onshore capabilities, technology, and customer satisfaction.",
               datePublished: "2026-04-12",
               dateModified: "2026-04-12",
               image: "https://contactcenterusa.com/images/cc-team-huddle.jpg",

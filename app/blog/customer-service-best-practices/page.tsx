@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Customer Service Best Practices for 2026";
+const title = "Customer Service Best Practices";
 const description =
-  "Proven customer service best practices for 2026 — response time, tone, escalation, and the CX metrics that boost CSAT and loyalty. Put them to work.";
+  "Proven customer service best practices — response time, tone, escalation, and the CX metrics that boost CSAT and loyalty. Put them to work.";
 
 export const metadata: Metadata = {
   title,
@@ -34,8 +34,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/customer-service-best-practices",
-              headline: "Customer Service Best Practices: 15 Rules for Excellence in 2026",
-              description: "Comprehensive guide to customer service best practices covering 15 golden rules, empathy statements, KPIs, and strategies for delivering exceptional customer care in 2026.",
+              headline: "Customer Service Best Practices: 15 Rules for Excellence",
+              description: "Comprehensive guide to customer service best practices covering 15 golden rules, empathy statements, KPIs, and strategies for delivering exceptional customer care.",
               datePublished: "2026-04-06",
               dateModified: "2026-04-06",
               image: "https://contactcenterusa.com/images/cc-agent-smile.jpg",

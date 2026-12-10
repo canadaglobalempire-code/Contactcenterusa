@@ -5,7 +5,7 @@ import { articleMeta } from "@/lib/seo-config";
 
 const title = "Answering Service Pricing: What It Really Costs";
 const description =
-  "The four answering service pricing models, real 2026 US rates, the seven fees that inflate a quote, and how to compare providers on cost per captured job.";
+  "The four answering service pricing models, real US rates, the seven fees that inflate a quote, and how to compare providers on cost per captured job.";
 
 export const metadata: Metadata = {
   title,
@@ -72,9 +72,9 @@ export default function Page() {
           __html: JSON.stringify(
             buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/answering-service-pricing",
-              headline: "Answering Service Pricing: What It Really Costs in 2026",
+              headline: "Answering Service Pricing: What It Really Costs",
               description:
-                "The four answering service pricing models, real 2026 US rates, the seven fees that inflate a quote, and how to compare providers on cost per captured job.",
+                "The four answering service pricing models, real US rates, the seven fees that inflate a quote, and how to compare providers on cost per captured job.",
               datePublished: "2026-08-21",
               dateModified: "2026-08-21",
               image: "https://contactcenterusa.com/images/cc-agent-writing.jpg",

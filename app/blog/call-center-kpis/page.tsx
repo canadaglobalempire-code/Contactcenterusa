@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top Call Center KPIs & Metrics to Track (2026)";
+const title = "Top Call Center KPIs & Metrics to Track";
 const description =
-  "The call center KPIs that matter in 2026 — from FCR and AHT to CSAT and occupancy — with target ranges and why each one drives performance.";
+  "The call center KPIs that matter — from FCR and AHT to CSAT and occupancy — with target ranges and why each one drives performance.";
 
 export const metadata: Metadata = {
   title,

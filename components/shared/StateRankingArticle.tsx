@@ -95,7 +95,7 @@ export function StateRankingArticle({ slug }: { slug: string }) {
           __html: JSON.stringify(
             buildAEOBlogPostingSchema({
               url,
-              headline: `Top 10 BPO Companies in ${state} (2026 Rankings)`,
+              headline: `Top 10 BPO Companies in ${state}`,
               description: post.description,
               datePublished: post.datePublished,
               dateModified: post.dateModified,
@@ -133,7 +133,7 @@ export function StateRankingArticle({ slug }: { slug: string }) {
             {state} BPO Rankings
           </span>
           <h1 className="max-w-4xl text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
-            Top 10 BPO Companies in {state} (2026 Rankings)
+            Top 10 BPO Companies in {state}
           </h1>
           <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-white/50">
             <span>By the Contact Center USA editorial team</span>

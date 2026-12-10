@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 Financial Services Call Center Companies (2026)";
+const title = "Top 10 Financial Services Call Center Companies";
 const description =
-  "The top 10 financial services call center companies for 2026, ranked by compliance, data security & CX. Compare US providers and get a quote.";
+  "The top 10 financial services call center companies, ranked by compliance, data security & CX. Compare US providers and get a quote.";
 
 export const metadata: Metadata = {
   title,
@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-financial-services-call-center-companies-usa",
-              headline: "Top 10 Financial Services Call Center Companies in USA (2026)",
-              description: "Comprehensive ranking of the best financial services call center companies in the USA for 2026, evaluated by compliance, technology, CX quality, and client satisfaction.",
+              headline: "Top 10 Financial Services Call Center Companies in USA",
+              description: "Comprehensive ranking of the best financial services call center companies in the USA, evaluated by compliance, technology, CX quality, and client satisfaction.",
               datePublished: "2026-04-19",
               dateModified: "2026-04-19",
               image: "https://contactcenterusa.com/images/cc-agent-focus.jpg",

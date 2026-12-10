@@ -16,7 +16,7 @@ export default function Content() {
               BENCHMARKS &amp; DATA
             </span>
             <h1 className="max-w-4xl text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
-              2026 Call Center Benchmarks: AHT, CSAT, FCR &amp; More by Industry
+              Call Center Benchmarks: AHT, CSAT, FCR &amp; More by Industry
             </h1>
             <div className="mt-4 flex items-center gap-4 text-sm text-white/50">
               <span className="flex items-center gap-1"><Calendar className="h-4 w-4" /> April 2026</span>

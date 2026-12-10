@@ -4,7 +4,7 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "60-Second Lead Response: Speed-to-Lead Guide (2026)";
+const title = "60-Second Lead Response: Speed-to-Lead Guide";
 const description =
   "Why responding to leads in 60 seconds wins more deals — speed-to-lead benchmarks, the cost of slow follow-up, and how to hit it. Get a free quote.";
 

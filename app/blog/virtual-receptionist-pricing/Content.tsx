@@ -46,7 +46,7 @@ export default function VirtualReceptionistPricingContent({ faqs }: { faqs: Faq[
           <div className="mb-6" />
           <span className="inline-block rounded-full bg-red px-3 py-1 text-xs font-semibold text-white mb-5">PRICING GUIDE</span>
           <h1 className="max-w-4xl text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
-            Virtual Receptionist Pricing: 2026 Cost Breakdown
+            Virtual Receptionist Pricing: Cost Breakdown
           </h1>
           <div className="mt-4 flex items-center gap-4 text-sm text-white/50">
             <span className="flex items-center gap-1"><Calendar className="h-4 w-4" /> August 21, 2026</span>

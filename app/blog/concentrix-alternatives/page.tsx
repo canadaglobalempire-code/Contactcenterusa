@@ -36,9 +36,9 @@ const companies = [
   { rank: 7, name: "Working Solutions", description: "100% US work-from-home agents for complex, high-ticket support." },
 ];
 
-const title = "7 Best Concentrix Alternatives & Competitors (2026)";
+const title = "7 Best Concentrix Alternatives & Competitors";
 const description =
-  "Compare 7 Concentrix alternatives and competitors for US-based delivery, flexible contracts, program fit, and CX quality. Updated for 2026.";
+  "Compare 7 Concentrix alternatives and competitors for US-based delivery, flexible contracts, program fit, and CX quality.";
 
 export const metadata: Metadata = {
   title,
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 export default function Page() {
   const schemas = generateBlogAEOSchema({
     slug: "concentrix-alternatives",
-    headline: "7 Best Concentrix Alternatives & Competitors (2026)",
+    headline: "7 Best Concentrix Alternatives & Competitors",
     description:
       "Compare 7 Concentrix alternatives and competitors by CX quality, delivery location, contract flexibility, and mid-market fit.",
     datePublished: "2026-06-26",

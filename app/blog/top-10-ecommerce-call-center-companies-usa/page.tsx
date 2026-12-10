@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 Ecommerce Call Center Companies USA (2026)";
+const title = "Top 10 Ecommerce Call Center Companies USA";
 const description =
-  "Compare the top 10 ecommerce call center companies in the USA for 2026, ranked on ecommerce customer support quality, peak-season scaling and omnichannel CX.";
+  "Compare the top 10 ecommerce call center companies in the USA, ranked on ecommerce customer support quality, peak-season scaling and omnichannel CX.";
 
 export const metadata: Metadata = {
   title,
@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-ecommerce-call-center-companies-usa",
-              headline: "Top 10 E-commerce Call Center Companies in USA (2026)",
-              description: "Comprehensive ranking of the best e-commerce call center companies in the USA for 2026, evaluated by CX quality, peak-season scalability, technology, and client satisfaction.",
+              headline: "Top 10 E-commerce Call Center Companies in USA",
+              description: "Comprehensive ranking of the best e-commerce call center companies in the USA, evaluated by CX quality, peak-season scalability, technology, and client satisfaction.",
               datePublished: "2026-04-19",
               dateModified: "2026-04-19",
               image: "https://contactcenterusa.com/images/cc-management.jpg",

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Virtual Receptionist Pricing: 2026 Cost Breakdown";
+const title = "Virtual Receptionist Pricing: Cost Breakdown";
 const description =
   "What a virtual receptionist actually costs per month, how per-minute and per-call plans differ, and the overage terms that decide your real bill.";
 
@@ -72,7 +72,7 @@ export default function Page() {
           __html: JSON.stringify(
             buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/virtual-receptionist-pricing",
-              headline: "Virtual Receptionist Pricing: A 2026 Cost Breakdown",
+              headline: "Virtual Receptionist Pricing: A Cost Breakdown",
               description:
                 "What a virtual receptionist actually costs per month, how per-minute and per-call plans differ, and the overage terms that decide your real bill.",
               datePublished: "2026-08-21",

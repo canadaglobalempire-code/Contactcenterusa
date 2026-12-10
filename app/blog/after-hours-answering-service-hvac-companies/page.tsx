@@ -38,7 +38,7 @@ const FAQs = [
   },
 ];
 
-const title = "After-Hours Answering Service for HVAC (2026)";
+const title = "After-Hours Answering Service for HVAC";
 const description =
   "24/7 after-hours answering service for HVAC companies — capture emergency calls, book more jobs, and never miss a lead overnight. Get a free quote.";
 

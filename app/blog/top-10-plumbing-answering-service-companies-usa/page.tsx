@@ -4,7 +4,7 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "10 Best Plumbing Answering Services (2026 Pricing)";
+const title = "10 Best Plumbing Answering Services";
 const description =
   "Compare 10 plumbing answering services by pricing, 24/7 emergency coverage, dispatch integrations, booking quality, and bilingual support.";
 
@@ -72,8 +72,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-plumbing-answering-service-companies-usa",
-              headline: "Top 10 Plumbing Answering Service Companies in USA (2026)",
-              description: "Comprehensive ranking of the best US plumbing answering service companies for 2026, evaluated by emergency triage skill, dispatch software integration, after-hours coverage, bilingual support, and per-job ROI for residential and commercial plumbers.",
+              headline: "Top 10 Plumbing Answering Service Companies in USA",
+              description: "Comprehensive ranking of the best US plumbing answering service companies, evaluated by emergency triage skill, dispatch software integration, after-hours coverage, bilingual support, and per-job ROI for residential and commercial plumbers.",
               datePublished: "2026-04-29",
               dateModified: "2026-08-19",
               image: "https://contactcenterusa.com/images/cc-agent-headset.jpg",

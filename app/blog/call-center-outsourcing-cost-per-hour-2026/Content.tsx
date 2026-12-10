@@ -23,7 +23,7 @@ export default function Content() {
               PRICING GUIDE
             </span>
             <h1 className="max-w-4xl text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
-              Call Center Outsourcing Cost Per Hour in 2026 (Real Pricing by Country)
+              Call Center Outsourcing Cost Per Hour (Real Pricing by Country)
             </h1>
             <div className="mt-4 flex items-center gap-4 text-sm text-white/50">
               <span className="flex items-center gap-1">
@@ -263,7 +263,7 @@ export default function Content() {
                   <ul className="space-y-3">
                     <li>
                       <Link href="/blog/call-center-outsourcing-cost" className="text-sm text-gray-600 hover:text-red transition-colors">
-                        Call Center Outsourcing Cost: Complete 2026 Guide
+                        Call Center Outsourcing Cost: Complete Guide
                       </Link>
                     </li>
                     <li>

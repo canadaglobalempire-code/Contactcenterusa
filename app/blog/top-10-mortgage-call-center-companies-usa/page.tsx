@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 Mortgage Call Center Companies USA (2026)";
+const title = "Top 10 Mortgage Call Center Companies USA";
 const description =
-  "Compare the top 10 mortgage call center companies in the USA for 2026 — ranked by licensing, lead conversion & compliance. Get a free quote.";
+  "Compare the top 10 mortgage call center companies in the USA — ranked by licensing, lead conversion & compliance. Get a free quote.";
 
 export const metadata: Metadata = {
   title,
@@ -72,8 +72,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-mortgage-call-center-companies-usa",
-              headline: "Top 10 Mortgage Call Center Companies in USA (2026)",
-              description: "Comprehensive ranking of the best mortgage call center companies in the USA for 2026 — evaluated by NMLS licensing, TCPA compliance, LOS integrations, and refi/purchase fluency.",
+              headline: "Top 10 Mortgage Call Center Companies in USA",
+              description: "Comprehensive ranking of the best mortgage call center companies in the USA — evaluated by NMLS licensing, TCPA compliance, LOS integrations, and refi/purchase fluency.",
               datePublished: "2026-04-29",
               dateModified: "2026-04-29",
               image: "https://contactcenterusa.com/images/cc-agent-focus.jpg",

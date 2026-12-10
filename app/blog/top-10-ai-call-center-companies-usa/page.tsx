@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 AI Call Center Companies USA (2026)";
+const title = "Top 10 AI Call Center Companies USA";
 const description =
-  "Compare the top 10 AI call center companies in the USA for 2026 — ranked by automation, voice AI, integrations & pricing. Get a free quote.";
+  "Compare the top 10 AI call center companies in the USA — ranked by automation, voice AI, integrations & pricing. Get a free quote.";
 
 export const metadata: Metadata = {
   title,
@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-ai-call-center-companies-usa",
-              headline: "Top 10 AI Call Center Companies in USA (2026)",
-              description: "Comprehensive ranking of the best AI call center companies in the USA for 2026, evaluated by conversational AI maturity, AI voice agent quality, generative AI customer service, AI agent assist, and human-in-the-loop hybrid delivery.",
+              headline: "Top 10 AI Call Center Companies in USA",
+              description: "Comprehensive ranking of the best AI call center companies in the USA, evaluated by conversational AI maturity, AI voice agent quality, generative AI customer service, AI agent assist, and human-in-the-loop hybrid delivery.",
               datePublished: "2026-04-21",
               dateModified: "2026-04-21",
               image: "https://contactcenterusa.com/images/cc-team-huddle.jpg",

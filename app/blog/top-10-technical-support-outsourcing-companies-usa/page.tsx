@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-technical-support-outsourcing-companies-usa",
-              headline: "Top 10 Technical Support Outsourcing Companies in USA (2026)",
-              description: "Comprehensive ranking of the best technical support outsourcing companies in the USA for 2026, evaluated by technical expertise, CX quality, platform coverage, help desk maturity, and client satisfaction.",
+              headline: "Top 10 Technical Support Outsourcing Companies in USA",
+              description: "Comprehensive ranking of the best technical support outsourcing companies in the USA, evaluated by technical expertise, CX quality, platform coverage, help desk maturity, and client satisfaction.",
               datePublished: "2026-04-19",
               dateModified: "2026-04-19",
               image: "https://contactcenterusa.com/images/cc-team-huddle.jpg",

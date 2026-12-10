@@ -4,9 +4,9 @@ import Content from "./Content";
 import { BlogAEOSchemas } from "@/components/shared/BlogAEOSchemas";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "Top 10 Answering Service Companies USA (2026)";
+const title = "Top 10 Answering Service Companies USA";
 const description =
-  "The top 10 answering service companies in the USA for 2026, ranked by 24/7 coverage, answer speed, pricing & reviews. Compare and get a quote.";
+  "The top 10 answering service companies in the USA, ranked by 24/7 coverage, answer speed, pricing & reviews. Compare and get a quote.";
 
 export const metadata: Metadata = {
   title,
@@ -37,8 +37,8 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/top-10-answering-service-companies-usa",
-              headline: "Top 10 Answering Service Companies in USA (2026)",
-              description: "Comprehensive ranking of the best answering service companies in the USA for 2026, evaluated by 24/7 coverage, virtual receptionist quality, HIPAA compliance, bilingual support, and client outcomes.",
+              headline: "Top 10 Answering Service Companies in USA",
+              description: "Comprehensive ranking of the best answering service companies in the USA, evaluated by 24/7 coverage, virtual receptionist quality, HIPAA compliance, bilingual support, and client outcomes.",
               datePublished: "2026-04-19",
               dateModified: "2026-04-19",
               image: "https://contactcenterusa.com/images/cc-agent-headset.jpg",

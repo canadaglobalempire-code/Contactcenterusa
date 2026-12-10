@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Content from "./Content";
 import { articleMeta } from "@/lib/seo-config";
 
-const title = "After Hours Answering Service: 2026 Costs & Coverage";
+const title = "After Hours Answering Service: Costs & Coverage";
 const description =
   "How a US-based after hours answering service works, what 24/7 night and weekend coverage costs per minute and per call, and how to pick a provider that books.";
 
@@ -71,7 +71,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildAEOBlogPostingSchema({
               url: "https://contactcenterusa.com/blog/after-hours-answering-service",
-              headline: "After Hours Answering Service: 2026 Costs & Coverage",
+              headline: "After Hours Answering Service: Costs & Coverage",
               description: "How a US-based after hours answering service works, what night and weekend coverage costs per minute and per call, and how to choose a provider that books appointments instead of taking messages.",
               datePublished: "2026-08-20",
               dateModified: "2026-08-20",

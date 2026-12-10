@@ -258,7 +258,7 @@ export default function Top10BPOIllinoisContent() {
           <div className="mb-6" />
           <span className="inline-block rounded-full bg-red px-3 py-1 text-xs font-semibold text-white mb-5">ILLINOIS BPO RANKINGS</span>
           <h1 className="max-w-4xl text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
-            Top 10 BPO Companies in Illinois (2026 Rankings)
+            Top 10 BPO Companies in Illinois
           </h1>
           <div className="mt-4 flex items-center gap-4 text-sm text-white/50">
             <span className="flex items-center gap-1"><Calendar className="h-4 w-4" /> April 29, 2026</span>
@@ -333,7 +333,7 @@ export default function Top10BPOIllinoisContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 BPO Companies in Illinois (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 BPO Companies in Illinois</h2>
 
               {companies.map((company, i) => (
                 <div
