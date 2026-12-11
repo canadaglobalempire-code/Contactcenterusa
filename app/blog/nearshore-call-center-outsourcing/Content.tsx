@@ -367,7 +367,7 @@ export default function NearshoreCallCenterContent() {
               </div>
 
               {/* Nearshore Pricing Guide */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">Nearshore Call Center Pricing Guide (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">Nearshore Call Center Pricing Guide</h2>
               <p className="mt-4 text-gray-700 leading-relaxed">
                 Understanding <strong>nearshore call center</strong> pricing requires comparing multiple pricing models across nearshore, offshore, and onshore options. Here is what US businesses can expect to pay in 2026:
               </p>

@@ -561,7 +561,7 @@ export default function Top10BPONewYorkContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">New York BPO Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">New York BPO Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "DFS Enforcement Growth", desc: "DFS has steadily expanded Part 500 enforcement, with consent decrees naming both regulated entities and their third-party service providers. Any BPO bidding for NY financial services work in 2026 must walk in with a Part 500 attestation and § 500.11 vendor policy ready for examiner review." },

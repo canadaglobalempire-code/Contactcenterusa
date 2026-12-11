@@ -537,7 +537,7 @@ export default function Top10BPOFloridaContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Florida BPO Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Florida BPO Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "FTSA Litigation Surge", desc: "Florida plaintiffs' firms have built specialized FTSA practices, and class actions under Fla. Stat. § 501.059 are accelerating in 2026. BPOs without a documented prior-express-written-consent workflow are now uninsurable on Florida outbound — driving every serious Florida buyer toward FTSA-clean providers." },

@@ -223,7 +223,7 @@ export default function AfterHoursAnsweringServiceContent({ faqs }: { faqs: Faq[
               </div>
 
               {/* Pricing */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">After Hours Answering Service Pricing in 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">After Hours Answering Service Pricing</h2>
               <p className="mt-4 text-gray-700 leading-relaxed">
                 US providers price four ways, and the right one depends entirely on your call pattern. Short, high-volume calls
                 favour per-minute. Long triage calls favour per-call. Predictable volume favours a monthly tier. If you genuinely

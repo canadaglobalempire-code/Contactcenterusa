@@ -41,7 +41,7 @@ export default function Content() {
                   We&apos;ll cover the quality controls, escalation rules, and specific call categories where AI wins, breaks even, or loses to humans.
                 </p>
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">The 2026 Reality: Most Call Centers Run Blended</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">The Reality: Most Call Centers Run Blended</h2>
                 <p>
                   The vast majority of leading <Link href="/blog/top-10-ai-call-center-companies-usa" className="text-red hover:text-red-dark font-semibold">AI call center providers</Link> don&apos;t sell &quot;AI instead of humans.&quot; They sell AI + humans: automation handles routine volume, agents handle escalations, and agent-assist AI makes humans 20–35% more productive.
                 </p>

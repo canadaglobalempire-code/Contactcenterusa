@@ -330,7 +330,7 @@ export default function Top10LiveChatContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Live Chat Outsourcing Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Live Chat Outsourcing Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -447,7 +447,7 @@ export default function Top10LiveChatContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Live Chat Outsourcing Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Live Chat Outsourcing Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "Generative-AI Drafted Responses", desc: "Top American chat outsourcers now deploy generative AI to draft every agent response in real time. US-based agents edit, approve, and send — cutting average handle time by 25-40% while preserving human judgment and brand voice." },

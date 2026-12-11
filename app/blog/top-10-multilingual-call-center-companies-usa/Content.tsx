@@ -353,7 +353,7 @@ export default function Top10MultilingualCallCenterContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Multilingual Call Center Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Multilingual Call Center Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -473,7 +473,7 @@ export default function Top10MultilingualCallCenterContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Multilingual CX Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Multilingual CX Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "Spanish-First Omnichannel CX", desc: "Leading American brands now design their CX Spanish-first instead of translating English flows — with dedicated Spanish IVR, Spanish-native web chat, and Spanish SMS channels staffed by US-based Hispanic agents." },

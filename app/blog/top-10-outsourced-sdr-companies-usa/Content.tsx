@@ -457,7 +457,7 @@ export default function Top10OutsourcedSDRContent() {
               </p>
 
               {/* UNIQUE SECTION 2: SDR cadence */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">What a Real SDR Cadence Looks Like in 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">What a Real SDR Cadence Looks Like</h2>
               <p className="mt-4 text-gray-700 leading-relaxed">
                 The single most common reason outsourced SDR programs underperform is <strong>weak cadences</strong> — phone-only sequences, email-only blasts, or 6-touch drips that quit before the prospect even sees a third message. Outreach.io and SalesLoft 2025 cadence benchmarks (broadly cited across the industry) show <strong>14-18 touch multichannel cadences over 14-21 days</strong> outperform shorter sequences by 2-3x in reply rate and 2x in meeting-booked rate. Here is what a high-performing 2026 outsourced SDR cadence looks like:
               </p>
@@ -552,7 +552,7 @@ export default function Top10OutsourcedSDRContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Outsourced SDR Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Outsourced SDR Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "AI-Augmented Dialing", desc: "Top outsourced SDR programs now run on Orum and Nooks parallel dialers, letting US-based reps make 80-150 dials per day vs the legacy 40-60. Connect rates double, and SDRs spend more time in conversation than waiting on rings." },

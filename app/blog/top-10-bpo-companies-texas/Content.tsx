@@ -541,7 +541,7 @@ export default function Top10BPOTexasContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Texas BPO Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Texas BPO Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "Austin SaaS BPO Boom", desc: "Austin's Silicon Hills has produced the fastest-growing SaaS customer success BPO sub-segment in the US. Modern Texas BPOs now embed product-fluent agents inside Salesforce, Zendesk, and Intercom, charging premium rates for technical-CS hybrids." },

@@ -562,7 +562,7 @@ export default function Top10BPOCaliforniaContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">California BPO Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">California BPO Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "AB-5-Driven Nearshoring Acceleration", desc: "AB-5's W-2 classification rules plus $20-$28/hr California wages have pushed many California brands to nearshore (Mexico, Costa Rica, Colombia) for cost-sensitive volume while keeping CA-resident agents on premium and regulated accounts. Hybrid US-based plus nearshore is now the dominant California BPO model." },

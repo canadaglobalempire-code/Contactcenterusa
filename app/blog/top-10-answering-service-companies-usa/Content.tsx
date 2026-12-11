@@ -330,7 +330,7 @@ export default function Top10AnsweringServiceContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Answering Service Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Answering Service Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -447,7 +447,7 @@ export default function Top10AnsweringServiceContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Answering Service Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Answering Service Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "AI Voice Triage with Live Human Escalation", desc: "Top American answering services now route routine FAQs and basic intake through AI voice, escalating to US-based live receptionists only for qualified callers — cutting cost-per-minute by 30-50% without hurting caller experience." },

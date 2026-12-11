@@ -353,7 +353,7 @@ export default function Top10LeadGenerationContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Lead Generation Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Lead Generation Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -470,7 +470,7 @@ export default function Top10LeadGenerationContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">B2B Lead Generation Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">B2B Lead Generation Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "Intent-Data-Led Outbound", desc: "Top American lead-gen providers now lead outbound with 6sense, Bombora, and G2 intent signals — prioritizing in-market accounts first so US-based SDRs spend time only on prospects showing active buying behavior." },

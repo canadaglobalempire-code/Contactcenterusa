@@ -425,7 +425,7 @@ export default function AmericanCallCentersContent() {
               </p>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 15 American Call Centers (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 15 American Call Centers</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -485,7 +485,7 @@ export default function AmericanCallCentersContent() {
               </div>
 
               {/* American Call Center Industry Trends 2026 */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">American Call Center Industry Trends 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">American Call Center Industry Trends</h2>
               <p className="mt-4 text-gray-700 leading-relaxed">
                 The <strong>best American call center companies</strong> are investing in these transformative areas to stay ahead in 2026:
               </p>

@@ -334,7 +334,7 @@ export default function Top10SmallBusinessCallCenterContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Small Business Call Center Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Small Business Call Center Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -451,7 +451,7 @@ export default function Top10SmallBusinessCallCenterContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Small Business Call Center Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Small Business Call Center Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "Pay-As-You-Go Becomes the SMB Default", desc: "Small businesses now reject long-term contracts and flat monthly minimums. The best affordable call center outsourcing providers offer pay-as-you-go per-minute pricing with no setup fees, letting entrepreneurs scale spend directly with call volume." },

@@ -66,7 +66,7 @@ export default function Content() {
                   None of this makes Concentrix &quot;bad&quot; — it&apos;s excellent for true enterprise CX. But if those pain points resonate, one of these alternatives is likely a better fit.
                 </p>
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">The 7 Best Concentrix Alternatives in 2026</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">The 7 Best Concentrix Alternatives</h2>
 
                 <h3 className="text-xl font-semibold text-navy mt-8 mb-3">1. Contact Center USA</h3>
                 <p><strong>Best for:</strong> Programs that were too small to matter inside the largest CX provider in the world.</p>

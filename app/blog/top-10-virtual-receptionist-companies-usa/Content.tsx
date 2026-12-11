@@ -353,7 +353,7 @@ export default function Top10VirtualReceptionistContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Virtual Receptionist Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Virtual Receptionist Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -475,7 +475,7 @@ export default function Top10VirtualReceptionistContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Virtual Receptionist Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Virtual Receptionist Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "Voice-AI + Human Hybrid Reception", desc: "Top American virtual receptionist companies now route FAQs, hours-of-operation questions, and simple messages through voice-AI, escalating to US-based live receptionists only for new client intake, scheduling, or complex calls — cutting per-minute cost by 30-50% without hurting CSAT." },

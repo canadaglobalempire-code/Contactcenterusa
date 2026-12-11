@@ -59,7 +59,7 @@ export default function CallCenterOutsourcingCostContent() {
 
                 {/* H2: Average Call Center Outsourcing Costs in 2026 */}
                 <h2 className="text-2xl font-bold text-navy mt-12 mb-4">
-                  Average Call Center Outsourcing Costs in 2026
+                  Average Call Center Outsourcing Costs
                 </h2>
 
                 <p>
@@ -298,7 +298,7 @@ export default function CallCenterOutsourcingCostContent() {
                 </h2>
 
                 <h3 className="text-xl font-semibold text-navy mt-8 mb-3">
-                  How much does it cost to outsource a call center in 2026?
+                  How much does it cost to outsource a call center?
                 </h3>
                 <p>
                   Call center outsourcing costs range from $8-15 per hour for offshore providers, $12-22 per hour for nearshore, and $22-35 per hour for US-based onshore services. The total cost depends on your pricing model, call volume, service complexity, and contract terms. Most mid-sized businesses spend between $5,000 and $50,000 per month on outsourced call center services.

@@ -386,7 +386,7 @@ export default function Top15HealthcareBPOContent() {
               </p>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 15 Healthcare BPO Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 15 Healthcare BPO Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -490,7 +490,7 @@ export default function Top15HealthcareBPOContent() {
               </div>
 
               {/* Why Healthcare BPO — keyword section */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">Why Healthcare Organizations Are Outsourcing in 2026</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">Why Healthcare Organizations Are Outsourcing</h2>
               <p className="mt-4 text-gray-700 leading-relaxed">
                 <strong>Healthcare outsourcing services</strong> have become essential for organizations facing rising operational costs, staffing shortages, and increasing patient expectations. According to industry research, <strong>73% of healthcare organizations</strong> now outsource at least one business process, up from 58% in 2022. The most commonly outsourced healthcare functions include:
               </p>
@@ -513,7 +513,7 @@ export default function Top15HealthcareBPOContent() {
                 The shift toward <strong>HIPAA-compliant call center outsourcing</strong> is particularly strong among mid-sized healthcare organizations that lack the resources to maintain large in-house support teams. By partnering with a specialized <strong>healthcare BPO company</strong>, these organizations can access enterprise-grade <Link href="/services/ai-call-center-automation" className="text-red font-semibold hover:underline">AI automation</Link>, trained agents, and compliance infrastructure without the capital investment.
               </p>
 
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Healthcare BPO Industry Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Healthcare BPO Industry Trends</h2>
               <p className="mt-4 text-gray-700 leading-relaxed">
                 The <strong>best healthcare BPO companies in the USA</strong> are investing heavily in these key areas:
               </p>

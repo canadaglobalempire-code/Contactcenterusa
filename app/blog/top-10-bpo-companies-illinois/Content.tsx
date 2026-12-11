@@ -564,7 +564,7 @@ export default function Top10BPOIllinoisContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Illinois BPO Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Illinois BPO Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "BIPA class-action surge across call center voice biometrics", desc: "After Cothron v. White Castle confirmed per-scan accrual, plaintiffs' firms have shifted attention from employer fingerprint cases to consumer voice-authentication cases. Top Illinois BPOs are rebuilding voice-auth flows with explicit BIPA written-consent capture or disabling voiceprints entirely for IL residents." },

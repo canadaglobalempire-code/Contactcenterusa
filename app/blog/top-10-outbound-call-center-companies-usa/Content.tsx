@@ -332,7 +332,7 @@ export default function Top10OutboundCallCenterContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Outbound Call Center Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Outbound Call Center Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -450,7 +450,7 @@ export default function Top10OutboundCallCenterContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Outbound Call Center Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Outbound Call Center Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "AI Intent Scoring Reshaping Outbound", desc: "Top American outbound providers now layer AI-powered intent scoring on top of their dialer lists, letting US-based agents hit the highest-intent contacts first — lifting connect rates by 25-40% and cutting cost-per-appointment significantly." },

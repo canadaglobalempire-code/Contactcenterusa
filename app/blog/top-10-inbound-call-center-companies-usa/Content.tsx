@@ -332,7 +332,7 @@ export default function Top10InboundCallCenterContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Inbound Call Center Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Inbound Call Center Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -450,7 +450,7 @@ export default function Top10InboundCallCenterContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Inbound Call Center Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Inbound Call Center Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "AI Copilots Lifting FCR", desc: "Top American inbound providers now deploy AI copilots that surface answers, policy snippets, and next-best-action guidance to US-based live agents in real time — lifting first-contact resolution rates by 15-25% without adding handle time." },

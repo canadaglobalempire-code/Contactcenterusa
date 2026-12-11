@@ -338,7 +338,7 @@ export default function Top10DebtCollectionBPOContent() {
               </p>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Debt Collection BPO Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Debt Collection BPO Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -458,7 +458,7 @@ export default function Top10DebtCollectionBPOContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Debt Collection BPO Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Debt Collection BPO Trends</h2>
               <p className="mt-4 text-gray-700 leading-relaxed">
                 The <strong>best American debt collection BPO companies</strong> are investing aggressively in compliance-grade technology and consumer-centric design. Four trends are reshaping the industry:
               </p>

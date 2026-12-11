@@ -330,7 +330,7 @@ export default function Top10PropertyManagementCallCenterContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Property Management Call Center Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Property Management Call Center Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -543,7 +543,7 @@ export default function Top10PropertyManagementCallCenterContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Property Management CX Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Property Management CX Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "PropTech-driven self-service shift", desc: "Tenants increasingly self-serve through resident portals (RentCafe, AppFolio Online Portal, Buildium Resident Site) for rent payments, work orders, and lease renewals — leaving the call center to handle the hard, emotional, and emergency calls. This raises the agent skill bar." },

@@ -186,7 +186,7 @@ export default function LawyerAnsweringServiceContent({ faqs }: { faqs: Faq[] })
                 paraphrase quietly discards the detail an attorney would have found significant.
               </p>
 
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">2026 Costs</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Costs</h2>
               <div className="mt-6 overflow-x-auto">
                 <table className="w-full min-w-[620px] border-collapse text-left text-sm">
                   <thead>

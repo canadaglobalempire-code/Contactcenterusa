@@ -330,7 +330,7 @@ export default function Top10PlumbingAnsweringServiceContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Plumbing Answering Service Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Plumbing Answering Service Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -523,7 +523,7 @@ export default function Top10PlumbingAnsweringServiceContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Plumbing Answering Service Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Plumbing Answering Service Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "AI Dispatch Optimization", desc: "Top US plumbing answering services now route emergencies using AI that factors in technician location, skill match (water heater vs. sewer specialist), drive time, and current job status — cutting response time by 18-32% versus rule-based dispatching." },

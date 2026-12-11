@@ -309,7 +309,7 @@ export default function InboundVsOutboundCallCentersContent() {
                 </p>
 
                 <h3 className="text-xl font-semibold text-navy mt-8 mb-3">
-                  Is cold calling still effective in 2026?
+                  Is cold calling still effective?
                 </h3>
                 <p>
                   Yes, when done correctly. While response rates for purely cold outreach have declined, <strong>modern outbound strategies</strong> combine phone outreach with email, social, and digital touchpoints for a multi-channel approach. Warm calling based on intent signals, website visits, or content engagement achieves conversion rates 3-5 times higher than pure cold calling. The key is intelligent targeting and personalization, not volume-based spray-and-pray tactics.

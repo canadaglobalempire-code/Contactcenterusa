@@ -330,7 +330,7 @@ export default function Top10FinancialServicesContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Financial Services Call Center Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Financial Services Call Center Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -447,7 +447,7 @@ export default function Top10FinancialServicesContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Financial Services Call Center Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Financial Services Call Center Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "AI Copilots for Agents", desc: "Top American financial services call centers now deploy AI copilots that surface account context, compliance prompts, and recommended next-best actions in real time — cutting AHT by 20-30%." },

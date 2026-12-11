@@ -200,7 +200,7 @@ export default function Content() {
                   Cross-reference candidates against our <Link href="/blog/top-10-real-estate-call-center-companies-usa" className="text-red hover:text-red-dark font-semibold">Top 10 Real Estate Call Center Companies</Link> list before committing.
                 </p>
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">11. Pricing: typical REI virtual receptionist cost in 2026</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">11. Pricing: typical REI virtual receptionist cost</h2>
                 <p>
                   Pricing varies by model. Three common structures:
                 </p>

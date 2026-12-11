@@ -198,7 +198,7 @@ export function StateRankingArticle({ slug }: { slug: string }) {
 
               {/* Company cards */}
               <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">
-                The Top 10 BPO Companies in {state} (2026)
+                The Top 10 BPO Companies in {state}
               </h2>
               <p className="mt-4 rounded-xl border border-gray-200 bg-gray-50 p-4 text-sm leading-relaxed text-gray-600">
                 <strong className="text-navy">Disclosure:</strong> Contact Center USA is the publisher of

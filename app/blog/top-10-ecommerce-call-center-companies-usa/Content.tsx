@@ -330,7 +330,7 @@ export default function Top10EcommerceCallCenterContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 E-commerce Call Center Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 E-commerce Call Center Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -447,7 +447,7 @@ export default function Top10EcommerceCallCenterContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">E-commerce CX Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">E-commerce CX Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "AI-First Chat with Human Escalation", desc: "Top American e-commerce brands now route simple WISMO (where-is-my-order) and return requests through AI chat, escalating to US-based humans only for complex cases — cutting cost-per-contact by 40-60%." },

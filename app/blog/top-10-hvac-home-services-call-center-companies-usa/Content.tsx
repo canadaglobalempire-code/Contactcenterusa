@@ -332,7 +332,7 @@ export default function Top10HVACHomeServicesContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 HVAC &amp; Home Services Call Center Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 HVAC &amp; Home Services Call Center Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -452,7 +452,7 @@ export default function Top10HVACHomeServicesContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">HVAC &amp; Home Services Call Center Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">HVAC &amp; Home Services Call Center Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "24/7 Emergency Service Dispatcher as Standard", desc: "Homeowners no longer tolerate voicemail during a furnace or plumbing emergency. The best HVAC call center partners now guarantee a live US-based emergency service dispatcher answer within 20 seconds, 365 days a year, with real-time after hours HVAC dispatch into ServiceTitan and Housecall Pro." },

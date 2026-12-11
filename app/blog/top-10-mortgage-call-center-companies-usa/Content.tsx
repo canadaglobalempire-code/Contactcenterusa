@@ -330,7 +330,7 @@ export default function Top10MortgageCallCenterContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Mortgage Call Center Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Mortgage Call Center Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -543,7 +543,7 @@ export default function Top10MortgageCallCenterContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Mortgage CX Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Mortgage CX Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "AI Underwriting Support and Borrower Triage", desc: "Top American mortgage call centers now use AI copilots to auto-classify borrower questions (rate-lock, escrow, conditions, payoff) and surface the right LOS field to the agent in real time — cutting average handle time 25-40% on inbound calls without sacrificing the licensed-LO touch on rate conversations." },

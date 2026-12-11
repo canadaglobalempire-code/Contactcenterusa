@@ -69,7 +69,7 @@ export default function Content() {
                   serviceLabel="See inbound services"
                 />
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">The Short Answer: 2026 Call Center Hourly Rates by Region</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">The Short Answer: Call Center Hourly Rates by Region</h2>
                 <ul className="space-y-3 my-6">
                   <li><strong>US onshore (tier-1 metros):</strong> $28–$42 per hour</li>
                   <li><strong>US onshore (tier-2 metros, work-from-home):</strong> $22–$32 per hour</li>
@@ -83,7 +83,7 @@ export default function Content() {
                   Those ranges are fully-loaded — meaning they include agent wages, supervision, facilities, technology, and provider margin. They do <em>not</em> include setup fees, dedicated QA, or custom integration work. We cover those in detail below.
                 </p>
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">US-Based (Onshore) Call Center Rates in 2026</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">US-Based (Onshore) Call Center Rates</h2>
                 <p>
                   A <Link href="/blog/american-call-centers" className="text-red hover:text-red-dark font-semibold">US-based call center</Link> will run you more than any offshore alternative, but the gap is narrower than most buyers assume once you add up the true cost of offshore quality issues, turnover, and customer churn.
                 </p>
@@ -115,7 +115,7 @@ export default function Content() {
                   serviceLabel="Review inbound services"
                 />
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">Nearshore Call Center Rates in 2026</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">Nearshore Call Center Rates</h2>
                 <p>
                   Nearshore has exploded in 2026. Rates are 40–60% lower than US onshore, time zones overlap with the US, and bilingual Spanish/English coverage is standard. See our full <Link href="/blog/nearshore-call-center-outsourcing" className="text-red hover:text-red-dark font-semibold">nearshore outsourcing guide</Link> for country-level detail.
                 </p>
@@ -127,7 +127,7 @@ export default function Content() {
                   <li><strong>El Salvador, Guatemala, Honduras:</strong> $9–$13/hr. Entry-tier nearshore.</li>
                 </ul>
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">Offshore Call Center Rates in 2026</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">Offshore Call Center Rates</h2>
                 <p>
                   Offshore remains the cheapest option, but not the best value for US-facing customer bases. Our <Link href="/blog/onshore-vs-offshore-vs-nearshore" className="text-red hover:text-red-dark font-semibold">onshore vs. offshore comparison</Link> breaks down the full trade-off.
                 </p>
@@ -196,7 +196,7 @@ export default function Content() {
                   <li><strong>Stress-test utilization.</strong> Ask: &quot;What if my volume is 30% lower than forecast?&quot; Dedicated FTE and hourly contracts can lock you into idle-time costs.</li>
                 </ol>
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">2026 Hourly Rate Trends to Watch</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">Hourly Rate Trends to Watch</h2>
                 <p>
                   A few shifts are actively moving rates right now:
                 </p>
@@ -208,7 +208,7 @@ export default function Content() {
                 </ul>
 
                 <h2 className="text-2xl font-bold text-navy mt-12 mb-4">Frequently Asked Questions</h2>
-                <h3 className="text-xl font-semibold text-navy mt-8 mb-3">What is the average hourly rate for a US call center in 2026?</h3>
+                <h3 className="text-xl font-semibold text-navy mt-8 mb-3">What is the average hourly rate for a US call center?</h3>
                 <p>
                   The average fully-loaded hourly rate for a US-based call center in 2026 is <strong>$26 per hour</strong>, with tier-2 metro and WFH providers clustering at $22–$28, and tier-1 urban providers at $32–$42.
                 </p>

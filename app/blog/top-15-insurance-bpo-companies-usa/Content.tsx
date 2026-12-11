@@ -386,7 +386,7 @@ export default function Top15InsuranceBPOContent() {
               </p>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 15 Insurance BPO Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 15 Insurance BPO Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -446,7 +446,7 @@ export default function Top15InsuranceBPOContent() {
               </div>
 
               {/* Why Insurance Companies Are Outsourcing */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Why Insurance Companies Are Outsourcing in 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Why Insurance Companies Are Outsourcing</h2>
               <p className="mt-4 text-gray-700 leading-relaxed">
                 <strong>BPO services for insurance companies</strong> have become a strategic imperative as carriers face compressed margins, legacy system burdens, and rapidly evolving policyholder expectations. Industry data shows that <strong>71% of insurance carriers</strong> now outsource at least one core business process, up from 54% in 2022. The most commonly outsourced insurance functions include:
               </p>
@@ -470,7 +470,7 @@ export default function Top15InsuranceBPOContent() {
               </p>
 
               {/* Insurance BPO Trends 2026 */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Insurance BPO Trends 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Insurance BPO Trends</h2>
               <p className="mt-4 text-gray-700 leading-relaxed">
                 The <strong>top insurance BPO companies</strong> are investing heavily in these four transformative areas:
               </p>

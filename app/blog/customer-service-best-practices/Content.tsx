@@ -84,7 +84,7 @@ export default function CustomerServiceBestPracticesContent() {
               </div>
 
               {/* Why It Matters */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Why Customer Service Excellence Matters in 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Why Customer Service Excellence Matters</h2>
               <p className="mt-4 text-gray-700 leading-relaxed">
                 The landscape of customer service has transformed dramatically. Today&apos;s customers interact with brands across an average of 6 different channels, expect sub-minute response times, and compare every service experience to the best they have ever received &mdash; regardless of industry. Here is why <strong>customer service best practices</strong> matter more than ever:
               </p>

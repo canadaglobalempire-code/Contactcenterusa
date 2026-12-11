@@ -66,7 +66,7 @@ export default function Content() {
                   Alorica is a capable partner at scale. But if those points resonate, one of these alternatives is probably a better fit.
                 </p>
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">The 7 Best Alorica Alternatives in 2026</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">The 7 Best Alorica Alternatives</h2>
 
                 <h3 className="text-xl font-semibold text-navy mt-8 mb-3">1. Contact Center USA</h3>
                 <p><strong>Best for:</strong> Programs that left Alorica specifically because delivery moved offshore.</p>

@@ -264,7 +264,7 @@ export default function AnsweringServiceAppointmentSchedulingContent({ faqs }: {
               </p>
 
               {/* Pricing */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Appointment Scheduling Pricing in 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Appointment Scheduling Pricing</h2>
               <div className="mt-6 overflow-x-auto">
                 <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                   <thead>

@@ -164,7 +164,7 @@ export default function Content() {
                   <li>Cyber-insurance policy covering PHI breach liability (minimum $5M)?</li>
                 </ol>
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">2026 Compliance Trends Every Healthcare Buyer Should Know</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">Compliance Trends Every Healthcare Buyer Should Know</h2>
                 <ul className="space-y-3 my-6">
                   <li><strong>AI-generated PHI transcription</strong> has exploded — and created new vendor BAA scope questions. Ask about any AI sub-processors.</li>
                   <li><strong>Updated HIPAA Security Rule guidance</strong> from OCR places increased emphasis on risk analysis rigor. Vendors must have a documented, recent risk assessment.</li>

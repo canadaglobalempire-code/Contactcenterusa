@@ -104,7 +104,7 @@ export default function AnsweringServiceForSmallBusinessContent({ faqs }: { faqs
               </div>
 
               {/* Cost */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">What It Costs in 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">What It Costs</h2>
               <p className="mt-4 text-gray-700 leading-relaxed">
                 Price follows the hours you buy and the volume you send. These are realistic US-based ranges — offshore providers
                 quote below them, and are worth considering only if your calls are simple and scripted.

@@ -330,7 +330,7 @@ export default function Top10RealEstateCallCenterContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Real Estate Call Center Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Real Estate Call Center Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -447,7 +447,7 @@ export default function Top10RealEstateCallCenterContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Real Estate Call Center Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Real Estate Call Center Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "AI SMS First-Touch Replacing the First Call", desc: "Top American real estate call centers now answer new web leads with AI SMS in under 30 seconds — qualifying intent, pulling timeframe and financing, and handing live to a US-based ISA only once the lead is hot. Brokerages report 2-3x improvements in set rate." },

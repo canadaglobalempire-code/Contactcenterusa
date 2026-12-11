@@ -363,7 +363,7 @@ export default function Top10BPOCompaniesContent() {
               </p>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 15 BPO Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 15 BPO Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -423,7 +423,7 @@ export default function Top10BPOCompaniesContent() {
               </div>
 
               {/* Why US-Based BPO Companies Are Leading */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Why US-Based BPO Companies Are Leading in 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Why US-Based BPO Companies Are Leading</h2>
               <p className="mt-4 text-gray-700 leading-relaxed">
                 While offshore outsourcing dominated the BPO landscape for decades, <strong>US-based BPO companies</strong> are now leading the industry in 2026 due to several converging factors. Organizations across every sector are discovering that the lowest-cost provider is rarely the best-value provider, and the <strong>top BPO companies in the USA</strong> are winning business by delivering measurably superior outcomes.
               </p>
@@ -450,7 +450,7 @@ export default function Top10BPOCompaniesContent() {
               </p>
 
               {/* BPO Industry Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">BPO Industry Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">BPO Industry Trends</h2>
               <p className="mt-4 text-gray-700 leading-relaxed">
                 The <strong>best BPO companies in the USA</strong> are investing aggressively in these four transformative trends that are reshaping the outsourcing industry:
               </p>

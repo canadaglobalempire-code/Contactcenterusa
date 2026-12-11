@@ -333,7 +333,7 @@ export default function Top10MedicalAnsweringServiceContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Medical Answering Service Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Medical Answering Service Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -539,7 +539,7 @@ export default function Top10MedicalAnsweringServiceContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Medical Answering Service Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Medical Answering Service Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "AI-Routed Triage with Mandatory Human Fallback", desc: "Top US-based medical answering services now use HIPAA-grade AI to recognize symptom keywords and route accordingly — but every PHI-bearing call still falls back to a US-based human agent or RN, never to an unattended bot." },

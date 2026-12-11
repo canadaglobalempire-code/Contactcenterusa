@@ -332,7 +332,7 @@ export default function Top10AICallCenterContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 AI Call Center Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 AI Call Center Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -449,7 +449,7 @@ export default function Top10AICallCenterContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">AI Contact Center Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">AI Contact Center Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "Generative AI Customer Service at Every Seat", desc: "In 2026, every live US agent at a top AI powered contact center has a generative AI customer service copilot delivering draft replies, policy citations, and next-best-action prompts in real time — not just supervisors." },

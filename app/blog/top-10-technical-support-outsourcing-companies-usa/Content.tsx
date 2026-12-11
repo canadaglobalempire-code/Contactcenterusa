@@ -353,7 +353,7 @@ export default function Top10TechnicalSupportContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Technical Support Outsourcing Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Technical Support Outsourcing Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -470,7 +470,7 @@ export default function Top10TechnicalSupportContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Technical Support Outsourcing Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Technical Support Outsourcing Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "AI Copilots for Technical Agents", desc: "Top American tech support providers now deploy AI copilots that surface KB articles, suggest troubleshooting steps, and auto-draft responses. FCR improves 15-30% and AHT drops 20-35%." },

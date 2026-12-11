@@ -354,7 +354,7 @@ export default function Top10AppointmentSettingContent() {
               </ul>
 
               {/* Company Rankings */}
-              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Appointment Setting Companies in the USA (2026)</h2>
+              <h2 className="mt-16 text-2xl font-bold text-navy sm:text-3xl">The Top 10 Appointment Setting Companies in the USA</h2>
 
               {companies.map((company, i) => (
                 <div
@@ -471,7 +471,7 @@ export default function Top10AppointmentSettingContent() {
               </p>
 
               {/* Trends */}
-              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Appointment Setting Trends for 2026</h2>
+              <h2 className="mt-12 text-2xl font-bold text-navy sm:text-3xl">Appointment Setting Trends</h2>
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { title: "AI-Powered Dialing & Parallel Dialing", desc: "Top American B2B appointment setting companies now deploy parallel dialers and AI-powered predictive dialing to 3-5x connects per SDR hour — letting US-based appointment setters spend their time in conversations, not voicemails." },

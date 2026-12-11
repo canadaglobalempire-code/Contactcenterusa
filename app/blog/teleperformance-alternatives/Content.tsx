@@ -66,7 +66,7 @@ export default function Content() {
                   None of this means Teleperformance is &quot;bad&quot; — they&apos;re fantastic for true enterprise buyers. But if those pain points resonate, one of these 7 alternatives is probably a better fit.
                 </p>
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">The 7 Best Teleperformance Alternatives in 2026</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">The 7 Best Teleperformance Alternatives</h2>
 
                 <h3 className="text-xl font-semibold text-navy mt-8 mb-3">1. Contact Center USA</h3>
                 <p>

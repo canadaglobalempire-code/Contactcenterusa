@@ -137,7 +137,7 @@ export default function Content() {
                   <Image src="/images/cc-agent-focus.jpg" alt="Answering service agent handling a HIPAA-compliant after-hours medical call" width={800} height={450} className="w-full object-cover" />
                 </div>
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">6. EHR Integration: What&apos;s Realistic in 2026</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">6. EHR Integration: What&apos;s Realistic</h2>
                 <p>
                   Most medical practices want overnight messages to land in the EHR by morning. The good news is that 2026 EHR integrations are mature enough to make this routine — at the messaging layer, anyway. The less-good news is that real-time appointment booking inside the EHR remains expensive and uneven.
                 </p>
@@ -193,7 +193,7 @@ export default function Content() {
                   For a deeper take on vetting any inbound contact center, see our <Link href="/solutions/inbound-call-center-services" className="text-red hover:text-red-dark font-semibold">inbound call center services overview</Link>.
                 </p>
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">9. Pricing: Realistic Cost for a Medical Answering Service in 2026</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">9. Pricing: Realistic Cost for a Medical Answering Service</h2>
                 <p>
                   Pricing models vary, but most HIPAA-compliant answering services for doctors price one of three ways. Numbers below reflect 2026 market data for US-based, BAA-ready services.
                 </p>
@@ -247,7 +247,7 @@ export default function Content() {
                 <h3 className="text-xl font-semibold text-navy mt-8 mb-3">What does after-hours coverage typically include?</h3>
                 <p>Standard coverage is 5pm–8am weekdays plus 24-hour weekend and holiday coverage. Calls are screened, urgency is classified (emergent / urgent / routine), the on-call physician is paged for emergent and urgent calls, and routine messages are queued for the next business day with secure delivery to the EHR or practice management system.</p>
 
-                <h3 className="text-xl font-semibold text-navy mt-8 mb-3">How much does a HIPAA-compliant answering service cost in 2026?</h3>
+                <h3 className="text-xl font-semibold text-navy mt-8 mb-3">How much does a HIPAA-compliant answering service cost?</h3>
                 <p>Per-call $1.50–$5.00, per-minute $1.00–$2.00, monthly retainer $300 (solo, light volume) up to $2,500 (mid-size group). Live nurse triage adds a 30–50% premium. EHR integration is typically a one-time $500–$2,500 setup plus per-message fees.</p>
 
                 <h3 className="text-xl font-semibold text-navy mt-8 mb-3">What happens if HHS OCR finds my answering service mishandled PHI?</h3>

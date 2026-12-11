@@ -41,7 +41,7 @@ export default function Content() {
                   All numbers are pulled from aggregated 2025–2026 BPO program data, public industry reports, and benchmarking surveys covering 500+ contact centers across healthcare, e-commerce, financial services, SaaS, telecom, and more. Use these to set targets, pressure-test your current vendor, or benchmark an RFP response.
                 </p>
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">The Core 10 Call Center KPIs (and Their 2026 Benchmarks)</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">The Core 10 Call Center KPIs (and Their Benchmarks)</h2>
 
                 <h3 className="text-xl font-semibold text-navy mt-8 mb-3">1. Customer Satisfaction (CSAT)</h3>
                 <ul className="space-y-2 my-6">
@@ -178,7 +178,7 @@ export default function Content() {
                   <li><strong>AI chatbot (contained):</strong> CSAT 72–82%, cost per contact $0.03–0.15</li>
                 </ul>
 
-                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">2026 Trends Moving These Benchmarks</h2>
+                <h2 className="text-2xl font-bold text-navy mt-12 mb-4">Trends Moving These Benchmarks</h2>
                 <ul className="space-y-3 my-6">
                   <li><strong>AHT is dropping</strong> 15–25% as AI agent-assist matures.</li>
                   <li><strong>FCR is rising</strong> 5–10 points as AI knowledge retrieval improves.</li>
@@ -198,7 +198,7 @@ export default function Content() {
                 </ol>
 
                 <h2 className="text-2xl font-bold text-navy mt-12 mb-4">Frequently Asked Questions</h2>
-                <h3 className="text-xl font-semibold text-navy mt-8 mb-3">What&apos;s a &quot;good&quot; call center CSAT score in 2026?</h3>
+                <h3 className="text-xl font-semibold text-navy mt-8 mb-3">What&apos;s a &quot;good&quot; call center CSAT score?</h3>
                 <p>85%+ is good; 88%+ is top quartile. Context matters — healthcare and financial services score higher than telecom.</p>
                 <h3 className="text-xl font-semibold text-navy mt-8 mb-3">What AHT should I target?</h3>
                 <p>The wrong question. Target CSAT and FCR; AHT follows. Aiming for low AHT in isolation usually tanks customer satisfaction.</p>
