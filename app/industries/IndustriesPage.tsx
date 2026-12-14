@@ -654,6 +654,45 @@ const industries = [
       "Multi-touch reminder cadence to maximize sit rate",
     ],
   },
+  {
+    icon: Package,
+    name: "Manufacturing",
+    href: "/industries/manufacturing-call-center-services",
+    color: "bg-slate-100 text-slate-600",
+    hoverColor: "group-hover:bg-slate-600 group-hover:text-white",
+    bullets: [
+      "Distributor & dealer order desk support",
+      "Warranty claims and parts inquiries",
+      "B2B account and reorder outreach",
+      "Tier-1 product technical support",
+    ],
+  },
+  {
+    icon: Stethoscope,
+    name: "Telehealth",
+    href: "/industries/telehealth-call-center-services",
+    color: "bg-teal-100 text-teal-600",
+    hoverColor: "group-hover:bg-teal-600 group-hover:text-white",
+    bullets: [
+      "Virtual visit scheduling & reminders",
+      "Patient intake and eligibility checks",
+      "Platform login & connection help",
+      "HIPAA-aware administrative support",
+    ],
+  },
+  {
+    icon: Tv,
+    name: "Direct Response",
+    href: "/industries/direct-response-call-center",
+    color: "bg-fuchsia-100 text-fuchsia-600",
+    hoverColor: "group-hover:bg-fuchsia-600 group-hover:text-white",
+    bullets: [
+      "TV, radio & print campaign call intake",
+      "Order capture with upsell scripting",
+      "Call spike planning around ad airings",
+      "Source and offer code tracking",
+    ],
+  },
 ];
 
 export default function IndustriesPage() {
