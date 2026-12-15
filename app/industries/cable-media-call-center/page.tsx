@@ -291,6 +291,21 @@ const relatedServices = [
     desc: "See why businesses choose Contact Center USA for US-based agents, flexible programs, clear reporting, and reliable outsourced customer support.",
     href: "/why-us",
   },
+  {
+    title: "Telecom Call Center",
+    desc: "Sales, billing and tech support for carriers and ISPs.",
+    href: "/industries/telecommunications-call-center",
+  },
+  {
+    title: "Energy & Utilities Call Center",
+    desc: "Billing, outage and move-in/move-out support for utilities.",
+    href: "/industries/energy-utilities-call-center",
+  },
+  {
+    title: "SaaS Customer Support",
+    desc: "Tier 1 and tier 2 product support for software companies.",
+    href: "/industries/saas-technology-support",
+  },
 ];
 
 export default function CableMediaPage() {

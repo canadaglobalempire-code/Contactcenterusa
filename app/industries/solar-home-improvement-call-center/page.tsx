@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "24/7 US-based electrical contractor call center and answering service.",
     href: "/industries/electrical-contractor-call-center",
   },
+  {
+    title: "Solar Lead Qualification",
+    desc: "Lead qualification and appointment setting for solar installers.",
+    href: "/industries/solar-lead-generation-call-center",
+  },
+  {
+    title: "Energy & Utilities Call Center",
+    desc: "Billing, outage and move-in/move-out support for utilities.",
+    href: "/industries/energy-utilities-call-center",
+  },
+  {
+    title: "Real Estate Call Center",
+    desc: "Lead follow-up and showing scheduling for agents and brokerages.",
+    href: "/industries/real-estate-call-center-services",
+  },
 ];
 
 export default function SolarHomeImprovementPage() {

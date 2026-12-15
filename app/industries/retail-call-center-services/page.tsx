@@ -291,6 +291,21 @@ const relatedServices = [
     desc: "How a mid-size e-commerce retailer scaled from 50 to 400 agents in 3 weeks for Black Friday, achieving 98.5% CSAT during peak season.",
     href: "/case-studies/ecommerce-holiday-scaling",
   },
+  {
+    title: "E-Commerce Customer Support",
+    desc: "Order, returns and WISMO support for online stores.",
+    href: "/industries/ecommerce-customer-service-outsourcing",
+  },
+  {
+    title: "Direct Response Call Center",
+    desc: "Order taking and upsells for TV, radio and digital response campaigns.",
+    href: "/industries/direct-response-call-center",
+  },
+  {
+    title: "Manufacturing Call Center",
+    desc: "Order desk, dealer and warranty support for manufacturers.",
+    href: "/industries/manufacturing-call-center-services",
+  },
 ];
 
 export default function RetailPage() {

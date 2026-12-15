@@ -291,6 +291,21 @@ const relatedServices = [
     desc: "US-based pest control answering service and call center.",
     href: "/industries/pest-control-call-center",
   },
+  {
+    title: "Property Management Call Center",
+    desc: "Tenant and after-hours maintenance lines for property managers.",
+    href: "/industries/property-management-call-center",
+  },
+  {
+    title: "Solar & Home Improvement Call Center",
+    desc: "Appointment setting for solar and home improvement sales teams.",
+    href: "/industries/solar-home-improvement-call-center",
+  },
+  {
+    title: "HVAC Answering Service",
+    desc: "After-hours answering and emergency dispatch for HVAC companies.",
+    href: "/industries/hvac-call-center-services",
+  },
 ];
 
 export default function HomeServicesPage() {

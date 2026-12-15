@@ -296,6 +296,16 @@ const relatedServices = [
     desc: "Admissions inquiry management, financial aid answering, and student help desk for Greater Boston universities and EdTech, staffed on Eastern Time.",
     href: "/call-center-services-boston",
   },
+  {
+    title: "Government Contact Center",
+    desc: "Constituent support and program hotlines for public agencies.",
+    href: "/industries/government-call-center",
+  },
+  {
+    title: "Nonprofit Call Center",
+    desc: "Donor care, fundraising and event lines for nonprofits.",
+    href: "/industries/nonprofit-call-center",
+  },
 ];
 
 export default function EducationPage() {

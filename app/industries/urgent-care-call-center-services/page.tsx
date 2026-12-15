@@ -175,6 +175,21 @@ export default function UrgentCarePage() {
           desc: "24/7 medical answering service and virtual receptionist coverage.",
           href: "/services/virtual-remote-support",
         },
+        {
+          title: "Telehealth Call Center",
+          desc: "Patient intake and virtual visit scheduling for telehealth providers.",
+          href: "/industries/telehealth-call-center-services",
+        },
+        {
+          title: "Dental Call Center",
+          desc: "Patient scheduling, recall and new-patient booking for dental practices.",
+          href: "/industries/dental-call-center",
+        },
+        {
+          title: "Veterinary Call Center",
+          desc: "Appointments and after-hours triage calls for vet clinics.",
+          href: "/industries/veterinary-call-center",
+        },
       ]}
       ctaHeading="Ready to streamline your urgent care patient intake?"
       ctaSubtitle="Get a customized healthcare BPO proposal built for your EHR and clinic locations."

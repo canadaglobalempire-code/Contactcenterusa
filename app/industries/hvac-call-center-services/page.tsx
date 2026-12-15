@@ -209,6 +209,21 @@ export default function HVACPage() {
           desc: "Outbound campaigns for seasonal tune-ups and maintenance renewals.",
           href: "/solutions/lead-generation-appointment-setting",
         },
+        {
+          title: "Plumbing Answering Service",
+          desc: "24/7 answering and emergency dispatch for plumbers.",
+          href: "/industries/plumbing-call-center-services",
+        },
+        {
+          title: "Electrical Contractor Call Center",
+          desc: "24/7 answering and dispatch for electrical contractors.",
+          href: "/industries/electrical-contractor-call-center",
+        },
+        {
+          title: "Property Management Call Center",
+          desc: "Tenant and after-hours maintenance lines for property managers.",
+          href: "/industries/property-management-call-center",
+        },
       ]}
       ctaHeading="Ready to turn every HVAC call into booked revenue?"
       ctaSubtitle="Get a customized HVAC call center plan tailored to your dispatch software and service area."

@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "Outsourced office support: scheduling, data entry, document handling and virtual assistant coverage from US-based staff.",
     href: "/solutions/office-support-services",
   },
+  {
+    title: "Gym & Fitness Call Center",
+    desc: "Membership sales, retention and front-desk overflow for gyms.",
+    href: "/industries/fitness-gym-call-center",
+  },
+  {
+    title: "Restaurant Call Center",
+    desc: "Reservations, catering and takeout order lines for restaurants.",
+    href: "/industries/restaurant-call-center",
+  },
+  {
+    title: "Retail Call Center",
+    desc: "Order, store and loyalty support with US-based agents.",
+    href: "/industries/retail-call-center-services",
+  },
 ];
 
 export default function FranchiseCallCenterPage() {

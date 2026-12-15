@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "US-based veterinary call center for clinics and animal hospitals.",
     href: "/industries/veterinary-call-center",
   },
+  {
+    title: "Urgent Care Call Center",
+    desc: "Patient calls, wait-time questions and booking for clinics.",
+    href: "/industries/urgent-care-call-center-services",
+  },
+  {
+    title: "Telehealth Call Center",
+    desc: "Patient intake and virtual visit scheduling for telehealth providers.",
+    href: "/industries/telehealth-call-center-services",
+  },
+  {
+    title: "Dental Call Center",
+    desc: "Patient scheduling, recall and new-patient booking for dental practices.",
+    href: "/industries/dental-call-center",
+  },
 ];
 
 export default function MedicalBillingRcmPage() {

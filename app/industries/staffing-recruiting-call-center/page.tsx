@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "US-based bilingual Spanish call center services and multilingual BPO support.",
     href: "/industries/spanish-call-center-services",
   },
+  {
+    title: "Healthcare Call Center",
+    desc: "HIPAA-compliant patient access, scheduling and nurse-line support.",
+    href: "/industries/healthcare-call-center-services",
+  },
+  {
+    title: "Logistics & Shipping Call Center",
+    desc: "Shipment tracking, carrier and customer support for logistics firms.",
+    href: "/industries/logistics-shipping-call-center",
+  },
+  {
+    title: "Manufacturing Call Center",
+    desc: "Order desk, dealer and warranty support for manufacturers.",
+    href: "/industries/manufacturing-call-center-services",
+  },
 ];
 
 export default function StaffingRecruitingPage() {

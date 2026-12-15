@@ -296,6 +296,26 @@ const relatedServices = [
     desc: "HIPAA-compliant patient intake for Boston and Massachusetts healthcare networks, with a dedicated Eastern Time pod for New England hours.",
     href: "/call-center-services-boston",
   },
+  {
+    title: "Telehealth Call Center",
+    desc: "Patient intake and virtual visit scheduling for telehealth providers.",
+    href: "/industries/telehealth-call-center-services",
+  },
+  {
+    title: "Urgent Care Call Center",
+    desc: "Patient calls, wait-time questions and booking for clinics.",
+    href: "/industries/urgent-care-call-center-services",
+  },
+  {
+    title: "Medical Billing Call Center",
+    desc: "Patient billing and revenue cycle support for providers.",
+    href: "/industries/medical-billing-rcm",
+  },
+  {
+    title: "Pharmaceutical Call Center",
+    desc: "Patient program, adverse event and HCP support lines.",
+    href: "/industries/pharmaceuticals-call-center",
+  },
 ];
 
 export default function HealthcarePage() {

@@ -289,6 +289,21 @@ const relatedServices = [
     desc: "Call monitoring and QA services with calibrated scorecards, agent coaching and compliance review across your queues.",
     href: "/solutions/call-monitoring-services",
   },
+  {
+    title: "CPA & Accounting Firm Answering Service",
+    desc: "Tax-season overflow, client intake and appointment booking for accounting firms.",
+    href: "/industries/accounting-cpa-call-center",
+  },
+  {
+    title: "Funeral Home Answering Service",
+    desc: "Compassionate 24/7 first-call handling for funeral homes.",
+    href: "/industries/funeral-home-answering-service",
+  },
+  {
+    title: "Spanish Call Center Services",
+    desc: "Bilingual US-based agents for Spanish-speaking customers.",
+    href: "/industries/spanish-call-center-services",
+  },
 ];
 
 export default function VirtualReceptionistPage() {

@@ -296,6 +296,16 @@ const relatedServices = [
     desc: "Medical information lines, clinical trial inquiries, patient support, and device intake for Greater Boston biotech and life sciences teams.",
     href: "/call-center-services-boston",
   },
+  {
+    title: "Healthcare Call Center",
+    desc: "HIPAA-compliant patient access, scheduling and nurse-line support.",
+    href: "/industries/healthcare-call-center-services",
+  },
+  {
+    title: "Telehealth Call Center",
+    desc: "Patient intake and virtual visit scheduling for telehealth providers.",
+    href: "/industries/telehealth-call-center-services",
+  },
 ];
 
 export default function PharmaceuticalsPage() {

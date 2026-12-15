@@ -299,6 +299,21 @@ const relatedServices = [
     desc: "IVR design, build and ongoing management.",
     href: "/services/interactive-voice-response",
   },
+  {
+    title: "Healthcare Call Center",
+    desc: "HIPAA-compliant patient access, scheduling and nurse-line support.",
+    href: "/industries/healthcare-call-center-services",
+  },
+  {
+    title: "Insurance Call Center",
+    desc: "Policy service, FNOL and claims support with US-based agents.",
+    href: "/industries/insurance-call-center-outsourcing",
+  },
+  {
+    title: "Government Contact Center",
+    desc: "Constituent support and program hotlines for public agencies.",
+    href: "/industries/government-call-center",
+  },
 ];
 
 export default function SpanishCallCenterPage() {

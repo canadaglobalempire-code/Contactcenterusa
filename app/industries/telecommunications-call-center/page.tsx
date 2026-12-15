@@ -291,6 +291,21 @@ const relatedServices = [
     desc: "See Contact Center USA's company history, 1999 founding, US-based growth, service milestones, and customer support infrastructure.",
     href: "/about/company-history",
   },
+  {
+    title: "Cable & Media Call Center",
+    desc: "Subscriber sales, billing and retention support for cable and streaming providers.",
+    href: "/industries/cable-media-call-center",
+  },
+  {
+    title: "Energy & Utilities Call Center",
+    desc: "Billing, outage and move-in/move-out support for utilities.",
+    href: "/industries/energy-utilities-call-center",
+  },
+  {
+    title: "SaaS Customer Support",
+    desc: "Tier 1 and tier 2 product support for software companies.",
+    href: "/industries/saas-technology-support",
+  },
 ];
 
 export default function TelecommunicationsPage() {

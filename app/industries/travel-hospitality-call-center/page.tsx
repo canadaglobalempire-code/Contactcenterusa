@@ -291,6 +291,21 @@ const relatedServices = [
     desc: "US-based call center for sports teams, stadiums, and arenas.",
     href: "/industries/sports-venue-call-center",
   },
+  {
+    title: "Restaurant Call Center",
+    desc: "Reservations, catering and takeout order lines for restaurants.",
+    href: "/industries/restaurant-call-center",
+  },
+  {
+    title: "Event Ticketing Call Center",
+    desc: "On-sale surge coverage and fan support for ticketing teams.",
+    href: "/industries/event-ticketing-call-center",
+  },
+  {
+    title: "Spanish Call Center Services",
+    desc: "Bilingual US-based agents for Spanish-speaking customers.",
+    href: "/industries/spanish-call-center-services",
+  },
 ];
 
 export default function TravelPage() {

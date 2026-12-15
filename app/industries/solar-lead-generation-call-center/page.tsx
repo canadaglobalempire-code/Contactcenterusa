@@ -144,6 +144,21 @@ export default function SolarPage() {
           desc: "Live inbound support, order capture, and overflow coverage.",
           href: "/solutions/inbound-call-center-services",
         },
+        {
+          title: "Energy & Utilities Call Center",
+          desc: "Billing, outage and move-in/move-out support for utilities.",
+          href: "/industries/energy-utilities-call-center",
+        },
+        {
+          title: "Roofing Call Center",
+          desc: "Storm-surge answering and inspection booking for roofers.",
+          href: "/industries/roofing-call-center-services",
+        },
+        {
+          title: "Real Estate Call Center",
+          desc: "Lead follow-up and showing scheduling for agents and brokerages.",
+          href: "/industries/real-estate-call-center-services",
+        },
       ]}
       ctaHeading="Ready to book more qualified solar consultations?"
       ctaSubtitle="Get a customized solar appointment setting proposal built for your sales team."

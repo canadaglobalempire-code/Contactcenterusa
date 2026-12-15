@@ -339,6 +339,16 @@ const relatedServices = [
     desc: "What ecommerce call center agents handle, the integrations to request, how to tier support, and a peak-season checklist.",
     href: "/blog/ecommerce-call-center-outsourcing-guide",
   },
+  {
+    title: "Retail Call Center",
+    desc: "Order, store and loyalty support with US-based agents.",
+    href: "/industries/retail-call-center-services",
+  },
+  {
+    title: "Direct Response Call Center",
+    desc: "Order taking and upsells for TV, radio and digital response campaigns.",
+    href: "/industries/direct-response-call-center",
+  },
 ];
 
 export default function EcommercePage() {

@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "See why businesses choose Contact Center USA for US-based agents, flexible programs, clear reporting, and reliable outsourced customer support.",
     href: "/why-us",
   },
+  {
+    title: "Gym & Fitness Call Center",
+    desc: "Membership sales, retention and front-desk overflow for gyms.",
+    href: "/industries/fitness-gym-call-center",
+  },
+  {
+    title: "Travel & Hospitality Call Center",
+    desc: "Reservations and guest support for hotels and travel brands.",
+    href: "/industries/travel-hospitality-call-center",
+  },
+  {
+    title: "Restaurant Call Center",
+    desc: "Reservations, catering and takeout order lines for restaurants.",
+    href: "/industries/restaurant-call-center",
+  },
 ];
 
 export default function SportsVenuePage() {

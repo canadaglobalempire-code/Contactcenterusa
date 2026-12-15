@@ -276,6 +276,21 @@ const relatedServices = [
     desc: "24/7 live answering so you never miss a potential buyer or seller.",
     href: "/solutions/customer-service-outsourcing",
   },
+  {
+    title: "Mortgage Call Center",
+    desc: "Speed-to-lead and borrower support for mortgage lenders.",
+    href: "/industries/mortgage-call-center",
+  },
+  {
+    title: "Property Management Call Center",
+    desc: "Tenant and after-hours maintenance lines for property managers.",
+    href: "/industries/property-management-call-center",
+  },
+  {
+    title: "Moving Company Call Center",
+    desc: "Quote intake and move booking for movers and storage firms.",
+    href: "/industries/moving-storage-call-center",
+  },
 ];
 
 export default function RealEstatePage() {

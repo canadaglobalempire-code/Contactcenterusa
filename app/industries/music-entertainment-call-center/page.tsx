@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "US-based call center for sports teams, stadiums, and arenas.",
     href: "/industries/sports-venue-call-center",
   },
+  {
+    title: "Gaming Player Support",
+    desc: "Player support and trust and safety for game studios.",
+    href: "/industries/gaming-esports-support",
+  },
+  {
+    title: "Cable & Media Call Center",
+    desc: "Subscriber sales, billing and retention support for cable and streaming providers.",
+    href: "/industries/cable-media-call-center",
+  },
+  {
+    title: "Direct Response Call Center",
+    desc: "Order taking and upsells for TV, radio and digital response campaigns.",
+    href: "/industries/direct-response-call-center",
+  },
 ];
 
 export default function MusicEntertainmentPage() {

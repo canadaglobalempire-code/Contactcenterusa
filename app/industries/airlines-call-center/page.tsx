@@ -291,6 +291,21 @@ const relatedServices = [
     desc: "US-based call center for music labels, streaming platforms, artist fan clubs, and merch brands.",
     href: "/industries/music-entertainment-call-center",
   },
+  {
+    title: "Travel & Hospitality Call Center",
+    desc: "Reservations and guest support for hotels and travel brands.",
+    href: "/industries/travel-hospitality-call-center",
+  },
+  {
+    title: "Event Ticketing Call Center",
+    desc: "On-sale surge coverage and fan support for ticketing teams.",
+    href: "/industries/event-ticketing-call-center",
+  },
+  {
+    title: "Logistics & Shipping Call Center",
+    desc: "Shipment tracking, carrier and customer support for logistics firms.",
+    href: "/industries/logistics-shipping-call-center",
+  },
 ];
 
 export default function AirlinesPage() {

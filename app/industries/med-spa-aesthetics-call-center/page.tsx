@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "US-based 24/7 answering service for funeral homes and cremation providers.",
     href: "/industries/funeral-home-answering-service",
   },
+  {
+    title: "Dental Call Center",
+    desc: "Patient scheduling, recall and new-patient booking for dental practices.",
+    href: "/industries/dental-call-center",
+  },
+  {
+    title: "Gym & Fitness Call Center",
+    desc: "Membership sales, retention and front-desk overflow for gyms.",
+    href: "/industries/fitness-gym-call-center",
+  },
+  {
+    title: "Telehealth Call Center",
+    desc: "Patient intake and virtual visit scheduling for telehealth providers.",
+    href: "/industries/telehealth-call-center-services",
+  },
 ];
 
 export default function MedSpaPage() {

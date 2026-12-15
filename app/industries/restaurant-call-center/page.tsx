@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "US-based call center for med spas and aesthetic practices.",
     href: "/industries/med-spa-aesthetics-call-center",
   },
+  {
+    title: "Travel & Hospitality Call Center",
+    desc: "Reservations and guest support for hotels and travel brands.",
+    href: "/industries/travel-hospitality-call-center",
+  },
+  {
+    title: "Franchise Call Center",
+    desc: "Central intake and territory routing for franchise brands.",
+    href: "/industries/franchise-call-center",
+  },
+  {
+    title: "Retail Call Center",
+    desc: "Order, store and loyalty support with US-based agents.",
+    href: "/industries/retail-call-center-services",
+  },
 ];
 
 export default function RestaurantCallCenterPage() {

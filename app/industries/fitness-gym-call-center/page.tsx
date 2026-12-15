@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "US-based veterinary call center for clinics and animal hospitals.",
     href: "/industries/veterinary-call-center",
   },
+  {
+    title: "Franchise Call Center",
+    desc: "Central intake and territory routing for franchise brands.",
+    href: "/industries/franchise-call-center",
+  },
+  {
+    title: "Sports Call Center",
+    desc: "Season ticket sales and game-day support for teams and venues.",
+    href: "/industries/sports-venue-call-center",
+  },
+  {
+    title: "Retail Call Center",
+    desc: "Order, store and loyalty support with US-based agents.",
+    href: "/industries/retail-call-center-services",
+  },
 ];
 
 export default function FitnessGymPage() {

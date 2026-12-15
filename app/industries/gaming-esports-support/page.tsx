@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "Learn why teams choose Contact Center USA for US-based agents, flexible programs, clear reporting, compliance support, and scalable customer care.",
     href: "/about/why-work-with-us",
   },
+  {
+    title: "SaaS Customer Support",
+    desc: "Tier 1 and tier 2 product support for software companies.",
+    href: "/industries/saas-technology-support",
+  },
+  {
+    title: "Music & Entertainment Call Center",
+    desc: "Fan support and merch order help for music companies.",
+    href: "/industries/music-entertainment-call-center",
+  },
+  {
+    title: "E-Commerce Customer Support",
+    desc: "Order, returns and WISMO support for online stores.",
+    href: "/industries/ecommerce-customer-service-outsourcing",
+  },
 ];
 
 export default function GamingEsportsPage() {

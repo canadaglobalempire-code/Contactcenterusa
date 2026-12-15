@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "Call monitoring and QA services with calibrated scorecards, agent coaching and compliance review across your queues.",
     href: "/solutions/call-monitoring-services",
   },
+  {
+    title: "Government Contact Center",
+    desc: "Constituent support and program hotlines for public agencies.",
+    href: "/industries/government-call-center",
+  },
+  {
+    title: "Education Call Center",
+    desc: "Enrollment, admissions and student support for schools and universities.",
+    href: "/industries/education-call-center-services",
+  },
+  {
+    title: "Healthcare Call Center",
+    desc: "HIPAA-compliant patient access, scheduling and nurse-line support.",
+    href: "/industries/healthcare-call-center-services",
+  },
 ];
 
 export default function NonprofitCallCenterPage() {

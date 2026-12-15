@@ -272,6 +272,16 @@ const relatedServices = [
     desc: "Shipment tracking, delivery inquiries, and dispatch support for your supply chain.",
     href: "/industries/logistics-shipping-call-center",
   },
+  {
+    title: "Automotive Call Center",
+    desc: "Customer care and recall lines for OEMs, dealer groups and auto brands.",
+    href: "/industries/automotive-call-center-services",
+  },
+  {
+    title: "Retail Call Center",
+    desc: "Order, store and loyalty support with US-based agents.",
+    href: "/industries/retail-call-center-services",
+  },
 ];
 
 export default function ManufacturingPage() {

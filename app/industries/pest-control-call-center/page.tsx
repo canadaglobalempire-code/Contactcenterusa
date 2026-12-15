@@ -194,6 +194,21 @@ export default function PestControlPage() {
           desc: "24/7 virtual receptionist and overflow answering services.",
           href: "/services/virtual-remote-support",
         },
+        {
+          title: "HVAC Answering Service",
+          desc: "After-hours answering and emergency dispatch for HVAC companies.",
+          href: "/industries/hvac-call-center-services",
+        },
+        {
+          title: "Plumbing Answering Service",
+          desc: "24/7 answering and emergency dispatch for plumbers.",
+          href: "/industries/plumbing-call-center-services",
+        },
+        {
+          title: "Property Management Call Center",
+          desc: "Tenant and after-hours maintenance lines for property managers.",
+          href: "/industries/property-management-call-center",
+        },
       ]}
       ctaHeading="Ready to book more recurring pest control contracts?"
       ctaSubtitle="Get a customized pest control answering plan built for your software and territory."

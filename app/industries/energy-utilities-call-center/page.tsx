@@ -291,6 +291,21 @@ const relatedServices = [
     desc: "Answers to common questions about call center outsourcing, setup, compliance, US-based agents, multilingual support, and provider selection.",
     href: "/faq",
   },
+  {
+    title: "Telecom Call Center",
+    desc: "Sales, billing and tech support for carriers and ISPs.",
+    href: "/industries/telecommunications-call-center",
+  },
+  {
+    title: "Government Contact Center",
+    desc: "Constituent support and program hotlines for public agencies.",
+    href: "/industries/government-call-center",
+  },
+  {
+    title: "Solar & Home Improvement Call Center",
+    desc: "Appointment setting for solar and home improvement sales teams.",
+    href: "/industries/solar-home-improvement-call-center",
+  },
 ];
 
 export default function EnergyUtilitiesPage() {

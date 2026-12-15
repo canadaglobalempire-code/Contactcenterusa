@@ -173,6 +173,21 @@ export default function RoofingPage() {
           desc: "24/7 virtual receptionist and overflow answering services.",
           href: "/services/virtual-remote-support",
         },
+        {
+          title: "Solar & Home Improvement Call Center",
+          desc: "Appointment setting for solar and home improvement sales teams.",
+          href: "/industries/solar-home-improvement-call-center",
+        },
+        {
+          title: "HVAC Answering Service",
+          desc: "After-hours answering and emergency dispatch for HVAC companies.",
+          href: "/industries/hvac-call-center-services",
+        },
+        {
+          title: "Insurance Call Center",
+          desc: "Policy service, FNOL and claims support with US-based agents.",
+          href: "/industries/insurance-call-center-outsourcing",
+        },
       ]}
       ctaHeading="Ready to book more high-ticket roof replacements?"
       ctaSubtitle="Get a customized roofing call center plan tailored to your CRM and sales territory."

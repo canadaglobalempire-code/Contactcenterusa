@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "US-based call center for gyms, studios, and fitness franchises.",
     href: "/industries/fitness-gym-call-center",
   },
+  {
+    title: "Healthcare Call Center",
+    desc: "HIPAA-compliant patient access, scheduling and nurse-line support.",
+    href: "/industries/healthcare-call-center-services",
+  },
+  {
+    title: "Nonprofit Call Center",
+    desc: "Donor care, fundraising and event lines for nonprofits.",
+    href: "/industries/nonprofit-call-center",
+  },
+  {
+    title: "Legal Intake Call Center",
+    desc: "24/7 case intake and consultation booking for law firms.",
+    href: "/industries/legal-intake-call-center",
+  },
 ];
 
 export default function FuneralHomePage() {

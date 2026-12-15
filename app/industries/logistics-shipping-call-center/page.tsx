@@ -286,6 +286,21 @@ const relatedServices = [
     desc: "24/7 support for drivers, dispatchers, and customers outside business hours.",
     href: "/solutions/customer-service-outsourcing",
   },
+  {
+    title: "Manufacturing Call Center",
+    desc: "Order desk, dealer and warranty support for manufacturers.",
+    href: "/industries/manufacturing-call-center-services",
+  },
+  {
+    title: "E-Commerce Customer Support",
+    desc: "Order, returns and WISMO support for online stores.",
+    href: "/industries/ecommerce-customer-service-outsourcing",
+  },
+  {
+    title: "Moving Company Call Center",
+    desc: "Quote intake and move booking for movers and storage firms.",
+    href: "/industries/moving-storage-call-center",
+  },
 ];
 
 export default function LogisticsPage() {

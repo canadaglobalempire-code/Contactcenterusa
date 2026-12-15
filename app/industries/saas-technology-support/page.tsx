@@ -372,6 +372,16 @@ const relatedServices = [
     desc: "How a B2B SaaS company cut churn 28% and lifted NPS from 32 to 67 with proactive US-based customer success support — the baseline, the fix, and…",
     href: "/case-studies/saas-customer-retention",
   },
+  {
+    title: "Telecom Call Center",
+    desc: "Sales, billing and tech support for carriers and ISPs.",
+    href: "/industries/telecommunications-call-center",
+  },
+  {
+    title: "E-Commerce Customer Support",
+    desc: "Order, returns and WISMO support for online stores.",
+    href: "/industries/ecommerce-customer-service-outsourcing",
+  },
 ];
 
 export default function TechnologyPage() {

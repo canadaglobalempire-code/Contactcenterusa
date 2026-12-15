@@ -289,6 +289,21 @@ const relatedServices = [
     desc: "US-based 24/7 answering service for funeral homes and cremation providers.",
     href: "/industries/funeral-home-answering-service",
   },
+  {
+    title: "Med Spa Call Center",
+    desc: "Consultation booking and client retention for med spas.",
+    href: "/industries/med-spa-aesthetics-call-center",
+  },
+  {
+    title: "Urgent Care Call Center",
+    desc: "Patient calls, wait-time questions and booking for clinics.",
+    href: "/industries/urgent-care-call-center-services",
+  },
+  {
+    title: "Veterinary Call Center",
+    desc: "Appointments and after-hours triage calls for vet clinics.",
+    href: "/industries/veterinary-call-center",
+  },
 ];
 
 export default function DentalCallCenterPage() {

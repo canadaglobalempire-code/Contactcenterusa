@@ -173,6 +173,21 @@ export default function CPAPage() {
           desc: "24/7 virtual receptionist and overflow answering services.",
           href: "/services/virtual-remote-support",
         },
+        {
+          title: "Legal Intake Call Center",
+          desc: "24/7 case intake and consultation booking for law firms.",
+          href: "/industries/legal-intake-call-center",
+        },
+        {
+          title: "Virtual Receptionist Services",
+          desc: "US-based live receptionists for growing businesses.",
+          href: "/industries/virtual-receptionist-services",
+        },
+        {
+          title: "Banking Call Center",
+          desc: "Account servicing and member support for banks and credit unions.",
+          href: "/industries/banking-financial-services-call-center",
+        },
       ]}
       ctaHeading="Ready to reclaim your firm's billable time?"
       ctaSubtitle="Get a customized accounting answering service plan tailored to your practice software."

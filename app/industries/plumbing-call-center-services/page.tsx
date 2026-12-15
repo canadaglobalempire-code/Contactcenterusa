@@ -230,6 +230,16 @@ export default function PlumbingPage() {
           desc: "How night and weekend answering works and how to choose a provider that books jobs instead of taking messages.",
           href: "/blog/after-hours-answering-service",
         },
+        {
+          title: "Electrical Contractor Call Center",
+          desc: "24/7 answering and dispatch for electrical contractors.",
+          href: "/industries/electrical-contractor-call-center",
+        },
+        {
+          title: "Property Management Call Center",
+          desc: "Tenant and after-hours maintenance lines for property managers.",
+          href: "/industries/property-management-call-center",
+        },
       ]}
       ctaHeading="Ready to book more high-margin plumbing jobs?"
       ctaSubtitle="Get a customized plumbing answering plan built for your field software and on-call team."

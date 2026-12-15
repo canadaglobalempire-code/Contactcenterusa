@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "US-based dental call center for practices and DSOs.",
     href: "/industries/dental-call-center",
   },
+  {
+    title: "Urgent Care Call Center",
+    desc: "Patient calls, wait-time questions and booking for clinics.",
+    href: "/industries/urgent-care-call-center-services",
+  },
+  {
+    title: "Pest Control Answering Service",
+    desc: "Lead capture and service booking for pest control companies.",
+    href: "/industries/pest-control-call-center",
+  },
+  {
+    title: "Telehealth Call Center",
+    desc: "Patient intake and virtual visit scheduling for telehealth providers.",
+    href: "/industries/telehealth-call-center-services",
+  },
 ];
 
 export default function VeterinaryCallCenterPage() {

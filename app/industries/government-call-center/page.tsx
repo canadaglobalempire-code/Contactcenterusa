@@ -291,6 +291,21 @@ const relatedServices = [
     desc: "See why businesses choose Contact Center USA for US-based agents, flexible programs, clear reporting, and reliable outsourced customer support.",
     href: "/why-us",
   },
+  {
+    title: "Education Call Center",
+    desc: "Enrollment, admissions and student support for schools and universities.",
+    href: "/industries/education-call-center-services",
+  },
+  {
+    title: "Energy & Utilities Call Center",
+    desc: "Billing, outage and move-in/move-out support for utilities.",
+    href: "/industries/energy-utilities-call-center",
+  },
+  {
+    title: "Healthcare Call Center",
+    desc: "HIPAA-compliant patient access, scheduling and nurse-line support.",
+    href: "/industries/healthcare-call-center-services",
+  },
 ];
 
 export default function GovernmentPage() {

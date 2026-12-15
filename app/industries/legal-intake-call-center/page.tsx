@@ -321,6 +321,16 @@ const relatedServices = [
     desc: "Where the conflict check belongs in the call, what an intake record should capture, and how agents stay clear of legal advice.",
     href: "/blog/lawyer-answering-service",
   },
+  {
+    title: "CPA & Accounting Firm Answering Service",
+    desc: "Tax-season overflow, client intake and appointment booking for accounting firms.",
+    href: "/industries/accounting-cpa-call-center",
+  },
+  {
+    title: "Spanish Call Center Services",
+    desc: "Bilingual US-based agents for Spanish-speaking customers.",
+    href: "/industries/spanish-call-center-services",
+  },
 ];
 
 export default function LegalIntakePage() {

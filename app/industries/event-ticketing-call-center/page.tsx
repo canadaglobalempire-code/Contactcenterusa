@@ -287,6 +287,21 @@ const relatedServices = [
     desc: "US-based call center for sports teams, stadiums, and arenas.",
     href: "/industries/sports-venue-call-center",
   },
+  {
+    title: "Music & Entertainment Call Center",
+    desc: "Fan support and merch order help for music companies.",
+    href: "/industries/music-entertainment-call-center",
+  },
+  {
+    title: "Travel & Hospitality Call Center",
+    desc: "Reservations and guest support for hotels and travel brands.",
+    href: "/industries/travel-hospitality-call-center",
+  },
+  {
+    title: "Restaurant Call Center",
+    desc: "Reservations, catering and takeout order lines for restaurants.",
+    href: "/industries/restaurant-call-center",
+  },
 ];
 
 export default function EventTicketingPage() {

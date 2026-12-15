@@ -193,6 +193,21 @@ export default function ElectricalPage() {
           desc: "Full support for contractors and home service businesses.",
           href: "/industries/home-services-call-center",
         },
+        {
+          title: "Solar & Home Improvement Call Center",
+          desc: "Appointment setting for solar and home improvement sales teams.",
+          href: "/industries/solar-home-improvement-call-center",
+        },
+        {
+          title: "Property Management Call Center",
+          desc: "Tenant and after-hours maintenance lines for property managers.",
+          href: "/industries/property-management-call-center",
+        },
+        {
+          title: "Roofing Call Center",
+          desc: "Storm-surge answering and inspection booking for roofers.",
+          href: "/industries/roofing-call-center-services",
+        },
       ]}
       ctaHeading="Ready to book more electrical service calls?"
       ctaSubtitle="Get a customized electrical dispatch plan built for your field software and on-call team."

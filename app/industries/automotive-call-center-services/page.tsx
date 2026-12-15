@@ -291,6 +291,21 @@ const relatedServices = [
     desc: "Learn why teams choose Contact Center USA for US-based agents, flexible programs, clear reporting, compliance support, and scalable customer care.",
     href: "/about/why-work-with-us",
   },
+  {
+    title: "Auto Dealership BDC",
+    desc: "Outsourced sales and service BDC that books showroom and service appointments.",
+    href: "/industries/auto-dealership-bdc",
+  },
+  {
+    title: "Manufacturing Call Center",
+    desc: "Order desk, dealer and warranty support for manufacturers.",
+    href: "/industries/manufacturing-call-center-services",
+  },
+  {
+    title: "Insurance Call Center",
+    desc: "Policy service, FNOL and claims support with US-based agents.",
+    href: "/industries/insurance-call-center-outsourcing",
+  },
 ];
 
 export default function AutomotivePage() {
